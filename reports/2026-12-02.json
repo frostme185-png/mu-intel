@@ -1,0 +1,1369 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T22:28:11.499581+00:00",
+  "match_data": {
+    "collected_at": "2026-12-02T22:28:06.184344+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Premier League panel backs Yoro red card",
+      "items": [
+        {
+          "title": "Premier League panel backs Yoro red card",
+          "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 02 Dec 2026 13:26:56 GMT"
+        },
+        {
+          "title": "Leny Yoro red card: Premier League panel picks side after FA overturn Man Utd star's ban",
+          "summary": "The FA overturned Leny Yoro's ban after the Manchester United defender was red carded against Liverpool to spark a 4-0 defeat, but the Premier League's Key Match Incidents panel disagrees",
+          "url": "https://www.mirror.co.uk/sport/football/news/premier-league-yoro-manchester-united-37936716",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 11:20:05 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "'People are angry with him and rightly so!'",
+      "items": [
+        {
+          "title": "'People are angry with him and rightly so!'",
+          "summary": "Jay Mottershead gives his verdict on Wilcox's dismissal from Man United",
+          "url": "https://www.bbc.co.uk/sport/videos/ckdd15e4dd8lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 01 Dec 2026 20:57:00 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "items": [
+        {
+          "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+          "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 01 Dec 2026 19:34:05 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Former Man Utd coach Binnion named Blackpool boss",
+      "items": [
+        {
+          "title": "Former Man Utd coach Binnion named Blackpool boss",
+          "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 01 Dec 2026 18:08:58 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Gary Neville slams 'mad' Mauricio Pochettino decision amid Man United 'horror show'",
+      "items": [
+        {
+          "title": "Gary Neville slams 'mad' Mauricio Pochettino decision amid Man United 'horror show'",
+          "summary": "Gary Neville wasn't happy with what the Manchester United players were being asked to do",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gary-neville-pochettino-35001553",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 20:58:14 +0000"
+        },
+        {
+          "title": "Gary Neville slams Man Utd 'horror show' as Mauricio Pochettino's 'mad' decision called out",
+          "summary": "Manchester United once again found themselves losing a Premier League game after more poor defending allowed Newcastle to take the lead",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-newcastle-gary-neville-37939491",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 21:03:25 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "Newcastle vs Man United TV channel, live stream and kick-off time",
+      "items": [
+        {
+          "title": "Newcastle vs Man United TV channel, live stream and kick-off time",
+          "summary": "Manchester United travel to Newcastle on Wednesday night",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/newcastle-man-united-tv-channel-34998137",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 17:30:00 +0000"
+        },
+        {
+          "title": "How to watch Newcastle vs Man Utd - TV channel, live stream and kick-off time",
+          "summary": "Newcastle host Manchester United at St. James' Park",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-newcastle-tv-channel-37936671",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 17:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "How Manchester United should line up vs Newcastle in Premier League fixture",
+      "items": [
+        {
+          "title": "How Manchester United should line up vs Newcastle in Premier League fixture",
+          "summary": "Man Utd play Newcastle in the Premier League on Wednesday and here is how our writers think they should start.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/how-manchester-united-should-line-34984427",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 05:00:00 +0000"
+        },
+        {
+          "title": "Newcastle United 2-1 Manchester United: Premier League – live reaction",
+          "summary": "<p>⚽️ Premier League updates from 8.15pm GMT kick-off<br />⚽️ <a href=\"https://www.theguardian.com/football/live\">Live scoreboard</a> | <a href=\"https://www.theguardian.com/football/premierleague/table\">Table</a> | <a href=\"https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live\">Clockwatch</a> | <a href=\"mailto:daniel.harris@guardian.co.uk\">Mail Daniel</a></p><p><strong>So where is the game? </strong>Newcastle will want to get United’s defence turned – Pochettino likes a high line – with Osula raiding in behind, Barnes and particularly Elanga, with runs from in to out, too. In midfield, they’ll back the energy of Miley, Ramsey and Willock to rush and crowd Mainoo and Tielemans, both superb technicians, but unable to cover ground quickly. I’d also expect to see Hall get high, giving Yoro a problem of who to follow,.</p><p><strong>Amazingly, Jamie Carragher thinks it’s in … and so does VAR.</strong> Liverpool lead Sunderland 1-0.</p> <a href=\"https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/live/2026/dec/02/newcastle-united-v-manchester-united-premier-league-live",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 22:26:47 GMT"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "Newcastle vs Manchester United fallout LIVE as Mauricio Pochettino's side beaten again",
+      "items": [
+        {
+          "title": "Newcastle vs Manchester United fallout LIVE as Mauricio Pochettino's side beaten again",
+          "summary": "Manchester United are now 11 matches without a win after falling to a 2-1 defeat against Newcastle United at St James's Park",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/newcastle-vs-manchester-united-live-35000420",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 22:17:56 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they done wrong?'",
+      "items": [
+        {
+          "title": "Mauricio Pochettino put on spot for freezing out Man United duo – 'What've they done wrong?'",
+          "summary": "Mauricio Pochettino's team selection raised eyebrows before Manchester United's 2-1 defeat at Newcastle",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-neville-pochettino-mbeumo-35001655",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 22:10:31 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United player ratings vs Newcastle as trio get 4/10 in latest horror show",
+      "items": [
+        {
+          "title": "Manchester United player ratings vs Newcastle as trio get 4/10 in latest horror show",
+          "summary": "Man Utd were beaten again as Mauricio Pochettino suffered a third straight defeat in the Premier League at Newcastle.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-player-ratings-vs-35001420",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 22:07:48 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Jason Wilcox is a scapegoat - here's who's actually to blame for Man United failures",
+      "items": [
+        {
+          "title": "Jason Wilcox is a scapegoat - here's who's actually to blame for Man United failures",
+          "summary": "Jason Wilcox left Manchester United earlier this week following a catastrophic start to the new Premier League season, but one pundit believes the blame for the club's misfortune shouldn't lie with him",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/jason-wilcox-leaves-manchester-united-35001376",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 18:58:33 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United news LIVE: Omar Berrada sack decision made as star removed from squad",
+      "items": [
+        {
+          "title": "Man United news LIVE: Omar Berrada sack decision made as star removed from squad",
+          "summary": "All the latest fallout to Jason Wilcox's sacking and build-up ahead of Manchester United's trip to Newcastle",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 15:14:21 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Pochettino's pick to replace Wilcox tore club to bits and risks upsetting Man United owners",
+      "items": [
+        {
+          "title": "Pochettino's pick to replace Wilcox tore club to bits and risks upsetting Man United owners",
+          "summary": "Manchester United parted ways with Jason Wilcox, and new boss Mauricio Pochettino may have his eye on a replacement for the director of football",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/pochettino-man-united-paul-mitchell-34998806",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 14:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United transfer chief signs new contract ahead of January window",
+      "items": [
+        {
+          "title": "Manchester United transfer chief signs new contract ahead of January window",
+          "summary": "Man Utd have tied down director of recruitment Christopher Vivell to a new deal after he agreed a contract extension",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-chief-signs-34999187",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 13:06:50 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United wonderkid dropped from squad as coaches raise big concerns",
+      "items": [
+        {
+          "title": "Man United wonderkid dropped from squad as coaches raise big concerns",
+          "summary": "He was expected to be Manchester United's star of the future",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-34999027",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 12:47:24 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "FA Cup third-round draw details as Man United and Man City discover first opponents",
+      "items": [
+        {
+          "title": "FA Cup third-round draw details as Man United and Man City discover first opponents",
+          "summary": "Manchester United and Manchester City are in the FA Cup third-round draw",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-city-fa-cup-34998419",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 11:45:43 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Bruno Fernandes and Mauricio Pochettino’s official complaint rejected in new Man United blow",
+      "items": [
+        {
+          "title": "Bruno Fernandes and Mauricio Pochettino’s official complaint rejected in new Man United blow",
+          "summary": "Manchester United were left annoyed by the decisions made in Mauricio Pochettino's first match in charge of the club against Liverpool",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-bruno-fernandes-pochettino-34998108",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 11:04:37 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Royal Mail issue statement after controversial announcement splits Manchester residents",
+      "items": [
+        {
+          "title": "Royal Mail issue statement after controversial announcement splits Manchester residents",
+          "summary": "Chelsea, Manchester City, Arsenal, Newcastle and Tottenham have all been included in the launch of a new set of stamps celebrating the country's top football clubs - but Manchester United were not included",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/royal-mail-issue-statement-after-34998073",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 11:03:11 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United face fresh twist in Leny Yoro dispute after Howard Webb stance",
+      "items": [
+        {
+          "title": "Man United face fresh twist in Leny Yoro dispute after Howard Webb stance",
+          "summary": "Manchester United star Leny Yoro was sent off against Liverpool before seeing his ban overturned by the Football Association",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-leny-yoro-liverpool-34997681",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 10:14:39 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "'Everyone blames Jason Wilcox but it's not his fault - something has to give with Omar Berrada'",
+      "items": [
+        {
+          "title": "'Everyone blames Jason Wilcox but it's not his fault - something has to give with Omar Berrada'",
+          "summary": "Manchester United and Jason Wilcox have parted ways, but CEO Omar Berrada remains in position at Old Trafford amid the club's struggles",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jason-wilcox-berrada-34997014",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 09:53:27 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
+      "items": [
+        {
+          "title": "Man United can't afford to take risks with problem position and Mauricio Pochettino knows it",
+          "summary": "Man Utd goalkeeper Senne Lammens is under pressure after a string of errors this season but he is set to keep his place in the team for now.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-cant-afford-take-34989846",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
+      "items": [
+        {
+          "title": "I played for Man United and Newcastle - one think they're a bigger club than they really are",
+          "summary": "Manchester United face Newcastle at St James' Park on Wednesday evening, and one man who played for both clubs will have a close eye on proceedings",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-kick-off-34996523",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United latest: Second key figure leaves after Jason Wilcox as axed coach lands new role",
+      "items": [
+        {
+          "title": "Man United latest: Second key figure leaves after Jason Wilcox as axed coach lands new role",
+          "summary": "The changes at Manchester United don't stop with Jason Wilcox, with the director of football's exit kickstarting a shake-up of the boardroom",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jason-wilcox-exit-34996613",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 05:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarifies controversy",
+      "items": [
+        {
+          "title": "Rashford, Mazraoui, Sesko - Man United injury news as Mauricio Pochettino clarifies controversy",
+          "summary": "Manchester United face Newcastle United in search of a first Premier League win under Mauricio Pochettino but the new boss has a number of injury issues",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-newcastle-34991002",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 04:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United lineup vs Newcastle predicted as Pochettino faces selection headache",
+      "items": [
+        {
+          "title": "Manchester United lineup vs Newcastle predicted as Pochettino faces selection headache",
+          "summary": "Man Utd are looking to end a three-month winless run in the Premier League with a trip to Newcastle on Wednesday night.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-lineup-vs-newcastle-34991096",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd plunged further into relegation mire as Red Devils lose AGAIN at Newcastle",
+      "items": [
+        {
+          "title": "Man Utd plunged further into relegation mire as Red Devils lose AGAIN at Newcastle",
+          "summary": "NEWCASTLE 2-1 MANCHESTER UNITED: Harvey Barnes scores twice as the Magpies cut open a dreadful United defence to plunge Mauricio Pochettino's side further into crisis",
+          "url": "https://www.mirror.co.uk/sport/football/newcastle-man-utd-pochettino-barnes-37939456",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 22:08:03 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino favourite who's been hugely successful tipped to replace Jason Wilcox",
+      "items": [
+        {
+          "title": "Mauricio Pochettino favourite who's been hugely successful tipped to replace Jason Wilcox",
+          "summary": "Manchester United have been urged to reunite Mauricio Pochettino with his old friend who unearthed the likes of Sadio Mane, Dele Alli and Son Heung-min.",
+          "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-favourite-jason-wilcox-37939465",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 20:49:54 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Arsenal to challenge Man Utd for their 'Bruno Fernandes replacement' on Mikel Arteta's request",
+      "items": [
+        {
+          "title": "Arsenal to challenge Man Utd for their 'Bruno Fernandes replacement' on Mikel Arteta's request",
+          "summary": "Manchester United are among the clubs interested in signing Como star Nico Paz in 2027, but now face competition from Arsenal after Mikel Arteta reportedly intervened",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-man-utd-nico-paz-37938862",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 17:46:26 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd hand transfer guru new deal despite backlash over summer signings",
+      "items": [
+        {
+          "title": "Man Utd hand transfer guru new deal despite backlash over summer signings",
+          "summary": "Manchester United are going through a period of change behind the scenes following the departure of Jason Wilcox, but director of recruitment Christopher Vivell is staying put",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-christopher-vivell-37938430",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 15:55:38 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd wonderkid removed from squad as training ground behaviour called out",
+      "items": [
+        {
+          "title": "Man Utd wonderkid removed from squad as training ground behaviour called out",
+          "summary": "Manchester United fans wanted him in the starting XI",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-chido-obi-37937569",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 13:12:48 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Luke Littler admits he'd trade PDC World Championship to save Man Utd from relegation",
+      "items": [
+        {
+          "title": "Luke Littler admits he'd trade PDC World Championship to save Man Utd from relegation",
+          "summary": "Luke Littler is eyeing a historic PDC World Championship treble - but the Manchester United fan would swap another Ally Pally triumph in order to save the Red Devils",
+          "url": "https://www.mirror.co.uk/sport/football/news/luke-littler-man-utd-relegation-37935606",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 08:46:32 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd news: Jason Wilcox starts exodus as axed figure lands exciting new job",
+      "items": [
+        {
+          "title": "Man Utd news: Jason Wilcox starts exodus as axed figure lands exciting new job",
+          "summary": "Jason Wilcox's exit is set to be the first of many at Manchester United",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-jason-wilcox-binnion-37935017",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 2 Dec 2026 04:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd identify new transfer target as Mauricio Pochettino takes charge after Jason Wilcox exit",
+      "items": [
+        {
+          "title": "Man Utd identify new transfer target as Mauricio Pochettino takes charge after Jason Wilcox exit",
+          "summary": "Manchester United are preparing to sign players in the January transfer window, with a striker on Mauricio Pochettino's wish list due to Benjamin Sesko's unavailability",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-roberto-fernandez-37935161",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 1 Dec 2026 22:31:02 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Michael Carrick ally lands first managerial job just days after leaving Man Utd",
+      "items": [
+        {
+          "title": "Michael Carrick ally lands first managerial job just days after leaving Man Utd",
+          "summary": "Michael Carrick's coaching staff all left Manchester United when he was sacked in November and Travis Binnion has landed on his feet at League One side Blackpool",
+          "url": "https://www.mirror.co.uk/sport/football/news/carrick-man-utd-binnion-blackpool-37934933",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 1 Dec 2026 20:08:37 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Jason Wilcox ‘blames Sir Jim Ratcliffe’ as reason for Man Utd exit revealed",
+      "items": [
+        {
+          "title": "Jason Wilcox ‘blames Sir Jim Ratcliffe’ as reason for Man Utd exit revealed",
+          "summary": "Manchester United are on the hunt for a new director of football after Jason Wilcox's exit was confirmed",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-wilcox-ratcliffe-sacked-37934597",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 1 Dec 2026 17:50:50 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+      "items": [
+        {
+          "title": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+          "summary": "<p>Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation</p><p>Twelve Premier League games in, Manchester United are in the miserable position of 19th, on to their second head coach, have sacked the director of football and boast one win. Fury at Old Trafford is growing, recent defeats have focused on the hierarchy’s failure and <a href=\"https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism\">Jason Wilcox’s exit</a> on Tuesday was a further sign that the problems run deep.</p><p>There are demands for the chief executive, Omar Berrada, to follow Wilcox out. The banners in the Stretford End have been easy to spot, amid an expanding backdrop of green and gold in protest at the Glazers and Jim Ratcliffe. “Good Riddance Berrada and Wilcox,” read one. “We Don’t Want A New Stadium, We Want New Owners,” read another.</p> <a href=\"https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 08:00:26 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+      "items": [
+        {
+          "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+          "summary": "<p>As, late in the second half, Manchester United forfeited possession in a dangerous area and Newcastle attacked yet again, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head.</p><p>After three Premier League games and three defeats, the former US head coach looks to be starting to appreciate the sheer scale of the challenge he has accepted at Old Trafford.</p> <a href=\"https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 22:18:21 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+      "items": [
+        {
+          "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+          "summary": "<p>Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s ills</p><p>Twenty-four hours before <a href=\"https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism\">Jason Wilcox departed as director of football</a>, Manchester United’s latest head coach said: “We need to build the right environment.” Mauricio Pochettino is correct. Most observers of the United circus see a club with major fault lines that have to be reconstructed as a best-in-class organisation.</p><p>Yet to do so means expunging the factions inside United, the Ineos-led power base of Sir Jim Ratcliffe, the minority owner, and the six Glazer siblings, the majority proprietors who have saddled the club with debt of about £1.1bn. Wilcox leaving was met with understandable rejoicing from fans but it will not solve the ills because he is merely the latest fall guy of Ratcliffe’s quasi-farcical reign as United’s sporting controller.</p> <a href=\"https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 19:55:53 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO - Football365",
+          "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1RCV2VDREJFb0dwWGpiRE9HUVZkTDVNUzU5ZHZWUC1JUWFWSF9GTEFYLTBJUUVWOE5XODV6TS10Q1JzSlN0eGhESGdISms2MjhYT0FLNFVaQ1RrZkV4SGRpVWVoUm5OaVZzd0J1LUIyYUNvT2ZtTGNpb09iQkNnTk1qYkhmWnJuU1B1YnIxZ3RMVGNKWHJfbk15T1RaV1FHeGtycl8tUXh0aS0xSWxET2w1OG8xOEF3?oc=5\" target=\"_blank\">Man Utd: Sir Jim Ratcliffe reaches decision on sacking Omar Berrada as CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEVDXzJYYm9ZbnFqMWt0WVR6dmVKelc1RWVscUFyX3UxQS1ZbWw1TG5BcXdBcXRWZXN4Q3B4TWIwU3ozYkk2cGMyYXhiRHVsNC1vOEE2VXZvOUtXd2hSNWctamE4U19ZYi00RGhmNlotY3NyMzJHUjRpclpnbzAtYXBUbVZOQkJ1cmQtWGlPVTU5SjQ3MWxwVzQ4c9IBoAFBVV95cUxQSF9nejlLWmdEV3R5LWxIT1hWSU52a1lVS20wbzB4UVBpaXRLLW9hN09SVzhXeXRhZTUzamNYSS01cGpTdTh6TnpPWDZUa0dPdHpfVG1ndTQwQzNFd0N0RXZzUl9IRTk3YzdtdmZpOHFsbGxkTDJFZHZwOXRoYXZObl9ZZ1NiSnpDYjlUT3VxN0FwUkJqRXlFbVdyY2ctcExP?oc=5\" target=\"_blank\">Fabrizio Romano names “serious candidate” for Man Utd director as Red Devils have three targets for the role</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CaughtOffside</font></li><li><a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPd3dxLWFJdThVU1NyRFhMYm9aV196a080SXZhRTRSb2FsV0p4OURfeTRXVGRDei1vQ2N4SC15ZkNQcmNFWEZmUUZPX09BSm9jZGl4QXpLM0VUbmpFZ3Z4RWZERFNrTFJVYzFKLUQ3TElZSzhDRHpUZDVQQkxnTHluS0pyYVZxZGo2NFhmaGkya2dNX044R1hFbWRWWFh4NlZMQlFiXy1JcjRsQ2M4OFY1Q0U2dVFGUTdlSFN6dmFNQ1ZnX1d1Q2hlU1BKNlQ?oc=5\" target=\"_blank\">Manchester United report: Omar Berrada and Jason Wilcox exit bombshell teased by Fabrizio Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FourFourTwo</font></li></ol>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1RCV2VDREJFb0dwWGpiRE9HUVZkTDVNUzU5ZHZWUC1JUWFWSF9GTEFYLTBJUUVWOE5XODV6TS10Q1JzSlN0eGhESGdISms2MjhYT0FLNFVaQ1RrZkV4SGRpVWVoUm5OaVZzd0J1LUIyYUNvT2ZtTGNpb09iQkNnTk1qYkhmWnJuU1B1YnIxZ3RMVGNKWHJfbk15T1RaV1FHeGtycl8tUXh0aS0xSWxET2w1OG8xOEF3?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 08:14:15 GMT"
+        },
+        {
+          "title": "Man Utd: Romano reveals Ratcliffe decision on sacking Omar Berrada after Jason Wilcox exit - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOaVZrdUtuWUxMZ3Q1UmJSR0hYamZoOUhHZlFTTHMwM1RlS2NyNGxvTHl2NTVLeW1RVlE4dEtOd0JpV0RQZG5La1hHVDhHNk9Wc0FaWTR6cjBqX2U5TWFZQkI1NlczM3MzVnBzU3p0SnNpb19tcGVqVDJFbll4RjRZVmxzOURTR0NGOTB4MjZsZDRha2Z5U205WmdrYzJQdw?oc=5\" target=\"_blank\">Man Utd: Romano reveals Ratcliffe decision on sacking Omar Berrada after Jason Wilcox exit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVZrdUtuWUxMZ3Q1UmJSR0hYamZoOUhHZlFTTHMwM1RlS2NyNGxvTHl2NTVLeW1RVlE4dEtOd0JpV0RQZG5La1hHVDhHNk9Wc0FaWTR6cjBqX2U5TWFZQkI1NlczM3MzVnBzU3p0SnNpb19tcGVqVDJFbll4RjRZVmxzOURTR0NGOTB4MjZsZDRha2Z5U205WmdrYzJQdw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 07:15:30 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Signing of Germany int'l in January now 'one to follow' after Wilcox sack - Fabrizio Romano - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Signing of Germany int'l in January now 'one to follow' after Wilcox sack - Fabrizio Romano - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDdUc3NwRkNEb29BRW02WnV5ajFGa3k5WEFwTWpwdDRwOUhyOHp0Zi10QWdDakZTRHpzUGszb3ZiQXNydFRfN3JkdkdlZ3R5d1V5V2FhS3JFYThCUjRhLVlMZWg0NlpzeHRWNGFBcEZGUkVVYk9wakxQQXlVMEdVRWl4QjRERjdlRnVtdGRZT3l1YW1mVjhzZUY0bHk2NDVyRFQ1MllyV2lWU21KVW9LazBpSU43QU9sbXR5Qg?oc=5\" target=\"_blank\">Man Utd: Signing of Germany int'l in January now 'one to follow' after Wilcox sack - Fabrizio Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDdUc3NwRkNEb29BRW02WnV5ajFGa3k5WEFwTWpwdDRwOUhyOHp0Zi10QWdDakZTRHpzUGszb3ZiQXNydFRfN3JkdkdlZ3R5d1V5V2FhS3JFYThCUjRhLVlMZWg0NlpzeHRWNGFBcEZGUkVVYk9wakxQQXlVMEdVRWl4QjRERjdlRnVtdGRZT3l1YW1mVjhzZUY0bHk2NDVyRFQ1MllyV2lWU21KVW9LazBpSU43QU9sbXR5Qg?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 19:37:11 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Richarlison to Man United update from Fabrizio Romano as Tottenham look to cash in - Spurs Web",
+      "items": [
+        {
+          "title": "Richarlison to Man United update from Fabrizio Romano as Tottenham look to cash in - Spurs Web",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnRhbWtwU3VVYmc3QjVfd05QRlE2V010MmV6a0V3MTF2MVhCQ3pxY1FwZFp3TlloOEI2U3Q3VFJCWWVjR3pfcU9STkdiNl9rcm54aWY1ZHZSZnVrV0dsVzdSZHByQ2FLVGZIdzVpVWlPLW94T0hCa2lMQy1pZkhSdzltLXdPSUYyTVNSRE5sclBISGZ6aGVxeFRkOEdoSUFwci15SmpFeTdVa2JGaGhsTmZZQXktcGlUVVpieQ?oc=5\" target=\"_blank\">Richarlison to Man United update from Fabrizio Romano as Tottenham look to cash in</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spurs Web</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnRhbWtwU3VVYmc3QjVfd05QRlE2V010MmV6a0V3MTF2MVhCQ3pxY1FwZFp3TlloOEI2U3Q3VFJCWWVjR3pfcU9STkdiNl9rcm54aWY1ZHZSZnVrV0dsVzdSZHByQ2FLVGZIdzVpVWlPLW94T0hCa2lMQy1pZkhSdzltLXdPSUYyTVNSRE5sclBISGZ6aGVxeFRkOEdoSUFwci15SmpFeTdVa2JGaGhsTmZZQXktcGlUVVpieQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 20:30:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOMnRpWm5IbXNjYWYyUExUaFBkdk5CMldOUk5TeXVyRXZTRThYQ2F2OUYxUWpMSHF3NDlfcXE0Qy1oZ1VEOWVDTjJVZ3JZNUVoUzVZeTJ1X21lZUtYb2lfV2cxSkh4VHJrcUkwSUVKYTF6VVhpckZ1a0YtcDR2cS01T19YejVZT1NScWhyTlJMd0lfNzVoenJuNElseW5lVXRNSWdJb181aEVMdmRiTnk4ZXpySy05dE5BY1YtUTh3dVppOUlnaGxWR0ZTV1NCUXh0MUZBczlfNDNMSDJDb2Q4UW9WdE41R2E3eWNpWWdONTZ3bVZCbWZ4YUJ1eWZhUWlGdzk2OUhNVWFwSnBFODZRYXF3RQ?oc=5\" target=\"_blank\">Fabrizio Romano Transfer News: Richarlison to Man Utd, Garnacho latest, Pochettino's plans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMnRpWm5IbXNjYWYyUExUaFBkdk5CMldOUk5TeXVyRXZTRThYQ2F2OUYxUWpMSHF3NDlfcXE0Qy1oZ1VEOWVDTjJVZ3JZNUVoUzVZeTJ1X21lZUtYb2lfV2cxSkh4VHJrcUkwSUVKYTF6VVhpckZ1a0YtcDR2cS01T19YejVZT1NScWhyTlJMd0lfNzVoenJuNElseW5lVXRNSWdJb181aEVMdmRiTnk4ZXpySy05dE5BY1YtUTh3dVppOUlnaGxWR0ZTV1NCUXh0MUZBczlfNDNMSDJDb2Q4UW9WdE41R2E3eWNpWWdONTZ3bVZCbWZ4YUJ1eWZhUWlGdzk2OUhNVWFwSnBFODZRYXF3RQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 07:51:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ratcliffe Keeps Omar Berrada as Manchester United CEO - cwibc.co.id",
+      "items": [
+        {
+          "title": "Ratcliffe Keeps Omar Berrada as Manchester United CEO - cwibc.co.id",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZTXVYLUdrbHVQN25FWHlFQWstS2FITFVxRk9ndTVMVTZWMGJGNkVaTnZjWS1lcHc5VGVRcUtXSXp1ZlE5VmJ0T0FLSS11Z2ZGcGtHSWpyclRzdWJYYWxFMzVn?oc=5\" target=\"_blank\">Ratcliffe Keeps Omar Berrada as Manchester United CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cwibc.co.id</font>",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZTXVYLUdrbHVQN25FWHlFQWstS2FITFVxRk9ndTVMVTZWMGJGNkVaTnZjWS1lcHc5VGVRcUtXSXp1ZlE5VmJ0T0FLSS11Z2ZGcGtHSWpyclRzdWJYYWxFMzVn?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 16:11:03 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano reveals whether Omar Berrada is facing the sack at Man Utd after Jason Wilcox exit - Sports Mole",
+      "items": [
+        {
+          "title": "Fabrizio Romano reveals whether Omar Berrada is facing the sack at Man Utd after Jason Wilcox exit - Sports Mole",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXI3MEt5YnF6UUpiaGw5UmxpYXRwdnVOWmxnNExaZ0VHcVBqQllQd05oQUFuMHhENzgzcXJNZjlHbHZFYU9MQzNnM1k4MlZEVmhtSXNXZlVpcFBxVEJZajZqZkZ0VnBRNHFuX19vdXlPd2dhVnVGQTRBZzBsM1dKWjVrSlFkM3Vid1RvcDRLUjBUaU1ZZVMyUnJJN0FBZG1xdWZHc0NSb2dteFlLZ0pRZFUtTWQ5RHRKdmt0R2Y0czhfa2VBWlhwN0R6X0VQb014Z2ZOVnJJQQ?oc=5\" target=\"_blank\">Fabrizio Romano reveals whether Omar Berrada is facing the sack at Man Utd after Jason Wilcox exit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sports Mole</font>",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcXI3MEt5YnF6UUpiaGw5UmxpYXRwdnVOWmxnNExaZ0VHcVBqQllQd05oQUFuMHhENzgzcXJNZjlHbHZFYU9MQzNnM1k4MlZEVmhtSXNXZlVpcFBxVEJZajZqZkZ0VnBRNHFuX19vdXlPd2dhVnVGQTRBZzBsM1dKWjVrSlFkM3Vid1RvcDRLUjBUaU1ZZVMyUnJJN0FBZG1xdWZHc0NSb2dteFlLZ0pRZFUtTWQ5RHRKdmt0R2Y0czhfa2VBWlhwN0R6X0VQb014Z2ZOVnJJQQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 07:51:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: 45-Year-Old Wants to Replace Jason Wilcox at Man Utd - GiveMeSport",
+      "items": [
+        {
+          "title": "Romano: 45-Year-Old Wants to Replace Jason Wilcox at Man Utd - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1mUXF6RTE0LXpMWW9mUjdXSGQ2QnZQSzB1VkJSanBWYjEtTjAwT1MtaHdyRkJYSXdjR1RWdm9pVk5UTHNNUDZxSE02SmhkZ1E0eVZQeURHZFIyOGFXODJHUGRFRnVnTDJNSGlR?oc=5\" target=\"_blank\">Romano: 45-Year-Old Wants to Replace Jason Wilcox at Man Utd</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mUXF6RTE0LXpMWW9mUjdXSGQ2QnZQSzB1VkJSanBWYjEtTjAwT1MtaHdyRkJYSXdjR1RWdm9pVk5UTHNNUDZxSE02SmhkZ1E0eVZQeURHZFIyOGFXODJHUGRFRnVnTDJNSGlR?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 10:10:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'The market is full of surprises' - Fabrizio Romano confirms Chelsea beat Man Utd to Ahanor - AllNigeriaSoccer",
+      "items": [
+        {
+          "title": "'The market is full of surprises' - Fabrizio Romano confirms Chelsea beat Man Utd to Ahanor - AllNigeriaSoccer",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNdElrbktYMll3bW1WYnFPanpjeXpmTGlfQTY3MTdwdzRPc2NIOGxWdE53Wi1Bams4ZjZta0kxS0RBenhaMlNreXM3ME9jMUNSZU5MMGlyOVhiV2w1LXMtTEVjazdHMThVYXJZV2RseUZrNmdFTUtkOVEyOTVPOUlsVl9DSWo5N21LR2x3WFJBaVExcHhZa29NdmVqQ1ZhTHQyX3JkTGdOdWpfQ0d3REhoVTZPREtDWXJ6dHhTRQ?oc=5\" target=\"_blank\">'The market is full of surprises' - Fabrizio Romano confirms Chelsea beat Man Utd to Ahanor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AllNigeriaSoccer</font>",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdElrbktYMll3bW1WYnFPanpjeXpmTGlfQTY3MTdwdzRPc2NIOGxWdE53Wi1Bams4ZjZta0kxS0RBenhaMlNreXM3ME9jMUNSZU5MMGlyOVhiV2w1LXMtTEVjazdHMThVYXJZV2RseUZrNmdFTUtkOVEyOTVPOUlsVl9DSWo5N21LR2x3WFJBaVExcHhZa29NdmVqQ1ZhTHQyX3JkTGdOdWpfQ0d3REhoVTZPREtDWXJ6dHhTRQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 13:36:05 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano names Mitchell as serious candidate to replace Wilcox at Man United - GistReel",
+      "items": [
+        {
+          "title": "Fabrizio Romano names Mitchell as serious candidate to replace Wilcox at Man United - GistReel",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmQzYUREMm5fZ21wZXRrRENNX1JKZmZKbWZQSkdIZnBZYTZ6N3NNRUVFWkFwYTdnR1FQRVE2a3pEaHpjUDFsd2hSYnluNEhWQlFOejN2eFBDVkNzODE3ZENETTk2NEFZbE1BY0tod2lwOS10cUJrUWpxLWhfZVFvNGdvbDQ0ejlKX3RlYXp5TmRrdkluZ29PQUg4SmlCZVNXamo3eTdCYmdVNzNOcnc?oc=5\" target=\"_blank\">Fabrizio Romano names Mitchell as serious candidate to replace Wilcox at Man United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GistReel</font>",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmQzYUREMm5fZ21wZXRrRENNX1JKZmZKbWZQSkdIZnBZYTZ6N3NNRUVFWkFwYTdnR1FQRVE2a3pEaHpjUDFsd2hSYnluNEhWQlFOejN2eFBDVkNzODE3ZENETTk2NEFZbE1BY0tod2lwOS10cUJrUWpxLWhfZVFvNGdvbDQ0ejlKX3RlYXp5TmRrdkluZ29PQUg4SmlCZVNXamo3eTdCYmdVNzNOcnc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 11:35:18 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "JJ Gabriel transfer from Manchester United to Real Madrid not in danger despite delays - Romano - Madrid Universal",
+      "items": [
+        {
+          "title": "JJ Gabriel transfer from Manchester United to Real Madrid not in danger despite delays - Romano - Madrid Universal",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk1IMXV6T2pjQnB6UHBuc2tFOFpYSkhocU9YLV9TUmZ3N1VkbEhEdjZFLTR5WEFXZklyUE1rZ2V2VjhKeWlocDFPelJ4Rnlxc2M2NTdKSUpyUGM5d0FZU2k1OUdmZ3l0SDVNR1dmOGVERG9qY18wM1ExTVpiM0tKMTVhVnZWODFpMURJdUFOR21WWWQydlJDZTBOc29kaExIMHhCMHVrV2YydEFpaHd2V25ZZGp6WFVVNmQzaEZEQQ?oc=5\" target=\"_blank\">JJ Gabriel transfer from Manchester United to Real Madrid not in danger despite delays - Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Madrid Universal</font>",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk1IMXV6T2pjQnB6UHBuc2tFOFpYSkhocU9YLV9TUmZ3N1VkbEhEdjZFLTR5WEFXZklyUE1rZ2V2VjhKeWlocDFPelJ4Rnlxc2M2NTdKSUpyUGM5d0FZU2k1OUdmZ3l0SDVNR1dmOGVERG9qY18wM1ExTVpiM0tKMTVhVnZWODFpMURJdUFOR21WWWQydlJDZTBOc29kaExIMHhCMHVrV2YydEFpaHd2V25ZZGp6WFVVNmQzaEZEQQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 12:08:19 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United plan to appoint new director of football in coming days — Romano - Tribuna.com",
+      "items": [
+        {
+          "title": "Man United plan to appoint new director of football in coming days — Romano - Tribuna.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWtXbGYtdTNCYXpZUm55TEU1b29xbGJ4SmN3VGlxUUtSd0tSeUZWQ0duYWxsNVBUS3VwZ2J1WS1UY1FDSnZVeHJnRHEwei0tZVdzUjNka2lvb1lVVDloY1ZlWlh6NkdLcjVpbTgxSFJLX0cxRkZlNl90eW45Y29XVkNzbXJyWjZvLWc5MFFkMW5ZTlZIX1VfRGluQ01kZ0hIX2Q4cko0RHJpV05yTXNpNFZoUdIBuAFBVV95cUxONUJXY04yV1hKRGQ1eVFHNHZyRG1nQlZTeDhPejV3Y0h1WEl2N29Yc0lHcHR5SEtXUzZHdnJ2QWczUkcxMlBYMHFUWDRHV2h2anc3WFFnVHRXMkw0bzdVQUIwaDVMMm9sXzhBMV8tQXYzVFRPVjBSWEYtTDFLbi1PMjdka2h5ZUxnUG8wMEdqMjNJZ3lEM3A3NWRpTXZOS3dIN0wydHN5MDgwS3h3UFRIWmYtUjdhZ1JQ?oc=5\" target=\"_blank\">Man United plan to appoint new director of football in coming days — Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tribuna.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWtXbGYtdTNCYXpZUm55TEU1b29xbGJ4SmN3VGlxUUtSd0tSeUZWQ0duYWxsNVBUS3VwZ2J1WS1UY1FDSnZVeHJnRHEwei0tZVdzUjNka2lvb1lVVDloY1ZlWlh6NkdLcjVpbTgxSFJLX0cxRkZlNl90eW45Y29XVkNzbXJyWjZvLWc5MFFkMW5ZTlZIX1VfRGluQ01kZ0hIX2Q4cko0RHJpV05yTXNpNFZoUdIBuAFBVV95cUxONUJXY04yV1hKRGQ1eVFHNHZyRG1nQlZTeDhPejV3Y0h1WEl2N29Yc0lHcHR5SEtXUzZHdnJ2QWczUkcxMlBYMHFUWDRHV2h2anc3WFFnVHRXMkw0bzdVQUIwaDVMMm9sXzhBMV8tQXYzVFRPVjBSWEYtTDFLbi1PMjdka2h5ZUxnUG8wMEdqMjNJZ3lEM3A3NWRpTXZOS3dIN0wydHN5MDgwS3h3UFRIWmYtUjdhZ1JQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 19:36:01 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd move would be appealing for Richarlison – Romano - Football-Talk",
+      "items": [
+        {
+          "title": "Man Utd move would be appealing for Richarlison – Romano - Football-Talk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkVqYW0zT25fMG9aR09QQmVQOEJoUXNBU1hzTHFKR2xhT1JKQUtFWG5mWnZwUld4c1RlcFpEV0Vtclc2SURmMzBwVk4tYWgwcDB3UTd0SUVzbkVNalhGdGxJeVdNMllPOThDdWV0MEhWTFM5NjNzdWFpTW13Rm1lYndlYmRWZWoyVzFMMDNvR0Q5eGV6?oc=5\" target=\"_blank\">Man Utd move would be appealing for Richarlison – Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football-Talk</font>",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkVqYW0zT25fMG9aR09QQmVQOEJoUXNBU1hzTHFKR2xhT1JKQUtFWG5mWnZwUld4c1RlcFpEV0Vtclc2SURmMzBwVk4tYWgwcDB3UTd0SUVzbkVNalhGdGxJeVdNMllPOThDdWV0MEhWTFM5NjNzdWFpTW13Rm1lYndlYmRWZWoyVzFMMDNvR0Q5eGV6?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 07:42:45 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Ornstein reveals Fernandes exit bombshell with likelihood of January transfer - 'very good chance' - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Ornstein reveals Fernandes exit bombshell with likelihood of January transfer - 'very good chance' - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWd3aHhUS1phUnBhY2FuMExuZGZSMGljNS02NlE4eHN4OG4xRjcxcnExTlRRbldET3pXRUlBVUFuMlltUTQwTjRYemNydkQwWlJzNTVKQjBzaDlnNjJKdm5OVUk2eXZRSGRIQzJSYll0c0ZDMHJaaXU2UjBtR3phYVdfSzhEanl0LUpBeDlwT0xjbl9Za0ZlSnZMZXF0NDRVVTgtQ2FTaTNsT1NPTVZ3?oc=5\" target=\"_blank\">Man Utd: Ornstein reveals Fernandes exit bombshell with likelihood of January transfer - 'very good chance'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWd3aHhUS1phUnBhY2FuMExuZGZSMGljNS02NlE4eHN4OG4xRjcxcnExTlRRbldET3pXRUlBVUFuMlltUTQwTjRYemNydkQwWlJzNTVKQjBzaDlnNjJKdm5OVUk2eXZRSGRIQzJSYll0c0ZDMHJaaXU2UjBtR3phYVdfSzhEanl0LUpBeDlwT0xjbl9Za0ZlSnZMZXF0NDRVVTgtQ2FTaTNsT1NPTVZ3?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 11:04:39 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "‘There is a very good chance…’: Ornstein issues blockbuster Man Utd transfer update over £68m star - utdreport",
+      "items": [
+        {
+          "title": "‘There is a very good chance…’: Ornstein issues blockbuster Man Utd transfer update over £68m star - utdreport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTQ0YlN1aWxCdzgtZ0NmWF8zZnlzU1FPSllCem9EaFBiQ2NTbnVXdjJ1MzdOazFjaWx5N1NfbkxIdHRPMjJMcFdjTkVGSWdQX2lrclZ5WmQtSkNCUk9faHNNSXZBTjU0YjZUaDBlTEJYQUNMeHN2ZmxJSUNHYndSbWlmMWwxTmvSAYwBQVVfeXFMTld5X05BNU9kQl9IVTUzQWt6N055UGtPcDlEeENlZWRqdUNvamE1RkZsZmozNWZzSEtGaWpqRUxROFNvOEdXRUQ1Z2RvQ01Rd0lkZ053U2NOUjNKQklNcVV1R1htTWtxNG54YVBZSXdjQ3RseDhrVFJOYnJrd2pFSXNkU0lfNGhrVHowaVM?oc=5\" target=\"_blank\">‘There is a very good chance…’: Ornstein issues blockbuster Man Utd transfer update over £68m star</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">utdreport</font>",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTQ0YlN1aWxCdzgtZ0NmWF8zZnlzU1FPSllCem9EaFBiQ2NTbnVXdjJ1MzdOazFjaWx5N1NfbkxIdHRPMjJMcFdjTkVGSWdQX2lrclZ5WmQtSkNCUk9faHNNSXZBTjU0YjZUaDBlTEJYQUNMeHN2ZmxJSUNHYndSbWlmMWwxTmvSAYwBQVVfeXFMTld5X05BNU9kQl9IVTUzQWt6N055UGtPcDlEeENlZWRqdUNvamE1RkZsZmozNWZzSEtGaWpqRUxROFNvOEdXRUQ1Z2RvQ01Rd0lkZ053U2NOUjNKQklNcVV1R1htTWtxNG54YVBZSXdjQ3RseDhrVFJOYnJrd2pFSXNkU0lfNGhrVHowaVM?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 05:32:07 GMT"
+        },
+        {
+          "title": "‘There is a very good chance…’: Ornstein issues blockbuster Man Utd transfer update over £68m star - LiveScore",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxON2NDeU9pTTNUY0VHRHVFejZaNkNoZWJSVU9xLXc2R1FLNW9fWmhQRDMyWWRmV2hoM0dLU3BnMzJSVTNKTmRUcXg5dHBuTUJ1VGhTSXp2UUVQWFdQLUlodjk5WDBReVVfcUM1QktHSEF6RnhFMFJ5OEVEeHphOXNlMjBDbFV6MWp3aWVPbEpkTWdiTDdDV1FCSzFTUzBWOGlhS1hJbmllcV9EbEF1cVF1YXVYdTFLMDlncTkxcWpjSm94bXdobnBkS3ZtMDBwTGllMkx3ci1xSEZXTjVaeU1Ta1lrZ3A4RlVUNGxrektLYkNwc2hX?oc=5\" target=\"_blank\">‘There is a very good chance…’: Ornstein issues blockbuster Man Utd transfer update over £68m star</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveScore</font>",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxON2NDeU9pTTNUY0VHRHVFejZaNkNoZWJSVU9xLXc2R1FLNW9fWmhQRDMyWWRmV2hoM0dLU3BnMzJSVTNKTmRUcXg5dHBuTUJ1VGhTSXp2UUVQWFdQLUlodjk5WDBReVVfcUM1QktHSEF6RnhFMFJ5OEVEeHphOXNlMjBDbFV6MWp3aWVPbEpkTWdiTDdDV1FCSzFTUzBWOGlhS1hJbmllcV9EbEF1cVF1YXVYdTFLMDlncTkxcWpjSm94bXdobnBkS3ZtMDBwTGllMkx3ci1xSEZXTjVaeU1Ta1lrZ3A4RlVUNGxrektLYkNwc2hX?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 06:24:23 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United director of recruitment Christopher Vivell extends contract - The Athletic - The New York Times",
+      "items": [
+        {
+          "title": "Manchester United director of recruitment Christopher Vivell extends contract - The Athletic - The New York Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNenYwOHdzX2JXZ2Q3Smh0cXF4LTRnTms5LTM4djdGMFFrM3hzWHo2UjdPOU9DRVlYNFpVU0VNUnIyeVRqSXZRMnlTaXRNUHF0VFlMczF6c20tNnhIMzl2Zi0yeS1yaVRDY0U3UjNhUWg4M1lVMHgxTzJFZlZhSlUwS0RKU3NlUkNvRmRPV2RPM1praDFMU28zWjYtTzd4WG8?oc=5\" target=\"_blank\">Manchester United director of recruitment Christopher Vivell extends contract - The Athletic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenYwOHdzX2JXZ2Q3Smh0cXF4LTRnTms5LTM4djdGMFFrM3hzWHo2UjdPOU9DRVlYNFpVU0VNUnIyeVRqSXZRMnlTaXRNUHF0VFlMczF6c20tNnhIMzl2Zi0yeS1yaVRDY0U3UjNhUWg4M1lVMHgxTzJFZlZhSlUwS0RKU3NlUkNvRmRPV2RPM1praDFMU28zWjYtTzd4WG8?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 15:11:29 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd choose FIVE top targets to replace Wilcox as Ornstein reveals damning appointment timeline - Football365",
+      "items": [
+        {
+          "title": "Man Utd choose FIVE top targets to replace Wilcox as Ornstein reveals damning appointment timeline - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlppMjVoNUpqdnp3OWsxT0VqTXNXVUVuX0FydS1WVkdwOEdIYTRBVHVSeFd2R190cHVUemt2dkl4S0E4V01oOXJwNF9sczVnMENfMm5SU3pUVzhvWHFVOFItVF9TcGtlNDFDLWZ0VkJ2eGt6d3dDTjVRaGlTWGxZQ2F3NXhzWno3X0dZcmNTX3BLd1pKVUtGQUNlQjAtLUp4Qzdnb2lxV2F1N0Z5LUhwVi1lU3RRdmd1SjNzR0ZIbnYxTEE?oc=5\" target=\"_blank\">Man Utd choose FIVE top targets to replace Wilcox as Ornstein reveals damning appointment timeline</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlppMjVoNUpqdnp3OWsxT0VqTXNXVUVuX0FydS1WVkdwOEdIYTRBVHVSeFd2R190cHVUemt2dkl4S0E4V01oOXJwNF9sczVnMENfMm5SU3pUVzhvWHFVOFItVF9TcGtlNDFDLWZ0VkJ2eGt6d3dDTjVRaGlTWGxZQ2F3NXhzWno3X0dZcmNTX3BLd1pKVUtGQUNlQjAtLUp4Qzdnb2lxV2F1N0Z5LUhwVi1lU3RRdmd1SjNzR0ZIbnYxTEE?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 07:31:54 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Jason Wilcox leaves Man United as reason behind departure emerges - David Ornstein, Fabrizio Romano - The Peoples Person",
+      "items": [
+        {
+          "title": "Jason Wilcox leaves Man United as reason behind departure emerges - David Ornstein, Fabrizio Romano - The Peoples Person",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1J1NlM4UnEtRl9LUzZhZmRiUVJZWVhyQWU2cW5zS3NKT0t1TERtUDMzZnZfSkpaeEVReEVSUzA1SXl3VElZeVdnVWFPMDNfYUhWMGZ0S2x0eTkzWTcyWG1SRXNwVThWSkJEVjRCTjMtZDJFM3FiMkNUQ0V1Zi1RNDhqVk5LYUlYZ1ZqaTZneEZfWllBT0RzRHFqRnhUUHkyOEE?oc=5\" target=\"_blank\">Jason Wilcox leaves Man United as reason behind departure emerges - David Ornstein, Fabrizio Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Peoples Person</font>",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1J1NlM4UnEtRl9LUzZhZmRiUVJZWVhyQWU2cW5zS3NKT0t1TERtUDMzZnZfSkpaeEVReEVSUzA1SXl3VElZeVdnVWFPMDNfYUhWMGZ0S2x0eTkzWTcyWG1SRXNwVThWSkJEVjRCTjMtZDJFM3FiMkNUQ0V1Zi1RNDhqVk5LYUlYZ1ZqaTZneEZfWllBT0RzRHFqRnhUUHkyOEE?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 12:18:33 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein gives worrying update over Bruno Fernandes' Man Utd future - LiveScore",
+      "items": [
+        {
+          "title": "David Ornstein gives worrying update over Bruno Fernandes' Man Utd future - LiveScore",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPODFhd29DZkFFbDV5OTMwejFtaUVIQTJIWWRObW05a2JYSlFrNHU0N0lJa1ctZ1ZWcWlIT3Q5a29wTFlYeFFUZkRicXY0MTdhUEdNWkVZNnJ6NmxqVGtvdUgtM0lfT0R4bGxTTDJJVEN1ZnRIbGQ5WTlWQWZ5dFh6M0NxOWtUbjVWa0NjbFVpVVJRMmpTTnlXY1dXbGtSRDdWakVSLWZUNDFQY01obVhsOWJBSlpfX2dLYURWNHZXemFRTHpRdmhQVUE1a0xHRmlwTmtVZzhVX2ZJeUYtMlBSdFBoRQ?oc=5\" target=\"_blank\">David Ornstein gives worrying update over Bruno Fernandes' Man Utd future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveScore</font>",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPODFhd29DZkFFbDV5OTMwejFtaUVIQTJIWWRObW05a2JYSlFrNHU0N0lJa1ctZ1ZWcWlIT3Q5a29wTFlYeFFUZkRicXY0MTdhUEdNWkVZNnJ6NmxqVGtvdUgtM0lfT0R4bGxTTDJJVEN1ZnRIbGQ5WTlWQWZ5dFh6M0NxOWtUbjVWa0NjbFVpVVJRMmpTTnlXY1dXbGtSRDdWakVSLWZUNDFQY01obVhsOWJBSlpfX2dLYURWNHZXemFRTHpRdmhQVUE1a0xHRmlwTmtVZzhVX2ZJeUYtMlBSdFBoRQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 14:09:55 GMT"
+        },
+        {
+          "title": "David Ornstein provides surprise update on Bruno Fernandes' future at Manchester United - Sportskeeda",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOejVQcnJZQTcwX0pCbzFOZS1YZW9QNU91V2gtaVd2dnVWWDFVUEZlWjNLbFREWmdMRGRmQzR2VERXcFB4NGJ2SDdpVFp6VUJnNkozOE4wMVplWXNDbUFTMHJmcUp3cVJUM0lVOFZERmJzejREZW5jYTlGN1RqVzFubmtYQkJ6V0NpSVFLYUFhWG9JbXBXN0xxZm1pQ2FvdWc2ZVFpWWN6ZEphWkpUcFF2NG5vWEk0NzM3Y1NhWVU5SQ?oc=5\" target=\"_blank\">David Ornstein provides surprise update on Bruno Fernandes' future at Manchester United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sportskeeda</font>",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOejVQcnJZQTcwX0pCbzFOZS1YZW9QNU91V2gtaVd2dnVWWDFVUEZlWjNLbFREWmdMRGRmQzR2VERXcFB4NGJ2SDdpVFp6VUJnNkozOE4wMVplWXNDbUFTMHJmcUp3cVJUM0lVOFZERmJzejREZW5jYTlGN1RqVzFubmtYQkJ6V0NpSVFLYUFhWG9JbXBXN0xxZm1pQ2FvdWc2ZVFpWWN6ZEphWkpUcFF2NG5vWEk0NzM3Y1NhWVU5SQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 19:25:00 GMT"
+        },
+        {
+          "title": "David Ornstein gives worrying update over Bruno Fernandes' Man Utd future - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjVnUDFKdlZLV0cxaWNFLXc4emdzZjNCWHVZaVBOTldIQ1RhOTlkSDdYSUlvdmtkTGpLRTVSZi1tdkNJV2ZrN25HNV9rSG9lZlRycWFzNHRESVozWXlNSVJrOU5qSFJ4THI1V1Vmd29QcTRoUzEwZjdNZzhSemRYN25mVHM4dTlGZFppdGZUdjQ4N2l1X3RaM1hnN0NiUXNfUk9CdzFqbEFtNHNUaE1EWnA4S2EteTFPQ3lnNnU3SlE3ZHJ2M2ZWMGE3dEdBQW9GU3hZbQ?oc=5\" target=\"_blank\">David Ornstein gives worrying update over Bruno Fernandes' Man Utd future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjVnUDFKdlZLV0cxaWNFLXc4emdzZjNCWHVZaVBOTldIQ1RhOTlkSDdYSUlvdmtkTGpLRTVSZi1tdkNJV2ZrN25HNV9rSG9lZlRycWFzNHRESVozWXlNSVJrOU5qSFJ4THI1V1Vmd29QcTRoUzEwZjdNZzhSemRYN25mVHM4dTlGZFppdGZUdjQ4N2l1X3RaM1hnN0NiUXNfUk9CdzFqbEFtNHNUaE1EWnA4S2EteTFPQ3lnNnU3SlE3ZHJ2M2ZWMGE3dEdBQW9GU3hZbQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 12:04:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXBvcDZqckgxb1JIMS1XZVl4OTVjaWlSTHNtY2FIOFlxZkFZejhrNUFoWEtIMzJfNnNPcTFiT2otSVpKeUZZZFdPaVhldWpWRURoSU1sR3BGMVBGOU9iT3ZTdndIUTNlVDIyTEh0UlZxQmJTWTVlT2FPTENwY1ltMV9hbjdaS2U3TGZFXzF0dGJsUkdUZjg0eTAyckFHdlFWX1M5TUN2WWQ3aEhRNW5YSmZKMC1lUQ?oc=5\" target=\"_blank\">Man Utd: Ornstein reveals Vivell new contract details as shake-up sees Joel Glazer emerge in fresh role</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXBvcDZqckgxb1JIMS1XZVl4OTVjaWlSTHNtY2FIOFlxZkFZejhrNUFoWEtIMzJfNnNPcTFiT2otSVpKeUZZZFdPaVhldWpWRURoSU1sR3BGMVBGOU9iT3ZTdndIUTNlVDIyTEh0UlZxQmJTWTVlT2FPTENwY1ltMV9hbjdaS2U3TGZFXzF0dGJsUkdUZjg0eTAyckFHdlFWX1M5TUN2WWQ3aEhRNW5YSmZKMC1lUQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 09:32:47 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Official: Jason Wilcox leaves role as Man Utd director of football - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Official: Jason Wilcox leaves role as Man Utd director of football - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbWVYOGJtdE41djUzdEE0eS1HRTJPRUxTOFRDYndaU0tCU1I3ZHhhb1RDVTlzR0FpQ2w2eFFoSm8xT3lSeEdyU09ycDd2SUZpWG9jaFBQVUhYbUU1bnNTam9Ic2E4Wkp1NnFabmhvdkVvckhzWXBTSVpqTTE2NEc0OV9BYWEtd18xN3NaQm9wblAySUdzdjJ4YWptNFd4TnJqNUVfM09TZmVlaHZPR0FkYi1uc09EcjdJX0pLLTVhaEJFc2FTWnNpUFQzVWxmd2oxMldwMDhFZldvRUdxb3E2UjV3?oc=5\" target=\"_blank\">Official: Jason Wilcox leaves role as Man Utd director of football</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbWVYOGJtdE41djUzdEE0eS1HRTJPRUxTOFRDYndaU0tCU1I3ZHhhb1RDVTlzR0FpQ2w2eFFoSm8xT3lSeEdyU09ycDd2SUZpWG9jaFBQVUhYbUU1bnNTam9Ic2E4Wkp1NnFabmhvdkVvckhzWXBTSVpqTTE2NEc0OV9BYWEtd18xN3NaQm9wblAySUdzdjJ4YWptNFd4TnJqNUVfM09TZmVlaHZPR0FkYi1uc09EcjdJX0pLLTVhaEJFc2FTWnNpUFQzVWxmd2oxMldwMDhFZldvRUdxb3E2UjV3?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 12:22:08 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Vivell reportedly gets a new Manchester United deal, not a new job - Digg",
+      "items": [
+        {
+          "title": "Vivell reportedly gets a new Manchester United deal, not a new job - Digg",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HU2FnalVXZ1RoNHgxbXA5UHp4Yzdjdk5xSEJOUlN3X0s0bjV0QTVoMGVvQ1NyeU9hYmxBaFdqNFl2Y3MzLTV3?oc=5\" target=\"_blank\">Vivell reportedly gets a new Manchester United deal, not a new job</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Digg</font>",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HU2FnalVXZ1RoNHgxbXA5UHp4Yzdjdk5xSEJOUlN3X0s0bjV0QTVoMGVvQ1NyeU9hYmxBaFdqNFl2Y3MzLTV3?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 13:19:35 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United Retain Christopher Vivell After Wilcox Exit - cwibc.co.id",
+      "items": [
+        {
+          "title": "Manchester United Retain Christopher Vivell After Wilcox Exit - cwibc.co.id",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBYMzd6eEk1NUNJOXlyZWphQUNrSzNJd3NoYVc3Y3Y3ZXVKUE1iTkE1ZW84WW1FOEU2MEY1Z0ZSX21QNS0zT21OYU5MeW9KQzhRRmdhMVF3VWYxTXdNSmF3UnBfelpFWjM5dlZEb0dmVVZLN0JT?oc=5\" target=\"_blank\">Manchester United Retain Christopher Vivell After Wilcox Exit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cwibc.co.id</font>",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYMzd6eEk1NUNJOXlyZWphQUNrSzNJd3NoYVc3Y3Y3ZXVKUE1iTkE1ZW84WW1FOEU2MEY1Z0ZSX21QNS0zT21OYU5MeW9KQzhRRmdhMVF3VWYxTXdNSmF3UnBfelpFWjM5dlZEb0dmVVZLN0JT?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 15:05:56 GMT"
+        },
+        {
+          "title": "Manchester United Extend Christopher Vivell Contract After Wilcox Exit - SuaraGarut.ID",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBTak9JMUM5RzNEZUNRY2NobG5QN2dIMDc4Ul9EeXdKRWFrQzczNFlGTk5iN3prbzVRbE9nb1hUTnptSG83N1lwMmo0cUFVMWVyRVd0emNjcThiT1pvXzZuQ0V4RlhwaGFRTzFUd2xVUG5IbG0yRllj?oc=5\" target=\"_blank\">Manchester United Extend Christopher Vivell Contract After Wilcox Exit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SuaraGarut.ID</font>",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTak9JMUM5RzNEZUNRY2NobG5QN2dIMDc4Ul9EeXdKRWFrQzczNFlGTk5iN3prbzVRbE9nb1hUTnptSG83N1lwMmo0cUFVMWVyRVd0emNjcThiT1pvXzZuQ0V4RlhwaGFRTzFUd2xVUG5IbG0yRllj?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 15:00:40 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United director of football Jason Wilcox leaves the club - Yahoo Sports",
+      "items": [
+        {
+          "title": "Manchester United director of football Jason Wilcox leaves the club - Yahoo Sports",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPS2NVUEd5N0lPM2ZxTFl1ajE3Ti1Pb2VIeTFHQVd3N1A4X0s1aHEtcjlrOG0xUzQyaGh0V243RGZyUWhXYU5aa3k0WW9FMlc1cUU1US11MDRQTkVxXzVqQnpPZGFjNENiZ21tbDlvR014ek9TYktHZmQtMEpOSktzN05OWHRCajdqampxbmltS3NBcWQ0eXJjOTU3UVVOZw?oc=5\" target=\"_blank\">Manchester United director of football Jason Wilcox leaves the club</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2NVUEd5N0lPM2ZxTFl1ajE3Ti1Pb2VIeTFHQVd3N1A4X0s1aHEtcjlrOG0xUzQyaGh0V243RGZyUWhXYU5aa3k0WW9FMlc1cUU1US11MDRQTkVxXzVqQnpPZGFjNENiZ21tbDlvR014ek9TYktHZmQtMEpOSktzN05OWHRCajdqampxbmltS3NBcWQ0eXJjOTU3UVVOZw?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 00:00:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Wilcox out at Man United during ‘traumatic period’ - NBC Sports",
+      "items": [
+        {
+          "title": "Wilcox out at Man United during ‘traumatic period’ - NBC Sports",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkdFT3pPNDhXT21BaEhzTTZtVmpWSmctNEcyM0pldHRsU2hoTDRVVjZvMDV6ckVaZmlhSVRSNHpsaU00alRNaGI1d0ZWeEc3aE1GbjdiTEJTc1F4MnY0UW5HMkpoazJpbWNoUXVIRXFpcGo1ZGVaUkhQNWlDUnNEZWV5cTBaMzBybzZVcDZwaEVkeE9oa2ZXNk40SmxvcEtqYU81LTY1Q21FUnBLblA3VS1rNlc4ZDRnUkJDdHR4WDF6NVU?oc=5\" target=\"_blank\">Wilcox out at Man United during ‘traumatic period’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC Sports</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkdFT3pPNDhXT21BaEhzTTZtVmpWSmctNEcyM0pldHRsU2hoTDRVVjZvMDV6ckVaZmlhSVRSNHpsaU00alRNaGI1d0ZWeEc3aE1GbjdiTEJTc1F4MnY0UW5HMkpoazJpbWNoUXVIRXFpcGo1ZGVaUkhQNWlDUnNEZWV5cTBaMzBybzZVcDZwaEVkeE9oa2ZXNk40SmxvcEtqYU81LTY1Q21FUnBLblA3VS1rNlc4ZDRnUkJDdHR4WDF6NVU?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 01 Dec 2026 20:37:13 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United Handed Major Bruno Fernandes Exit Update - New Telegraph",
+      "items": [
+        {
+          "title": "Man United Handed Major Bruno Fernandes Exit Update - New Telegraph",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWxWT2YyVEVQall2TzMxZ05aUV9HcGlvV2JiZnJaX1daTjRUZWV0THJDRWVHblhPT3ZKOXZ3YkQ1djJnb2NBOWNEZzZJUHI3OFdHcWt1TlRLbTF5S01XSUV2SklDeXBCeHpOQUhuT0E1WURFZDJFZzlHaGNMSkpfeXNKZnlRZw?oc=5\" target=\"_blank\">Man United Handed Major Bruno Fernandes Exit Update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New Telegraph</font>",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWxWT2YyVEVQall2TzMxZ05aUV9HcGlvV2JiZnJaX1daTjRUZWV0THJDRWVHblhPT3ZKOXZ3YkQ1djJnb2NBOWNEZzZJUHI3OFdHcWt1TlRLbTF5S01XSUV2SklDeXBCeHpOQUhuT0E1WURFZDJFZzlHaGNMSkpfeXNKZnlRZw?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 14:36:01 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "The end of an era at Old Trafford? Bruno Fernandes increasingly likely to leave Manchester United in 2027 - Dailysports",
+      "items": [
+        {
+          "title": "The end of an era at Old Trafford? Bruno Fernandes increasingly likely to leave Manchester United in 2027 - Dailysports",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXFJdWVrYWVLSng2VjhhWGhKb2RXejAtY0RXSDdwZkdrSTc4YUtjYnFXUVJndkpHQjZXRS01THJ5VFp6VUVwSHhmYlJEVVVLQm9NRjZYNlNtRkFCZ1BCVS1VZWNGc2prVms3Rk1BNGwxZXdCMll3UnhMbEl3MktHcjFIbnJSR2swUnppSzFxMlBmZGNtSmFaTFZQRnZPZjVaODN4bHA3ZFB2OWlxaTF6c0JSenNBbEJoWTFXRVFZZHE4Um04MTc2bmVVc2R6ak0?oc=5\" target=\"_blank\">The end of an era at Old Trafford? Bruno Fernandes increasingly likely to leave Manchester United in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dailysports</font>",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXFJdWVrYWVLSng2VjhhWGhKb2RXejAtY0RXSDdwZkdrSTc4YUtjYnFXUVJndkpHQjZXRS01THJ5VFp6VUVwSHhmYlJEVVVLQm9NRjZYNlNtRkFCZ1BCVS1VZWNGc2prVms3Rk1BNGwxZXdCMll3UnhMbEl3MktHcjFIbnJSR2swUnppSzFxMlBmZGNtSmFaTFZQRnZPZjVaODN4bHA3ZFB2OWlxaTF6c0JSenNBbEJoWTFXRVFZZHE4Um04MTc2bmVVc2R6ak0?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 02 Dec 2026 16:43:39 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "BBC journalist spots what Mauricio Pochettino did straight after Luke Shaw’s costly mistake vs Newcastle",
+      "items": [
+        {
+          "title": "BBC journalist spots what Mauricio Pochettino did straight after Luke Shaw’s costly mistake vs Newcastle",
+          "summary": "<p>Malick Thiaw walked straight through Manchester United’s midfield before threading a slide-rule pass to Harvey Barnes, who gave Newcastle United a 1–0 half-time lead at St James’ Park as Mauricio Pochettino’s nightmare start continues. After a bright opening 25 minutes in which United pressed aggressively and looked disciplined out of possession, the visitors were undone [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/02/mauricio-pochettino-luke-shaw-error-reaction-man-united-newcastle/\">BBC journalist spots what Mauricio Pochettino did straight after Luke Shaw&#8217;s costly mistake vs Newcastle</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/02/mauricio-pochettino-luke-shaw-error-reaction-man-united-newcastle/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 02 Dec 2026 21:37:47 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Arsenal & Man United among clubs chasing world class talent as transfer decision made",
+      "items": [
+        {
+          "title": "Arsenal & Man United among clubs chasing world class talent as transfer decision made",
+          "summary": "<p>Arsenal and Manchester United are reportedly among the clubs interested in Bournemouth forward Eli Junior Kroupi. According to journalist Fabrice Hawkins, the talented young France international will not be leaving Bournemouth this January as they&#8217;re not yet ready to sell the rising star. That could perhaps change by next summer, however, with Hawkins stating that [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/02/arsenal-and-man-united-eye-eli-junior-kroupi-transfer/\">Arsenal &#038; Man United among clubs chasing world class talent as transfer decision made</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/02/arsenal-and-man-united-eye-eli-junior-kroupi-transfer/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 02 Dec 2026 11:28:06 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Sources: Six clubs eyeing Manchester United star but Pochettino’s a big fan",
+      "items": [
+        {
+          "title": "Sources: Six clubs eyeing Manchester United star but Pochettino’s a big fan",
+          "summary": "<p>Marcus Rashford should soon be back from injury and it’s expected that he could become a key player under new Manchester United manager Mauricio Pochettino. However, that’s not a given, with Man Utd also under pressure to strengthen this January and get themselves away from the relegation zone after the nightmare start they’ve had. This [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/02/marcus-rashford-transfer-suitors/\">Sources: Six clubs eyeing Manchester United star but Pochettino&#8217;s a big fan</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/02/marcus-rashford-transfer-suitors/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 02 Dec 2026 10:56:23 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 76,
+    "story_count": 67
+  }
+}
