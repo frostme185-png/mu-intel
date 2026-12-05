@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:51:11.538007+00:00",
+  "match_data": {
+    "collected_at": "2026-12-05T08:51:06.656445+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Man-management is harder without full control of your club - Pulis",
+      "items": [
+        {
+          "title": "Man-management is harder without full control of your club - Pulis",
+          "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sat, 05 Dec 2026 07:12:34 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "We need time to change foundational damage - Pochettino",
+      "items": [
+        {
+          "title": "We need time to change foundational damage - Pochettino",
+          "summary": "Manchester United boss Mauricio Pochettino needs time to change \"foundational damage\" at the Premier League club.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6evrnvme74no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sat, 05 Dec 2026 06:28:12 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Fans will start to trust me when Man Utd win games - Pochettino",
+      "items": [
+        {
+          "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+          "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 04 Dec 2026 18:49:00 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Fernandes needs to show calmness and manners - Pochettino",
+      "items": [
+        {
+          "title": "Fernandes needs to show calmness and manners - Pochettino",
+          "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 04 Dec 2026 15:14:51 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Pochettino defends Fernandes' outbursts",
+      "items": [
+        {
+          "title": "Pochettino defends Fernandes' outbursts",
+          "summary": "Manchester United head coach Mauricio Pochettino defends the 'emotional' behaviour of captain Bruno Fernandes after criticism of his behaviour towards match officials.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck1wrzvnwgy8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 04 Dec 2026 15:13:41 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Pochettino 'realistic' on Man Utd's relegation chances",
+      "items": [
+        {
+          "title": "Pochettino 'realistic' on Man Utd's relegation chances",
+          "summary": "Manchester United boss Mauricio Pochettino says he is \"realistic\" over the prospect of relegation but \"trusts\" the club to turn their season around.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cv702ld7zx7do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 04 Dec 2026 14:43:31 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United news: Mauricio Pochettino's private plea as another staff member leaves",
+      "items": [
+        {
+          "title": "Man United news: Mauricio Pochettino's private plea as another staff member leaves",
+          "summary": "Manchester United's search for a new director of football rolls on as Mauricio Pochettino desperately looks to reverse fortunes at Old Trafford",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-transfers-pochettino-34996952",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 07:27:28 +0000"
+        },
+        {
+          "title": "Man Utd news: Mauricio Pochettino sets sights on first signing as private plea emerges",
+          "summary": "A look at the latest Manchester United headlines ahead of the visit of Coventry City to Old Trafford",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-37947049",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United news LIVE: David Beckham takeover talk as Mauricio Pochettino reunion green lit",
+      "items": [
+        {
+          "title": "Man United news LIVE: David Beckham takeover talk as Mauricio Pochettino reunion green lit",
+          "summary": "Manchester United face Coventry City in the Premier League on Saturday afternoon as Mauricio Pochettino looks for his first win with the club, but there's also work to be done off the pitch",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-beckham-35013947",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 07:54:56 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+      "items": [
+        {
+          "title": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+          "summary": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
+      "items": [
+        {
+          "title": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
+          "summary": "This week's Man Utd Notebook covers the search for a new director of football, Andre Onana's loan at Trabzonspor and a Dutch disaster for Chido Obi.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-director-search-onanas-aim-35008221",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "How Manchester United should line up vs Coventry in Premier League fixture",
+      "items": [
+        {
+          "title": "How Manchester United should line up vs Coventry in Premier League fixture",
+          "summary": "Man Utd play Coventry in the Premier League on Saturday, and our writers have shared their preferred starting XIs.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35008689",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester United",
+      "items": [
+        {
+          "title": "Mauricio Pochettino tells Bruno Fernandes to change approach at Manchester United",
+          "summary": "Man Utd captain Bruno Fernandes had a bust-up with fourth official Bobby Madley after the defeat to Newcastle in midweek.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-tells-bruno-fernandes-35008312",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 04:00:00 +0000"
+        },
+        {
+          "title": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+          "summary": "Benjamin Sesko will be out to the New Year for Man Utd but Mauricio Pochettino has already been in his ear at Carrington.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-benjamin-35008314",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 14:19:44 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Gareth Southgate 'not surprised' by Jason Wilcox exit and points out Sir Jim Ratcliffe error",
+      "items": [
+        {
+          "title": "Gareth Southgate 'not surprised' by Jason Wilcox exit and points out Sir Jim Ratcliffe error",
+          "summary": "Former England boss Gareth Southgate didn't hold back as he assessed Jason Wilcox's Manchester United exit and who could replace him as director of football",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/gareth-southgate-jason-wilcox-united-35013498",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 19:40:31 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+      "items": [
+        {
+          "title": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+          "summary": "Mauricio Pochettino and Frank Lampard will each be without some key players when they go head-to-head at Old Trafford on Saturday afternoon.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-injury-news-35012953",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 17:21:21 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "What Bruno Fernandes 'yelled at officials' in X-rated outburst before Bobby Madley bust-up",
+      "items": [
+        {
+          "title": "What Bruno Fernandes 'yelled at officials' in X-rated outburst before Bobby Madley bust-up",
+          "summary": "Red mist descended on Bruno Fernandes following Manchester United’s 2-1 defeat to Newcastle at St. James’ Park on Wednesday night.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-bobby-madley-outburst-35012324",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 16:00:16 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "5 most likely Man United buyers as David Beckham gets takeover approval",
+      "items": [
+        {
+          "title": "5 most likely Man United buyers as David Beckham gets takeover approval",
+          "summary": "David Beckham has been urged to buy Manchester United as fans grow frustrated with the Glazers and Sir Jim Ratcliffe, although there are other options to be explored",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-beckham-glazers-ratcliffe-35011492",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 14:54:19 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino issues stark Manchester United reality check ahead of 'must-win' fixture",
+      "items": [
+        {
+          "title": "Mauricio Pochettino issues stark Manchester United reality check ahead of 'must-win' fixture",
+          "summary": "Man Utd face another crucial Premier League fixture against Coventry City on Saturday as Mauricio Pochettino attempts to drag his side out of trouble.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-issues-stark-manchester-35008320",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 14:52:26 +0000"
+        },
+        {
+          "title": "What Mauricio Pochettino said in press conference ahead of Manchester United vs Coventry",
+          "summary": "Mauricio Pochettino took questions from the media ahead of Man Utd's game against Coventry on Saturday.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-press-conference-live-35010078",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 14:39:12 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Get your new Inside Old Trafford Man Utd newsletter by Tyrone Marshall straight to your inbox",
+      "items": [
+        {
+          "title": "Get your new Inside Old Trafford Man Utd newsletter by Tyrone Marshall straight to your inbox",
+          "summary": "The Manchester Evening News is launching a new Premium newsletter for Man Utd fans and this is how you can sign up",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/inside-old-trafford-newsletter-men-35010500",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 13:10:48 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+      "items": [
+        {
+          "title": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+          "summary": "Manchester United are weighing up various options following the departure of Jason Wilcox",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35008158",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 08:25:07 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
+      "items": [
+        {
+          "title": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
+          "summary": "Bryan Mbeumo and Matheus Cunha were both named on the bench again as Man Utd played Newcastle in the Premier League on Wednesday night",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-set-alarm-bells-35002855",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United latest: Mauricio Pochettino monitoring players as star revealed to be 'livid'",
+      "items": [
+        {
+          "title": "Man United latest: Mauricio Pochettino monitoring players as star revealed to be 'livid'",
+          "summary": "Manchester United are in the midst of historically bad form and sit 19th in the Premier League table and Mauricio Pochettino has work to do",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-latest-mauricio-pochettino-35007801",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United can save millions with bargain target to solve Mauricio Pochettino problem",
+      "items": [
+        {
+          "title": "Man United can save millions with bargain target to solve Mauricio Pochettino problem",
+          "summary": "The transfer window cannot come soon enough for Manchester United, who may need to look at budget options",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-pochettino-35004226",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd legend's Premier League Hall of Fame snub exposes award's laughable priorities",
+      "items": [
+        {
+          "title": "Man Utd legend's Premier League Hall of Fame snub exposes award's laughable priorities",
+          "summary": "OPINION: Until a certain Manchester United great gets the nod, the Premier League Hall of Fame is a total farce",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-hall-of-fame-37945229",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 08:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "8 great football books for Christmas from Man United and Liverpool to Gazza and Guardiola",
+      "items": [
+        {
+          "title": "8 great football books for Christmas from Man United and Liverpool to Gazza and Guardiola",
+          "summary": "Christmas shoppers can find a selection of books ideal for football fans including best-selling memoirs and deep dives into the history of Manchester United, Liverpool, Everton and more.",
+          "url": "https://www.mirror.co.uk/sport/football/news/8-great-football-books-christmas-37938902",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sat, 5 Dec 2026 06:10:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino makes alarming Man Utd statement ahead of Coventry six-pointer",
+      "items": [
+        {
+          "title": "Mauricio Pochettino makes alarming Man Utd statement ahead of Coventry six-pointer",
+          "summary": "New Manchester United boss Mauricio Pochettino has laid out the lack of confidence his struggling players currently have ahead of their crunch clash with Coventry City",
+          "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-coventry-37946705",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 18:03:40 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Real Madrid 'amused' by Man Utd transfer interest in £67m star Nico Paz",
+      "items": [
+        {
+          "title": "Real Madrid 'amused' by Man Utd transfer interest in £67m star Nico Paz",
+          "summary": "Nico Paz is a target for Manchester United after starring for Como, piquing the interest of Real Madrid, who boast a 50 per cent sell-on clause and a buy-back option",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/madrid-nico-paz-manchester-united-37945645",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 15:01:02 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Alan Shearer says Bruno Fernandes could get Man Utd RELEGATED in brutal jibe",
+      "items": [
+        {
+          "title": "Alan Shearer says Bruno Fernandes could get Man Utd RELEGATED in brutal jibe",
+          "summary": "Bruno Fernandes has been one of several under-performers in Manchester United's abysmal start to the season, with the Red Devils languishing in the relegation zone after 13 games",
+          "url": "https://www.mirror.co.uk/sport/football/news/shearer-bruno-fernandes-manchester-united-37945204",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 13:06:29 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd news: David Beckham gets takeover green light as Red Devils stars monitored",
+      "items": [
+        {
+          "title": "Man Utd news: David Beckham gets takeover green light as Red Devils stars monitored",
+          "summary": "Former Manchester United star David Beckham has been touted as a potential new owner for the club as Mauricio Pochettino assesses his players",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-david-beckham-37943469",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 4 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+      "items": [
+        {
+          "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+          "summary": "<p>The club is just an idea that used to feel irresistible. In reality it’s only there as long as anyone cares enough to make it work</p><p>Are Manchester United in a relegation battle? Are they though? Because we’re talking Manchester United here. Not just in a battle. But in a relegation battle. Which is, as we know, the worst kind of battle there is.</p><p>This is the latest question doing the rounds, circling the pundit-sphere in every post-match dissect-a-thon. Luckily it’s not a difficult one. The answer is: yes. Obviously United can be relegated. They’re not very good. Other teams are better. You don’t get away with this for ever. Entropy is real. Everything dies, baby, that’s a fact. In the end the world will come for you.</p> <a href=\"https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 20:00:05 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
+      "items": [
+        {
+          "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
+          "summary": "<ul><li><p>Mauricio Pochettino keen to fix team’s low confidence</p></li><li><p>United have lost manager’s first three league matches</p></li></ul><p>Mauricio Pochettino believes ­that Manchester United’s “mental state” is affecting performances, with the head coach saying Saturday’s Old Trafford meeting with Coventry is a must-win game.</p><p>United have lost Pochettino’s opening three league matches 10-1 on aggregate, leaving them <a href=\"https://www.theguardian.com/football/premierleague/table\">second-bottom after 13 games</a>. The 54-year-old was asked if conceding so many goals means his players are not smelling danger. “Yeah, but this is a mental state,” he said. “When you are alert, in your peak mentally, in your best moment – this type of situation you read and sort the problem so quickly.</p> <a href=\"https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 16:27:17 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd ‘furious’ about deal that’s about to happen – Fabrizio Romano - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd ‘furious’ about deal that’s about to happen – Fabrizio Romano - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU90eUVfUFVHNTZrbmgweFBBRFpiNlFsTUIzN1JOUHZRNFh3N1RNbWpNZ0pqcDhfOE4xMlIxcVAxaU5oYTZGam5ERUNRRWNxRms5WG1GZy1wcjFyaGZpcENsUGk2VDdCM0RqWWN2ZXhFTl9mS2ZVOGRsRlJGd3gtS1pOd0JERUhkSHJVOTZZQnc5b3B2d0NQcUtPejNaTFZlcXNfLUxEQzU?oc=5\" target=\"_blank\">Man Utd ‘furious’ about deal that’s about to happen – Fabrizio Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU90eUVfUFVHNTZrbmgweFBBRFpiNlFsTUIzN1JOUHZRNFh3N1RNbWpNZ0pqcDhfOE4xMlIxcVAxaU5oYTZGam5ERUNRRWNxRms5WG1GZy1wcjFyaGZpcENsUGk2VDdCM0RqWWN2ZXhFTl9mS2ZVOGRsRlJGd3gtS1pOd0JERUhkSHJVOTZZQnc5b3B2d0NQcUtPejNaTFZlcXNfLUxEQzU?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 23:32:29 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano reveals Man Utd have been 'offered' THREE strikers as Spain star says yes to joining - Football365",
+      "items": [
+        {
+          "title": "Romano reveals Man Utd have been 'offered' THREE strikers as Spain star says yes to joining - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNQQ1c1Vk9jWTFGNEMxZjJQRWx6S2ZPRW50NWxUdDVLam1DdUJxVUZLbjc1TGJhdGNRMmVlQnBveHdfV1pnbDZTYlZOUG5LTlIxQVBUZE1kTUhZdnNBLURJR25NdG9Wc3hxSWhYWWVEQmVmNWxiclRCcG0wcVgwX3IyU1NMeGZWc3VFZ0FfbmJ1c3dkR2tqZ3BpR3htdV9LRUZuTEd6dnpxVDY0dlE?oc=5\" target=\"_blank\">Romano reveals Man Utd have been 'offered' THREE strikers as Spain star says yes to joining</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGNQQ1c1Vk9jWTFGNEMxZjJQRWx6S2ZPRW50NWxUdDVLam1DdUJxVUZLbjc1TGJhdGNRMmVlQnBveHdfV1pnbDZTYlZOUG5LTlIxQVBUZE1kTUhZdnNBLURJR25NdG9Wc3hxSWhYWWVEQmVmNWxiclRCcG0wcVgwX3IyU1NMeGZWc3VFZ0FfbmJ1c3dkR2tqZ3BpR3htdV9LRUZuTEd6dnpxVDY0dlE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 13:50:41 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "\"Furious, furious\": Fabrizio Romano provides update on Real Madrid's move for Man United youngster JJ Gabriel - The Peoples Person",
+      "items": [
+        {
+          "title": "\"Furious, furious\": Fabrizio Romano provides update on Real Madrid's move for Man United youngster JJ Gabriel - The Peoples Person",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOQW9SdTRCVV9Ib0x0dnhCUUdyLU02dm14QldhTGlxeXZCMi1nWG1jOElmaDNyczctVzJEbzhHdnpTWTQwemZ0UDNQRWxyMl8wa2JhTlI1amVkLWVFMFVnQ2RQNFpxMU9DcjNlU0c1TE5tazJxRDFTYWlKY3YxblFyNHo1dTF6bHVuM3Iyc2I5Qk5uMGF2NzkxZUN5a1B4RUozR3JudnRGT01LZGl1aVMwVHkwZmVUOWJaSFE?oc=5\" target=\"_blank\">\"Furious, furious\": Fabrizio Romano provides update on Real Madrid's move for Man United youngster JJ Gabriel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Peoples Person</font>",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQW9SdTRCVV9Ib0x0dnhCUUdyLU02dm14QldhTGlxeXZCMi1nWG1jOElmaDNyczctVzJEbzhHdnpTWTQwemZ0UDNQRWxyMl8wa2JhTlI1amVkLWVFMFVnQ2RQNFpxMU9DcjNlU0c1TE5tazJxRDFTYWlKY3YxblFyNHo1dTF6bHVuM3Iyc2I5Qk5uMGF2NzkxZUN5a1B4RUozR3JudnRGT01LZGl1aVMwVHkwZmVUOWJaSFE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sat, 05 Dec 2026 07:30:41 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd ‘step up new signing talks’ ahead of imminent transfer audition - London Evening Standard",
+      "items": [
+        {
+          "title": "Man Utd ‘step up new signing talks’ ahead of imminent transfer audition - London Evening Standard",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGVlYVVfMVFlcFJDOE9Lc2pucGZZOFNmaWY3bmJrQ1BSeDZCV1pSNjhvVXlEUWRKcU0yaVliMGNvYUM3RnlVMTNBcFBMMm5WYVNMZnlJTHNuRDA1ZUlGeTBYTU42R2tqUU1DeUlHNllWdE9iU1JDbkVqTW51NUtudzBuX0pIVGxETW9ZbHM4RXFTLUh1cVE?oc=5\" target=\"_blank\">Man Utd ‘step up new signing talks’ ahead of imminent transfer audition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">London Evening Standard</font>",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGVlYVVfMVFlcFJDOE9Lc2pucGZZOFNmaWY3bmJrQ1BSeDZCV1pSNjhvVXlEUWRKcU0yaVliMGNvYUM3RnlVMTNBcFBMMm5WYVNMZnlJTHNuRDA1ZUlGeTBYTU42R2tqUU1DeUlHNllWdE9iU1JDbkVqTW51NUtudzBuX0pIVGxETW9ZbHM4RXFTLUh1cVE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 03 Dec 2026 10:57:30 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Just in: Fabrizio Romano confirms LaLiga ‘real beast’ has been offered to Man Utd; He’s keen to join - utdreport",
+      "items": [
+        {
+          "title": "Just in: Fabrizio Romano confirms LaLiga ‘real beast’ has been offered to Man Utd; He’s keen to join - utdreport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHlUS1c5TVVEaU1YemRHdlM5OHhCQ3V2QUxFVVA2cDVfeGpxLWhJTE5RZG02bmwxT1RGWVlMM2MxT1l2QmpkLUJRTDZSUk1ESlV3Tk1TMWQwY2tYNlNReVVYWklodHpBOGtUU0t0RFRyeUhDWFJJbEs5VnN1SXJKX1BLcTNFY3JhOUcxT1dBVdIBlAFBVV95cUxNa0RUbFJ1YmJLSGVLYUtpVUZDTTFoWHJqZFhDWEJfNTNNNVBSVGU5eVNzS2VVaXZ3UDh2clRaZ1hwbUp2dVdmRHlMbUxLVC1LVjVwQkpXTU0yc1d6RGNoWnNoY1MtUUYyMEVNa21NQ1hITVpfYmptX2ZmR1Vwd3paTHJndjV1LU81dll1VnAtWjROV0JG?oc=5\" target=\"_blank\">Just in: Fabrizio Romano confirms LaLiga ‘real beast’ has been offered to Man Utd; He’s keen to join</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">utdreport</font>",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHlUS1c5TVVEaU1YemRHdlM5OHhCQ3V2QUxFVVA2cDVfeGpxLWhJTE5RZG02bmwxT1RGWVlMM2MxT1l2QmpkLUJRTDZSUk1ESlV3Tk1TMWQwY2tYNlNReVVYWklodHpBOGtUU0t0RFRyeUhDWFJJbEs5VnN1SXJKX1BLcTNFY3JhOUcxT1dBVdIBlAFBVV95cUxNa0RUbFJ1YmJLSGVLYUtpVUZDTTFoWHJqZFhDWEJfNTNNNVBSVGU5eVNzS2VVaXZ3UDh2clRaZ1hwbUp2dVdmRHlMbUxLVC1LVjVwQkpXTU0yc1d6RGNoWnNoY1MtUUYyMEVNa21NQ1hITVpfYmptX2ZmR1Vwd3paTHJndjV1LU81dll1VnAtWjROV0JG?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 13:21:35 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd signings greenlit as Romano confirms Balogun offer - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Man Utd signings greenlit as Romano confirms Balogun offer - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXJFQUxkMFNKR0ZqTG9Yd05WZDFoZEVTTHNGZWVZcGxyOU5XZzI3OTAwcjZCWmRjRzc4cXFhclV1NW5CdkJ3Vy1DbnV5UlN0NGhhRU85RUoxbWNGN2Q2TkNtSEtBRktsQU5OTnpOVS1CY3R6RUEtcjVBNUdmZE9DOEI0TkhjT1hySWptYTg4SjkzdTRjUW5pSDJTWFd1dUZmdlhucFZoNkhwdkw3MVBWQ0g1SDJJanZYbE1mSF80d3lVRUxT?oc=5\" target=\"_blank\">Man Utd signings greenlit as Romano confirms Balogun offer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXJFQUxkMFNKR0ZqTG9Yd05WZDFoZEVTTHNGZWVZcGxyOU5XZzI3OTAwcjZCWmRjRzc4cXFhclV1NW5CdkJ3Vy1DbnV5UlN0NGhhRU85RUoxbWNGN2Q2TkNtSEtBRktsQU5OTnpOVS1CY3R6RUEtcjVBNUdmZE9DOEI0TkhjT1hySWptYTg4SjkzdTRjUW5pSDJTWFd1dUZmdlhucFZoNkhwdkw3MVBWQ0g1SDJJanZYbE1mSF80d3lVRUxT?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 19:04:00 GMT"
+        },
+        {
+          "title": "Man Utd signings greenlit as Romano confirms Balogun offer - LiveScore",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR0Rvb2hYWkNWUE51bXVFdnlLRTZrd1pHem1uSEVTRDQ1OEYwaE9GeW5IWjc4WmJiTmFkVEJVYVYzN0tpVlU0cDloY3YzT1ExLU9xNFZ1LVozMWFkLTZDSmV5V0pONFNBRVhtUzY1aUViUzBWWHZsZnpFTDNOdnJKR0htQ29mcm5nX2wwYmlfTTNXeUFQWnpWWHUxWmZ1Zm5jVzQySmd2ejN1aFg2bmcwcE9yQmh5eEN5Z2VMRm1jSGpNRFBEbzVnQXYtb2Q4YUtC?oc=5\" target=\"_blank\">Man Utd signings greenlit as Romano confirms Balogun offer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveScore</font>",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR0Rvb2hYWkNWUE51bXVFdnlLRTZrd1pHem1uSEVTRDQ1OEYwaE9GeW5IWjc4WmJiTmFkVEJVYVYzN0tpVlU0cDloY3YzT1ExLU9xNFZ1LVozMWFkLTZDSmV5V0pONFNBRVhtUzY1aUViUzBWWHZsZnpFTDNOdnJKR0htQ29mcm5nX2wwYmlfTTNXeUFQWnpWWHUxWmZ1Zm5jVzQySmd2ejN1aFg2bmcwcE9yQmh5eEN5Z2VMRm1jSGpNRFBEbzVnQXYtb2Q4YUtC?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 21:01:57 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Game over for £87m trio as ruthless Pochettino clears decks for major transfer influx - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Game over for £87m trio as ruthless Pochettino clears decks for major transfer influx - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUlaam43MkpvOHZCbzdnV2w5RDFHMVFucnY4bVJoTmxjMnBPU0NfejdUNzlOdzRpZUcwRXlTQVVqMHN0RFJfVmIycFJodzVfbnJhbnVIWHpDbDd6cHFITm9xUDZEOFZ2TUFfR2tWOS1hTEs4anJ5VEMwWGVUY091eDRUUnhjdFF0YzB6THVEVEV6S3NWajlySjJDQ09VZFZmNXJmN2E5ZGp5NnN5THBqZ1d0ZTk?oc=5\" target=\"_blank\">Man Utd: Game over for £87m trio as ruthless Pochettino clears decks for major transfer influx</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUlaam43MkpvOHZCbzdnV2w5RDFHMVFucnY4bVJoTmxjMnBPU0NfejdUNzlOdzRpZUcwRXlTQVVqMHN0RFJfVmIycFJodzVfbnJhbnVIWHpDbDd6cHFITm9xUDZEOFZ2TUFfR2tWOS1hTEs4anJ5VEMwWGVUY091eDRUUnhjdFF0YzB6THVEVEV6S3NWajlySjJDQ09VZFZmNXJmN2E5ZGp5NnN5THBqZ1d0ZTk?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 10:46:24 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano confirms Manchester United’s interest in 22-year-old midfield star - LiveScore",
+      "items": [
+        {
+          "title": "Fabrizio Romano confirms Manchester United’s interest in 22-year-old midfield star - LiveScore",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREZ5M2VpUDdVM215WGtIWTdmcjRSVTNOaXY4ZGduMEdVT0RCQi1QZHp4MmRIb0NTNkFUMHktX0FDRXJKSFp0WVlBakpBX0lPaGc1c3V6cjNiMHlVM2pUYmFrWDNvRU93a0w4ak1Ga0JEREZ2SjdjOVc3Q2dnTDlXUldYbTBLUDFyWGEtZTJKUGVaUGRLZ3hvbkpuR1ZFRDE1QzJPZy0wMkFMblFycjZSNzcybVVZaWNtejNUQVZTRThDTjJiR013alRCVHJoRzhvYk5JVHFGQjVxTlUyYnF6YmF3OVY?oc=5\" target=\"_blank\">Fabrizio Romano confirms Manchester United’s interest in 22-year-old midfield star</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveScore</font>",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPREZ5M2VpUDdVM215WGtIWTdmcjRSVTNOaXY4ZGduMEdVT0RCQi1QZHp4MmRIb0NTNkFUMHktX0FDRXJKSFp0WVlBakpBX0lPaGc1c3V6cjNiMHlVM2pUYmFrWDNvRU93a0w4ak1Ga0JEREZ2SjdjOVc3Q2dnTDlXUldYbTBLUDFyWGEtZTJKUGVaUGRLZ3hvbkpuR1ZFRDE1QzJPZy0wMkFMblFycjZSNzcybVVZaWNtejNUQVZTRThDTjJiR013alRCVHJoRzhvYk5JVHFGQjVxTlUyYnF6YmF3OVY?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sat, 05 Dec 2026 04:51:06 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Sir Jim Ratcliffe not planning to sack Man Utd CEO Omar Berrada, says Fabrizio Romano - 懂球帝",
+      "items": [
+        {
+          "title": "Sir Jim Ratcliffe not planning to sack Man Utd CEO Omar Berrada, says Fabrizio Romano - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wN01qUjFOa29fd2JRalJDTDhVQ2l0SksyZGxNVnR1bVR5YWcwaUY2aDNTM3dWOTg3dVJ5a0t4aENIQ190YS1vUXU3SHY0YWM?oc=5\" target=\"_blank\">Sir Jim Ratcliffe not planning to sack Man Utd CEO Omar Berrada, says Fabrizio Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wN01qUjFOa29fd2JRalJDTDhVQ2l0SksyZGxNVnR1bVR5YWcwaUY2aDNTM3dWOTg3dVJ5a0t4aENIQ190YS1vUXU3SHY0YWM?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 11:41:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano: No imminent change to Omar Berrada's Man Utd CEO role after Jason Wilcox exit - 懂球帝",
+      "items": [
+        {
+          "title": "Fabrizio Romano: No imminent change to Omar Berrada's Man Utd CEO role after Jason Wilcox exit - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zNk9DT2NoRHlDM21Ub2h1cFlWUzNDWTEwVFpIbEJsTXBGTE1lX0dIdDZsMExTZVA1ZlBkeUR2THJOWlpFbDBKa1UxQ2FDNk0?oc=5\" target=\"_blank\">Fabrizio Romano: No imminent change to Omar Berrada's Man Utd CEO role after Jason Wilcox exit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zNk9DT2NoRHlDM21Ub2h1cFlWUzNDWTEwVFpIbEJsTXBGTE1lX0dIdDZsMExTZVA1ZlBkeUR2THJOWlpFbDBKa1UxQ2FDNk0?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 08:07:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update - Football365",
+      "items": [
+        {
+          "title": "Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5\" target=\"_blank\">Bruno Fernandes reaches verdict on 'quitting' Man Utd after David Ornstein reveals bombshell update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRqZC1EQXFhRzJDbnlSbElEMmtZS1cwcFdlZmEzN3NnYVJFRkJ1a2otUEIzTU1PM3J4c0FPRk15aENaak1DRkgxMjBaSkE3ZzU4ZTRtV19nYkxWWnBMSGNmTV9PdU5LUnBhR1hYaVdGekIxcTBSSUdoQmtHWUlYaFk5YWc1ZVIydkNZdXBQX3AwTlRoajZmUkNJMVF4RnVBQ3ZWVDFWYUZTdEprNVEzRDVuSmRlZw?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 15:26:36 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Glazers have ‘had enough’ as ‘agreement’ emerges to reclaim Man Utd control from Ratcliffe - Football365",
+      "items": [
+        {
+          "title": "Glazers have ‘had enough’ as ‘agreement’ emerges to reclaim Man Utd control from Ratcliffe - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNajZqU2R3TGx5QzVCeGhuTnUyTnRzWUdyQ2dxeWxwMFY2RVE3OG1rTkMzZ1JONGtTNko5dkpwOE1mWE0yV2Rqd2Y0RFZIN01HN0hxdjFUcnAwdVJ2dzA5aUUtYmhMc1VOcmxGNV9mdGYyVXMtLVVYWi1QMXNURXVXWUJyVzVjRWZBZEUtLS1ETE5RY2hmb1BqcWFGUF9JbVJ3cEJTRlpKcw?oc=5\" target=\"_blank\">Glazers have ‘had enough’ as ‘agreement’ emerges to reclaim Man Utd control from Ratcliffe</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajZqU2R3TGx5QzVCeGhuTnUyTnRzWUdyQ2dxeWxwMFY2RVE3OG1rTkMzZ1JONGtTNko5dkpwOE1mWE0yV2Rqd2Y0RFZIN01HN0hxdjFUcnAwdVJ2dzA5aUUtYmhMc1VOcmxGNV9mdGYyVXMtLVVYWi1QMXNURXVXWUJyVzVjRWZBZEUtLS1ETE5RY2hmb1BqcWFGUF9JbVJ3cEJTRlpKcw?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 16:44:06 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein confirms Man Utd 'agreement' between Glazer family and Sir Jim Ratcliffe amid relegation chaos - SPORTbible",
+      "items": [
+        {
+          "title": "David Ornstein confirms Man Utd 'agreement' between Glazer family and Sir Jim Ratcliffe amid relegation chaos - SPORTbible",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlVtYmFJeHpNcnl1R05tVTlHbmhHUFIySkQ1cE50c2Q5Rk1EUXVhbV90QjlySDNQZGVUbngxZHlMbEwyTUxMZXRyWmt1cmRURk1Xcng2cFVhZVppcXpJREliWXh5cGhxaWdpN2ptMUp1MG1oU1JaeTFHVG9yZnZMVEh5NUhxbmFCS1FBY3YtYjFxZktmLTBBMDVBUTAtNkVuNTJUTVNwQVEweWE5TGxaM0xKRQ?oc=5\" target=\"_blank\">David Ornstein confirms Man Utd 'agreement' between Glazer family and Sir Jim Ratcliffe amid relegation chaos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SPORTbible</font>",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlVtYmFJeHpNcnl1R05tVTlHbmhHUFIySkQ1cE50c2Q5Rk1EUXVhbV90QjlySDNQZGVUbngxZHlMbEwyTUxMZXRyWmt1cmRURk1Xcng2cFVhZVppcXpJREliWXh5cGhxaWdpN2ptMUp1MG1oU1JaeTFHVG9yZnZMVEh5NUhxbmFCS1FBY3YtYjFxZktmLTBBMDVBUTAtNkVuNTJUTVNwQVEweWE5TGxaM0xKRQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 15:07:11 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ornstein: 'Very good chance' Bruno Fernandes leaves Man Utd in 2027 - 懂球帝",
+      "items": [
+        {
+          "title": "Ornstein: 'Very good chance' Bruno Fernandes leaves Man Utd in 2027 - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bHloOFJzcGl3MEhaaVkyUDN6bXRlODNUQU5tY2tEM2gzY1Awc29MV29PM1JOdGRiTTJ5cWc0SGpsOEZjelIzVDFJNzNVYTA?oc=5\" target=\"_blank\">Ornstein: 'Very good chance' Bruno Fernandes leaves Man Utd in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11bHloOFJzcGl3MEhaaVkyUDN6bXRlODNUQU5tY2tEM2gzY1Awc29MV29PM1JOdGRiTTJ5cWc0SGpsOEZjelIzVDFJNzNVYTA?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Fri, 04 Dec 2026 11:22:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Three Man United players could leave in January as Pochettino weighs squad changes",
+      "items": [
+        {
+          "title": "Three Man United players could leave in January as Pochettino weighs squad changes",
+          "summary": "<p>Manchester United could see three players leave Old Trafford in January as Mauricio Pochettino looks to strengthen a squad fighting to stay in the Premier League. According to the Daily Mail, Ayden Heaven, Joshua Zirkzee and Lisandro Martínez are the likeliest candidates to depart. The report puts United’s January budget at around £50 million and [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/04/three-man-united-players-could-leave-in-january-pochettino/\">Three Man United players could leave in January as Pochettino weighs squad changes</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/04/three-man-united-players-could-leave-in-january-pochettino/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 04 Dec 2026 12:31:53 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 49,
+    "story_count": 45
+  }
+}
