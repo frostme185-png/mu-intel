@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:32:13.206214+00:00",
+  "match_data": {
+    "collected_at": "2026-12-07T09:32:09.023101+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "items": [
+        {
+          "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+          "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sun, 06 Dec 2026 11:59:19 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
+      "items": [
+        {
+          "title": "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
+          "summary": "Kai Rooney has been spotted driving his first car, a £46,000 Audi, after passing his driving test - outdoing Manchester United legend dad Wayne",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooney-celeb-kai-car-35019786",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 22:47:10 +0000"
+        },
+        {
+          "title": "Kai Rooney's £46k first car as he shows up dad Wayne after I'm A Celebrity revelation",
+          "summary": "Wayne Rooney's son, Kai, has been spotted in his pricey new car after passing his driving test and it's a far cry from the Manchester United legend's first motor",
+          "url": "https://www.mirror.co.uk/sport/football/news/kai-wayne-rooney-car-celeb-37950862",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 21:59:10 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Sir Alex Ferguson's thoughts on Glazers protests with clear message to Man United fans",
+      "items": [
+        {
+          "title": "Sir Alex Ferguson's thoughts on Glazers protests with clear message to Man United fans",
+          "summary": "A large group of Manchester United supporters blocked the team coach from leaving Carrington on Saturday ahead of the Premier League clash against Coventry City",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/sir-alex-fergusons-thoughts-glazers-35018274",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 08:32:05 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United news LIVE: Beckham's takeover message to Glazers as Pochettino handed boost",
+      "items": [
+        {
+          "title": "Man United news LIVE: Beckham's takeover message to Glazers as Pochettino handed boost",
+          "summary": "Mauricio Pochettino oversaw his first win as Manchester United boss against Coventry this weekend, but there is still much to do",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-beckham-glazers-35019996",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 08:07:21 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United receive huge injury boost with talented defender close to returning",
+      "items": [
+        {
+          "title": "Manchester United receive huge injury boost with talented defender close to returning",
+          "summary": "Man Utd youngster Godwill Kukokni has not played since picking up an injury in an academy fixture three months ago.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-injury-35019152",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United protests could happen again this week after fans made demand clear",
+      "items": [
+        {
+          "title": "Man United protests could happen again this week after fans made demand clear",
+          "summary": "Manchester United's win against Coventry City in the Premier League on Saturday was disrupted by fan protests and the chaos may not be over",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-protests-leipzig-coventry-35019304",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United fan turns up at Omar Berrada's house and heated exchange breaks out",
+      "items": [
+        {
+          "title": "Man United fan turns up at Omar Berrada's house and heated exchange breaks out",
+          "summary": "Manchester United chief executive Omar Berrada had an unwelcome visitor at his home, sparking serious security concerns",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-omar-berrada-protests-35019686",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 21:27:53 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Unseen Mauricio Pochettino moment with protester shows exactly why he's right Man United manager",
+      "items": [
+        {
+          "title": "Unseen Mauricio Pochettino moment with protester shows exactly why he's right Man United manager",
+          "summary": "Mauricio Pochettino did not shy away on Saturday when his Manchester United team were impacted by fan protests and one moment sums him up",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-protest-35019042",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 16:55:49 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Government minister says Manchester United protest 'not something we want to see'",
+      "items": [
+        {
+          "title": "Government minister says Manchester United protest 'not something we want to see'",
+          "summary": "Stalybridge and Hyde MP Joanthan Reynolds said he understood fans' frustrations but condemned the protest",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/government-minister-says-manchester-united-35017882",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 12:38:52 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "What the Glazers want to walk away from Man United after fan protests",
+      "items": [
+        {
+          "title": "What the Glazers want to walk away from Man United after fan protests",
+          "summary": "The Glazer family have owned Manchester United for more than two decades - but many fans are desperate for the Americans to sell the club",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-man-united-fan-protest-35017339",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 10:39:31 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd legend slams Avram Glazer for 'disgusting' comments and sends owners warning",
+      "items": [
+        {
+          "title": "Man Utd legend slams Avram Glazer for 'disgusting' comments and sends owners warning",
+          "summary": "Manchester United fans went to new extremes as they protested outside Carrington on Saturday, but it has done little to change the approach of the Glazer ownership",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-protest-glazer-sheringham-37951088",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 06:39:45 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd protesters could strike again TOMORROW after Carrington chaos promise",
+      "items": [
+        {
+          "title": "Man Utd protesters could strike again TOMORROW after Carrington chaos promise",
+          "summary": "Manchester United fans who blockaded Carrington have warned that protests will continue, with further disruption possible as early as Tuesday night",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-protests-leipzig-coventry-37950611",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 7 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd supporters' group issue ominous warning after Carrington protest - 'Not the end'",
+      "items": [
+        {
+          "title": "Man Utd supporters' group issue ominous warning after Carrington protest - 'Not the end'",
+          "summary": "A group of Manchester United fans staged a protest outside the club's training ground, Carrington, on Saturday in a bid to get their game against Coventry called off",
+          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-protest-carrington-statement-37950300",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 16:08:32 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd fans given INEOS hope despite Avram Glazer's dismissive protest comments",
+      "items": [
+        {
+          "title": "Man Utd fans given INEOS hope despite Avram Glazer's dismissive protest comments",
+          "summary": "Manchester United fans made their feelings very clear by blockading Carrington on Saturday and the news reached co-owner Avram Glazer in Florida and Sir Jim Ratcliffe in Monaco",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-protest-pochettino-glazers-37949766",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 13:35:03 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino sends message to Man Utd protestors after coming face to face at Carrington",
+      "items": [
+        {
+          "title": "Mauricio Pochettino sends message to Man Utd protestors after coming face to face at Carrington",
+          "summary": "Mauricio Pochettino has vowed to 'build a bridge' between Manchester United supporters and the club after speaking to protestors at Carrington on Saturday",
+          "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-protestors-37949336",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 6 Dec 2026 08:52:07 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+      "items": [
+        {
+          "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+          "summary": "<ul><li><p>Coventry match kick-off was delayed by 95 minutes</p></li><li><p>Co-owner refuses to say whether family will leave club</p></li></ul><p>Avram Glazer has said he did not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” by the actions of more than 100 supporters.</p><p>On Saturday morning, a group of disgruntled fans tried to <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest\">prevent United’s team coach</a> from leaving the club’s Carrington training base and making the 20-minute trip to Old Trafford for the 3pm kick-off.</p> <a href=\"https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Sun, 06 Dec 2026 10:51:43 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Premier League: 10 talking points from the weekend’s action",
+      "items": [
+        {
+          "title": "Premier League: 10 talking points from the weekend’s action",
+          "summary": "<p>Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a> | <a href=\"https://www.theguardian.com/info/2022/nov/14/football-daily-email-sign-up\">Get Football Daily</a></p></li></ul><p>Mauricio Pochettino showed fine leadership on Saturday by talking to one Manchester United fan at the club’s training base in an attempt to defuse the situation after more than 100 protesters blockaded the team coach in a tense standoff with police. Of this, he said: “Everyone saw the video. We wanted to arrive on time, also to respect the opponents. We feel so bad about Coventry waiting. I was talking with respect and they were very respectful.” After the win against Coventry, this correspondent wanted to ask the head coach what his message to supporters was if they planned more direct action, but no question was granted. In the media conference to preview Tuesday’s Champions League match against RB Leipzig there may be a chance, because further attempts to stop a game will place Pochettino in a pickle. He comprehends the feeling among fans but cannot, surely, voice support for this method. How he might answer will, again, show the range of his diplomacy and management skill-set. <strong>Jamie Jackson</strong></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report\">Manchester United 3-1 Coventry</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report\">Tottenham 1-1 Arsenal</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report\">Chelsea 3-0 Liverpool</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/05/brentford-manchester-city-premier-league-match-report\">Brentford 1-1 Manchester City</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report\">Newcastle 0-1 Sunderland</a></p> <a href=\"https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Mon, 07 Dec 2026 08:00:19 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Pochettino calls for Premier League review after Man United star suffers injury setback",
+      "items": [
+        {
+          "title": "Pochettino calls for Premier League review after Man United star suffers injury setback",
+          "summary": "<p>Mauricio Pochettino has urged the Premier League to review how it handles delayed kick-offs after Leny Yoro was injured in Manchester United’s 3-1 win over Coventry City at Old Trafford. Yoro came off four minutes into Saturday’s match and was replaced by Matthijs de Ligt. Pochettino suggested United’s shortened warm-up may have contributed to the [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/07/pochettino-calls-for-premier-league-review-man-united-injury/\">Pochettino calls for Premier League review after Man United star suffers injury setback</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/07/pochettino-calls-for-premier-league-review-man-united-injury/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Mon, 07 Dec 2026 05:45:58 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 19,
+    "story_count": 18
+  }
+}
