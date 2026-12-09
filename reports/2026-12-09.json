@@ -1,0 +1,1064 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:24:48.728325+00:00",
+  "match_data": {
+    "collected_at": "2026-12-09T12:24:44.452217+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Man Utd fan group rules out protest before Leipzig game",
+      "items": [
+        {
+          "title": "Man Utd fan group rules out protest before Leipzig game",
+          "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 16:59:05 GMT"
+        },
+        {
+          "title": "Man Utd forced into change hours before RB Leipzig clash after Carrington protest vow",
+          "summary": "Manchester United players were stuck at Carrington before their 3-1 win over Coventry City on Saturday due to a fan protest, with the club making changes to avoid a repeat on Tuesday",
+          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-protest-coventry-leipzig-37957761",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 17:59:02 +0000"
+        },
+        {
+          "title": "Man Utd fan group release protest statement after school closed ahead of RB Leipzig clash",
+          "summary": "Manchester United's game on Saturday faced heavy disruption as a result of protesters and the same fan group have outlined their plans for RB Leipzig",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-leipzig-37956427",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 13:52:27 +0000"
+        },
+        {
+          "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
+          "summary": "<ul><li><p>Pochettino says preparations will not change</p></li><li><p>United face RB Leipzig in the Champions League</p></li></ul><p>The organisers of <a href=\"https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest\">the protest at Manchester United’s training ground</a> insist there are no plans for a repeat on Tuesday evening. The United head coach, Mauricio Pochettino, said his preparations to face RB Leipzig in the Champions League <a href=\"https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade\">would not alter</a> despite Saturday’s events, when United’s players and staff were blocked from leaving Carrington by protesters. Police helped the team bus through for the match against Coventry that began 97 minutes late.</p><p>The Manchester Evening News reported that a school close to the training ground had been forced to close because of the threat of further protests on Tuesday, but the RetroReds1878 group said on X: “To be absolutely clear, there are no protests planned at Carrington today.</p> <a href=\"https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 15:28:39 GMT"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "BBC Sport - Manchester United",
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 3,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Yoro should have been sent off in defeat to Brentford - panel",
+      "items": [
+        {
+          "title": "Yoro should have been sent off in defeat to Brentford - panel",
+          "summary": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 09 Dec 2026 12:00:47 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "'Nusa and Gruda walk into Manchester United's side'",
+      "items": [
+        {
+          "title": "'Nusa and Gruda walk into Manchester United's side'",
+          "summary": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqpv9pxg11m7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 09 Dec 2026 11:03:16 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "No protests, but no win - Man Utd take precautions after fan unrest",
+      "items": [
+        {
+          "title": "No protests, but no win - Man Utd take precautions after fan unrest",
+          "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 23:51:39 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mourinho wants Bernardo Silva's Premier League medal",
+      "items": [
+        {
+          "title": "Mourinho wants Bernardo Silva's Premier League medal",
+          "summary": "Real Madrid manager Jose Mourinho joked that he would be asking Bernardo Silva for his Premier League medal from the 2017-18 season when Mourinho's Manchester United side finished second behind rivals Manchester City.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9ly4p8546ylo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 21:24:46 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Why do Man Utd fans wear green and gold scarves?",
+      "items": [
+        {
+          "title": "Why do Man Utd fans wear green and gold scarves?",
+          "summary": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6g7lp0vr4d3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 19:54:36 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+      "items": [
+        {
+          "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+          "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 16:52:06 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "SEN school shuts over Man Utd fans protest rumours",
+      "items": [
+        {
+          "title": "SEN school shuts over Man Utd fans protest rumours",
+          "summary": "Changing Lives Independent SEN school is next to Manchester United's training ground at Carrington.",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r2kp0311o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 08 Dec 2026 16:43:21 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino opens up on Sir Alex Ferguson chat about Man United transfers",
+      "items": [
+        {
+          "title": "Mauricio Pochettino opens up on Sir Alex Ferguson chat about Man United transfers",
+          "summary": "Pochettino is looking to make it two wins in a row today as Manchester United host RB Leipzig in the Champions League and he opened up on a recent chat with Sir Alex Ferguson ahead of kick-off.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/what-sir-alex-ferguson-told-35028869",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 19:34:07 +0000"
+        },
+        {
+          "title": "Mauricio Pochettino gets 'four players' Man Utd transfer advice from Sir Alex Ferguson",
+          "summary": "Mauricio Pochettino has revealed he has spoken to Sir Alex Ferguson after settling into life as Manchester United manager",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-alex-ferguson-37958011",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 19:53:34 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United defender Matthijs de Ligt responds to criticism",
+      "items": [
+        {
+          "title": "Manchester United defender Matthijs de Ligt responds to criticism",
+          "summary": "Man Utd defender Matthijs de Ligt has improved as he nears full fitness after a long spell on the sidelines with an injury.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-defender-matthijs-de-35030666",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 12:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
+      "items": [
+        {
+          "title": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
+          "summary": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 12:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United star gets more bad news as Premier League panel votes on defender",
+      "items": [
+        {
+          "title": "Man United star gets more bad news as Premier League panel votes on defender",
+          "summary": "The Manchester United defender has already endured a torrid last few weeks and things have gone from bad to worse",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-premier-league-panel-35030708",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 11:36:54 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernandes fumes",
+      "items": [
+        {
+          "title": "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernandes fumes",
+          "summary": "Manchester United held on to draw 1-1 with RB Leipzig in the Champions League just days after their chaotic Premier League win over Coventry City",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35029645",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 10:28:36 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Bruno Fernandes fumes at Man United supporters as he comes to young fan's aid",
+      "items": [
+        {
+          "title": "Bruno Fernandes fumes at Man United supporters as he comes to young fan's aid",
+          "summary": "Manchester United captain Bruno Fernandes appeared to clash with fans outside Old Trafford following his side's 1-1 draw against RB Leipzig",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-bruno-fernandes-fan-35029798",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 08:02:43 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
+      "items": [
+        {
+          "title": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
+          "summary": "Lord Coe is the chairman of a group launched to support the wider Old Trafford redevelopment plan",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 07:34:35 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United presented with chance for Spurs transfer revenge by signing 91-Prem-goal striker",
+      "items": [
+        {
+          "title": "Man United presented with chance for Spurs transfer revenge by signing 91-Prem-goal striker",
+          "summary": "Tottenham might've got one over Manchester United in the summer transfer window, but the tables could turn when January arrives",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-tottenham-striker-deal-35028771",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 07:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United might have the answer they've been looking for",
+      "items": [
+        {
+          "title": "Manchester United might have the answer they've been looking for",
+          "summary": "Man Utd drew 1-1 with RB Leipzig in the Champions League and one of Mauricio Pochettino's midfielders was the standout performer.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-might-answer-theyve-35028431",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
+      "items": [
+        {
+          "title": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
+          "summary": "David Beckham has been endorsed to launch a Manchester United takeover bid. But is he qualified for the job?",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35029379",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 05:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'It was easier' - Manchester United star opens up on role change vs RB Leipzig",
+      "items": [
+        {
+          "title": "'It was easier' - Manchester United star opens up on role change vs RB Leipzig",
+          "summary": "Man United drew 1-1 with RB Leipzig in the Champions League on Tuesday with Mason Mount the best player in a red shirt.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-star-opens-up-35029536",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino praises Manchester United player who has been 'amazing' for two games",
+      "items": [
+        {
+          "title": "Mauricio Pochettino praises Manchester United player who has been 'amazing' for two games",
+          "summary": "Man Utd produced a backs-to-the-wall performance to earn a 1-1 draw with RB Leipzig at Old Trafford but their star man impressed Mauricio Pochettino.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-praises-manchester-united-35029427",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Poll: Are we finally about to see the best of Mason Mount at Manchester United?",
+      "items": [
+        {
+          "title": "Poll: Are we finally about to see the best of Mason Mount at Manchester United?",
+          "summary": "Mason Mount was Man United's best player on Tuesday as they drew 1-1 with RB Leipzig in the Champions League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-finally-see-best-mason-35029533",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 23:34:04 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Why Manchester United changed pre-match routine vs RB Leipzig despite Mauricio Pochettino stance",
+      "items": [
+        {
+          "title": "Why Manchester United changed pre-match routine vs RB Leipzig despite Mauricio Pochettino stance",
+          "summary": "Man Utd drew 1-1 with RB Leipzig in the Champions League after changing their routine to avoid the possibility of protests at Carrington.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-changed-pre-match-35029425",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 22:48:14 +0000"
+        },
+        {
+          "title": "Manchester United change pre-match routine vs RB Leipzig after Carrington protests",
+          "summary": "Man Utd players are at Old Trafford well ahead of schedule for the Champions League fixture with RB Leipzig after protests disrupted their game on Saturday.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-change-pre-match-35028495",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 17:41:42 +0000"
+        },
+        {
+          "title": "Mauricio Pochettino set to promote youngsters for Manchester United vs RB Leipzig",
+          "summary": "Man Utd's U19s won 3-1 against RB Leipzig in the UEFA Youth League, a competition that mirrors the Champions League",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-set-promote-youngsters-35026341",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 15:51:27 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United vs RB Leipzig highlights and reaction from Champions League draw",
+      "items": [
+        {
+          "title": "Manchester United vs RB Leipzig highlights and reaction from Champions League draw",
+          "summary": "Man United failed to make it back-to-back wins under Mauricio Pochettino as they were outclassed by RB Leipzig in the Champions League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-rb-leipzig-live-35027980",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 22:21:43 +0000"
+        },
+        {
+          "title": "Manchester United could face double embarrassment after Champions League blow vs RB Leipzig",
+          "summary": "Man Utd are in a battle for their Champions League future after a dispiriting draw against RB Leipzig at Old Trafford.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-face-double-35028889",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 22:13:16 +0000"
+        },
+        {
+          "title": "Manchester United vs RB Leipzig highlights and reaction from UEFA Youth League",
+          "summary": "Man United's Under-19s won 3-1 against RB Leipzig in the UEFA Youth League today.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-rb-leipzig-live-35020409",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 15:55:05 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United player ratings vs RB Leipzig as star man gets 7/10 but Lammens struggles again",
+      "items": [
+        {
+          "title": "Manchester United player ratings vs RB Leipzig as star man gets 7/10 but Lammens struggles again",
+          "summary": "Man Utd drew 1-1 with RB Leipzig in the Champions League at Old Trafford and they face a fight to secure a play-off berth in the New Year.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35028903",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 21:52:01 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "David Beckham spotted in box with Prince William as Man United fans make same observation",
+      "items": [
+        {
+          "title": "David Beckham spotted in box with Prince William as Man United fans make same observation",
+          "summary": "English and football royalty merged on Tuesday evening, as Prince William and David Beckham were spotted alongside one another watching the Champions League",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-beckham-prince-william-35029286",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 21:47:35 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "How to watch Man United vs RB Leipzig - TV channel, live stream and kick-off time",
+      "items": [
+        {
+          "title": "How to watch Man United vs RB Leipzig - TV channel, live stream and kick-off time",
+          "summary": "Manchester United face RB Leipzig in the Champions League on Tuesday evening as Mauricio Pochettino's side return to Old Trafford.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-rb-leipzig-stream-35024240",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 17:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United 'takeover talks held' as stunning details of £7.7bn Saudi bid emerge",
+      "items": [
+        {
+          "title": "Man United 'takeover talks held' as stunning details of £7.7bn Saudi bid emerge",
+          "summary": "Manchester United are reportedly the target of Saudi Arabian bidders, with preliminary talks held for a staggering £7.7billion sale",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-saudi-sale-glazers-35027987",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 16:25:02 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United protest group release statement after Carrington school forced to shut",
+      "items": [
+        {
+          "title": "Man United protest group release statement after Carrington school forced to shut",
+          "summary": "The Retro Reds 1878 group have made their intentions clear amid fears of a fresh protest",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/breaking-man-united-protest-carrington-35025789",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 11:54:38 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd project chief addresses fears relegation would see £2bn new stadium scrapped",
+      "items": [
+        {
+          "title": "Man Utd project chief addresses fears relegation would see £2bn new stadium scrapped",
+          "summary": "Lord Sebastian Coe has spoken out about the new Manchester United stadium project and wider regeneration plans",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-stadium-plans-protests-37958551",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 09:16:33 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd captain Bruno Fernandes in angry altercation with fans outside Old Trafford",
+      "items": [
+        {
+          "title": "Man Utd captain Bruno Fernandes in angry altercation with fans outside Old Trafford",
+          "summary": "Manchester United captain Bruno Fernandes appears to have come to blows with supporters outside Old Trafford after his team's 1-1 draw with RB Leipzig",
+          "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-man-utd-leipzig-37958630",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 08:51:26 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino decision backfires to leave Man Utd's Champions League hopes in doubt",
+      "items": [
+        {
+          "title": "Mauricio Pochettino decision backfires to leave Man Utd's Champions League hopes in doubt",
+          "summary": "MAN UTD 1-1 RB LEIPZIG: Goals from Mason Mount and Ridle Baku meant that it was honours even at Old Trafford in a Champions League clash that was dominated by one side",
+          "url": "https://www.mirror.co.uk/sport/football/match-reports/manchester-united-leipzig-champions-league-37958130",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 21:53:39 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Jose Mourinho insists Man Utd owed a Premier League title after Man City ‘corruption’",
+      "items": [
+        {
+          "title": "Jose Mourinho insists Man Utd owed a Premier League title after Man City ‘corruption’",
+          "summary": "Jose Mourinho was in charge of Manchester United when they finished runners up to Manchester City in 2018 - a season included in their charges for breaches of Premier League rules",
+          "url": "https://www.mirror.co.uk/sport/football/news/jose-mourinho-insists-man-utd-37957999",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 19:40:48 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd 'takeover talks held' as Saudis prepare record-breaking bid to meet Glazer demands",
+      "items": [
+        {
+          "title": "Man Utd 'takeover talks held' as Saudis prepare record-breaking bid to meet Glazer demands",
+          "summary": "Saudi Arabian bidders are reportedly in preliminary talks to buy Manchester United, with the club valued at between £6.16bn and £7.7bn",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-glazers-saudi-bid-37957581",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 16:57:13 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd learn extent of Leny Yoro injury with blame pointed at the Premier League",
+      "items": [
+        {
+          "title": "Man Utd learn extent of Leny Yoro injury with blame pointed at the Premier League",
+          "summary": "Leny Yoro picked up the injury four minutes into Manchester United's delayed game with Coventry at Old Trafford - with Old Trafford officials incensed at the Premier League",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-united-leny-yoro-injury-37957119",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 8 Dec 2026 15:51:50 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
+      "items": [
+        {
+          "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
+          "summary": "<ul><li><p>Manchester United defender says ‘you can’t expect miracles’</p></li><li><p>‘You can feel and see some things that we are improving’</p></li></ul><p>Matthijs de Ligt has praised the effect of Mauricio Pochettino on Manchester United but admits patience is required because the new head coach is “not a magician”. The Argentinian has only overseen one victory in six matches in charge despite improvements in performance.</p><p>United drew with RB Leipzig on Tuesday night in the Champions League to make it two games unbeaten for Pochettino and put them on course to qualify for a playoff spot. In the Premier League, however, the team sit second from bottom.</p> <a href=\"https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 12:00:38 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+      "items": [
+        {
+          "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+          "summary": "<p>Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their&nbsp;support.</p><p>Mason Mount and Ridle Baku exchanged goals in an even and entertaining game. United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but&nbsp;showed they are once again willing to put in the fight for the cause, although they have to improve defensively.</p> <a href=\"https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 22:11:21 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "The Guardian view on an annus horribilis for Manchester football: a sorry tale of two ownerships | Editorial",
+      "items": [
+        {
+          "title": "The Guardian view on an annus horribilis for Manchester football: a sorry tale of two ownerships | Editorial",
+          "summary": "<p>Two flagship sporting institutions have been betrayed by proprietors exploiting them for their own dubious ends</p><p>Interviewed a couple of years ago, the former Manchester City chairman David Bernstein <a href=\"https://www.bbc.co.uk/sport/articles/cx0vjeq87ypo?googsrc=ai-uk\">recalled</a>&nbsp;that his dream at one time had been to help make Manchester “the Milan of English football, with two great sides”. Mr Bernstein was in charge between&nbsp;1998 and 2003, when City’s ambitions to match their all-powerful neighbours, United, seemed fanciful. Viewed from the perspective of this&nbsp;<em>annus&nbsp;horribilis</em> for both clubs, that era now feels&nbsp;like a&nbsp;lost age of innocence.</p><p>The weekend saw a dismal new chapter written in the tale of two football ownerships thats have betrayed&nbsp;the venerable Manchester institutions they control. The <a href=\"https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches\">release</a> of documents supporting the ruling that City broke Premier League financial rules underlined the need for exemplary sanctions, should their appeal against the verdict fail. Independent disciplinary commissioners found that under the stewardship of Abu Dhabi United Group, a “disguised funding scheme” worth £900m was put in place. That&nbsp;money was then used to bankroll City’s rise to the&nbsp;top of the English and European game.</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-an-annus-horribilis-for-manchester-football-a-sorry-tale-of-two-ownerships\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-an-annus-horribilis-for-manchester-football-a-sorry-tale-of-two-ownerships",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 19:00:18 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "The art of being wrong but not forgotten",
+      "items": [
+        {
+          "title": "The art of being wrong but not forgotten",
+          "summary": "<p>Edward Lucie-Smith | Manchester United | Placenames | Punctuation police | AI | President Trump, not pictured</p><p>My husband, Anthony, and I knew Edward Lucie-Smith (<a href=\"https://www.theguardian.com/books/2026/nov/06/edward-lucie-smith-obituary\">Obituary, 6 November</a>) well at Oxford. But we lost faith in him as an art critic when he advised us to sell our LS Lowry, which Anthony had bought direct from the artist in Salford when interviewing him for the BBC. We had tired of visitors remarking on it and having to say: “Yes, but it’s not a very good one.” Teddy advised us to take £90 for it: “Lowry will never be worth more.” How wrong he was.\n <br />\n <strong>Ann Thwaite</strong>\n <br />\n <em>London</em></p><p>• As a Manchester United fan, I’m truly indebted to Barney Ronay (<a href=\"https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino\">4 December</a>). I can now view our apparently inept performances as a conscious act of resistance by a talented and courageous team aiming to bring down neoliberal capitalism. Behind every loss there is a deeper victory. If relegation is the price we pay for getting rid of Sir Jim and the Glazers, then bring it on!\n <br />\n <strong>Antony Dowd</strong>\n <br />\n <em>Nottingham</em></p> <a href=\"https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 18:04:31 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano predicts Richarlison’s next club after Tottenham exit: it’s NOT Man Utd - TEAMtalk",
+      "items": [
+        {
+          "title": "Fabrizio Romano predicts Richarlison’s next club after Tottenham exit: it’s NOT Man Utd - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQenZhdzlockI5SzNpS3dQY2xTajlSWVltb3c4d3gwZWJDX0lvRDJTN1BuaGdsbFRmWTNPZXVSMzhBZUpCNDl1YXAyMFRjNll5NHBYUk5pbEs2dFVFZUpIOTJkM3BkX081aERpamRWNERPSDZ6WUluNzhpeTB2amI0WHRDZjlzd21heGRGc3VQSVFPZGVleTZSejl6TTkyQVJqc0hmaGtuZ0JmSjBxY0hhazZ4Vm8?oc=5\" target=\"_blank\">Fabrizio Romano predicts Richarlison’s next club after Tottenham exit: it’s NOT Man Utd</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenZhdzlockI5SzNpS3dQY2xTajlSWVltb3c4d3gwZWJDX0lvRDJTN1BuaGdsbFRmWTNPZXVSMzhBZUpCNDl1YXAyMFRjNll5NHBYUk5pbEs2dFVFZUpIOTJkM3BkX081aERpamRWNERPSDZ6WUluNzhpeTB2amI0WHRDZjlzd21heGRGc3VQSVFPZGVleTZSejl6TTkyQVJqc0hmaGtuZ0JmSjBxY0hhazZ4Vm8?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 10:04:23 GMT"
+        },
+        {
+          "title": "Fabrizio Romano predicts who Tottenham will sell Richarlison to, but it’s not Man United - Spurs Web",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPajg5bFp0bEFIcEZEYjVUTWQ3UnIyS3Rnc3VtLThOdVI3eXJJaUNyd0plajRwOHB3V2JoNk5MaUd6T1BzZjJwZzdiMkIycjNWNGRud2cwbzBKM3VUQ1l0bkZyQ1dkYTAwUHhicm9mRERPdXR0X3ZkOXJBRmJwejB3RXljMkk4LWxOaWZNbGxXUkdZVGdTMFNSb08xOGREeERXV1dmNmludjhMTGU0ODc5cDAtV3JBdzJwNjdTMXJZRkpKdw?oc=5\" target=\"_blank\">Fabrizio Romano predicts who Tottenham will sell Richarlison to, but it’s not Man United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spurs Web</font>",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPajg5bFp0bEFIcEZEYjVUTWQ3UnIyS3Rnc3VtLThOdVI3eXJJaUNyd0plajRwOHB3V2JoNk5MaUd6T1BzZjJwZzdiMkIycjNWNGRud2cwbzBKM3VUQ1l0bkZyQ1dkYTAwUHhicm9mRERPdXR0X3ZkOXJBRmJwejB3RXljMkk4LWxOaWZNbGxXUkdZVGdTMFNSb08xOGREeERXV1dmNmludjhMTGU0ODc5cDAtV3JBdzJwNjdTMXJZRkpKdw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 22:00:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Poch starter has already agreed January transfer as director plans UK trip - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Poch starter has already agreed January transfer as director plans UK trip - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0gzQ2NrVXVMOXU0VXJNWXE2dm9pRjlJUU94YVh5dDZQM1FOM3NzWUFETlJiSEJlX3FPRU5SOUdsUXYyb2VlYV9BMDE0QVVDVEhNdkltdmdzeGpCMGhPaG5VeUU1LTZVeUpJcVR3UDl2Z2FrSzgxT0pLOXBlNVZLdURaLWxsMHRuMWhEUnFwS3I2TWFEVXFjWklENmZfQkhj?oc=5\" target=\"_blank\">Man Utd: Poch starter has already agreed January transfer as director plans UK trip</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0gzQ2NrVXVMOXU0VXJNWXE2dm9pRjlJUU94YVh5dDZQM1FOM3NzWUFETlJiSEJlX3FPRU5SOUdsUXYyb2VlYV9BMDE0QVVDVEhNdkltdmdzeGpCMGhPaG5VeUU1LTZVeUpJcVR3UDl2Z2FrSzgxT0pLOXBlNVZLdURaLWxsMHRuMWhEUnFwS3I2TWFEVXFjWklENmZfQkhj?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 13:07:11 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd target says yes to January transfer as bombshell request is made - Football365",
+      "items": [
+        {
+          "title": "Man Utd target says yes to January transfer as bombshell request is made - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEhnbUVVNWZtUG1PZjROMVRuNm8tQzlfUG1UR2JPMTN4a0FQUkhOdlhnWFlYRmttdUpDcDNUbGp1WXNnMjNEb0dYN201eWlWRDQyeTFiM0ljOURQRC1BdGdzSVRnVmhHSUI2ZlJTTXgyN3UtNUFzX2lCdFJ3R19jdG5tcjhVS3VHd0xHNg?oc=5\" target=\"_blank\">Man Utd target says yes to January transfer as bombshell request is made</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEhnbUVVNWZtUG1PZjROMVRuNm8tQzlfUG1UR2JPMTN4a0FQUkhOdlhnWFlYRmttdUpDcDNUbGp1WXNnMjNEb0dYN201eWlWRDQyeTFiM0ljOURQRC1BdGdzSVRnVmhHSUI2ZlJTTXgyN3UtNUFzX2lCdFJ3R19jdG5tcjhVS3VHd0xHNg?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 11:43:10 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players? - The New York Times",
+      "items": [
+        {
+          "title": "David Ornstein’s The Athletic FC Q&A: Will Man Utd protests affect Glazers? Are clubs circling City players? - The New York Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5\" target=\"_blank\">David Ornstein’s The Athletic FC Q&amp;A: Will Man Utd protests affect Glazers? Are clubs circling City players?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0hDc3NlekNoYmNkaDZqNnpxX3FWM200bWI3MXI5aXdiWVFtdFlvaEFsRjljbHVGcmFxTmoyQ2JKenprTEpEMldnNnFVa1g1ajdEYUdGQ0xDSXg1SUpyTG5QTDF0SzJsY1RSY2xZN1ZzTFNXMXdybVRaZXdNQ0sySGpWRFM5ckxJcHdhb3llaE9QS0x3YUFnUFJmSW8?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 08 Dec 2026 21:03:29 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd takeover: Ornstein reveals likely timeline for Glazers to sell club with price set for Saudi bidders - Football365",
+      "items": [
+        {
+          "title": "Man Utd takeover: Ornstein reveals likely timeline for Glazers to sell club with price set for Saudi bidders - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE9NQ1JpUkhDc3hybjdrZmxJc3VMeGZQQmpXcWJ2dGQ2SGJaM2JpMEx0LTRfVlFScnpNaDZLVW5FVmlad1RhTFFUcUZCV2IzRGJOY0VXQ19ZWFk4MWlNa1plYjJfUHpSVWtXSktyRVVwYm5wYUhqWjFXVGhCejhnajBEcGMtSXZqVlFiWGxEalZjUlFnMGhSSkVXUVBGZGJ6TFlpMUYta2UxdjlVNDdGM09EbmpaQQ?oc=5\" target=\"_blank\">Man Utd takeover: Ornstein reveals likely timeline for Glazers to sell club with price set for Saudi bidders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWE9NQ1JpUkhDc3hybjdrZmxJc3VMeGZQQmpXcWJ2dGQ2SGJaM2JpMEx0LTRfVlFScnpNaDZLVW5FVmlad1RhTFFUcUZCV2IzRGJOY0VXQ19ZWFk4MWlNa1plYjJfUHpSVWtXSktyRVVwYm5wYUhqWjFXVGhCejhnajBEcGMtSXZqVlFiWGxEalZjUlFnMGhSSkVXUVBGZGJ6TFlpMUYta2UxdjlVNDdGM09EbmpaQQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 02:38:38 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein provides update on Glazers selling Manchester United - centredevils.co.uk",
+      "items": [
+        {
+          "title": "David Ornstein provides update on Glazers selling Manchester United - centredevils.co.uk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGJfc21PZWdKak5YVUtIRk51a0JkRkIxTDdUM3F2YUpPcFI1WnRKSzVrWXV6UllRb0hmcW1SaVZkSWVUVHI1Nlp1enc2bmo2N0l5TTRFQzZOMjQtUmdwN2VZVE8tZV84dkhuNnZ1dGx1YW9iY3hodmh5cFpoQmNJLWVacS00QUhuZm5EVHpwRTZXTHBsWElNMmpOZUlyNGttSnc?oc=5\" target=\"_blank\">David Ornstein provides update on Glazers selling Manchester United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">centredevils.co.uk</font>",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGJfc21PZWdKak5YVUtIRk51a0JkRkIxTDdUM3F2YUpPcFI1WnRKSzVrWXV6UllRb0hmcW1SaVZkSWVUVHI1Nlp1enc2bmo2N0l5TTRFQzZOMjQtUmdwN2VZVE8tZV84dkhuNnZ1dGx1YW9iY3hodmh5cFpoQmNJLWVacS00QUhuZm5EVHpwRTZXTHBsWElNMmpOZUlyNGttSnc?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 12:04:18 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd takeover: Ornstein reveals Glazers could sell club after one huge event - 'always a possibility' - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd takeover: Ornstein reveals Glazers could sell club after one huge event - 'always a possibility' - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWxLUWJ6cjFRSnRqc0lYWVZueWdtX01zcVYyc3pMd3N6NWNDcXZzS05rX2xFXzByT1RwbnQ5RTg4d2dVRUVSQWFldTUySmlmbmY1M0hseUxMSWl3b1B0MktESWJUYnhESklJZDIyN0g1MWxqVWNXd1VUTS1xVEpES2hmUGJrR0FSLXN4eFNMbklGZkY3dU13ZXd1NGNtaDRPM01SVExWTGx2SEZ5QkE?oc=5\" target=\"_blank\">Man Utd takeover: Ornstein reveals Glazers could sell club after one huge event - 'always a possibility'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWxLUWJ6cjFRSnRqc0lYWVZueWdtX01zcVYyc3pMd3N6NWNDcXZzS05rX2xFXzByT1RwbnQ5RTg4d2dVRUVSQWFldTUySmlmbmY1M0hseUxMSWl3b1B0MktESWJUYnhESklJZDIyN0g1MWxqVWNXd1VUTS1xVEpES2hmUGJrR0FSLXN4eFNMbklGZkY3dU13ZXd1NGNtaDRPM01SVExWTGx2SEZ5QkE?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 12:20:20 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "“Let’s see” about €80m star joining Arsenal but Man Utd transfer “not realistic”, says Romano",
+      "items": [
+        {
+          "title": "“Let’s see” about €80m star joining Arsenal but Man Utd transfer “not realistic”, says Romano",
+          "summary": "<p>Fabrizio Romano has weighed in on the Antonio Nusa transfer saga after Manchester United manager Mauricio Pochettino spoke about the RB Leipzig winger. Nusa is in superb form at the moment, with a move to a top club surely just around the corner for the talented 21-year-old, who has ten goals and seven assists in [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/09/fabrizio-romano-on-antonio-nusa-transfer-saga/\">&#8220;Let&#8217;s see&#8221; about €80m star joining Arsenal but Man Utd transfer &#8220;not realistic&#8221;, says Romano</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/09/fabrizio-romano-on-antonio-nusa-transfer-saga/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 12:15:11 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Watch: Wayne Rooney’s priceless reaction to finding out how bad things got at Man United while he was in the jungle",
+      "items": [
+        {
+          "title": "Watch: Wayne Rooney’s priceless reaction to finding out how bad things got at Man United while he was in the jungle",
+          "summary": "<p>Manchester United legend Wayne Rooney was left in disbelief after discovering just how badly his former club&#8217;s Premier League campaign had unravelled during his three-week stint in the Australian jungle. Having entered ITV&#8217;s I&#8217;m a Celebrity… Get Me Out of Here! on November 16, Rooney had been completely cut off from the outside world, with [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/09/wayne-rooney-reaction-man-united-results-angry-ginge-im-a-celebrity/\">Watch: Wayne Rooney&#8217;s priceless reaction to finding out how bad things got at Man United while he was in the jungle</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/09/wayne-rooney-reaction-man-united-results-angry-ginge-im-a-celebrity/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 11:54:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Chelsea and Man United track versatile France defender ahead of January",
+      "items": [
+        {
+          "title": "Chelsea and Man United track versatile France defender ahead of January",
+          "summary": "<p>Chelsea and Manchester United are keeping tabs on Barcelona defender Jules Koundé ahead of the January transfer window, according to a source on X. Konur reports that Paris Saint-Germain have a long-standing interest in the France international, while the two Premier League clubs are assessing him as a possible addition. There is no mention of [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/09/chelsea-man-united-track-versatile-france-defender/\">Chelsea and Man United track versatile France defender ahead of January</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/09/chelsea-man-united-track-versatile-france-defender/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 10:42:47 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Defensive reshape underway: Man United ready to let versatile defender leave in January",
+      "items": [
+        {
+          "title": "Defensive reshape underway: Man United ready to let versatile defender leave in January",
+          "summary": "<p>Manchester United are prepared to listen to January offers for Noussair Mazraoui, with the Morocco international favouring a move to AC Milan to work with Rúben Amorim again, according to TEAMtalk. The reported shift at Old Trafford is the new development. CaughtOffside reported in November that United were reluctant to lose the defender because of [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/09/defensive-reshape-underway-man-united-versatile-defender-leave/\">Defensive reshape underway: Man United ready to let versatile defender leave in January</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/09/defensive-reshape-underway-man-united-versatile-defender-leave/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 10:31:13 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Premier League attacker struggling after leaving England is being targeted by Man United",
+      "items": [
+        {
+          "title": "Premier League attacker struggling after leaving England is being targeted by Man United",
+          "summary": "<p>Manchester United have been linked with a move for Ollie Watkins after intermediaries sounded out Premier League clubs about a possible return to England for the Al Hilal striker in 2027. TEAMtalk reports that Watkins could be open to a move as early as January after his family reportedly struggled to settle in Saudi Arabia. [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/09/premier-league-attacker-england-being-targeted-man-united/\">Premier League attacker struggling after leaving England is being targeted by Man United</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/09/premier-league-attacker-england-being-targeted-man-united/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 09:19:44 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Expert unconvinced by Man United recovery after 'crazy' scenes",
+      "items": [
+        {
+          "title": "Expert unconvinced by Man United recovery after 'crazy' scenes",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/expert-unconvinced-by-man-united-recovery-after-crazy-scenes",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Wed, 09 Dec 2026 10:21:28 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 60,
+    "story_count": 51
+  }
+}
