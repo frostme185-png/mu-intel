@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T15:07:38.266515+00:00",
+  "match_data": {
+    "collected_at": "2026-12-10T15:07:32.658689+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Eriksen retires months after second collapse on pitch",
+      "items": [
+        {
+          "title": "Eriksen retires months after second collapse on pitch",
+          "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 09 Dec 2026 12:31:18 GMT"
+        },
+        {
+          "title": "Christian Eriksen announces retirement six months after latest on-pitch collapse",
+          "summary": "Christian Eriksen was a free agent following his departure from German club Wolfsburg last season, but now the former Tottenham, Brentford and Manchester United star has decided to hang up his boots",
+          "url": "https://www.mirror.co.uk/sport/football/news/christian-eriksen-announces-retirement-video-37960243",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 13:57:50 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Galbraith 'wasn't ready' for Man United pressure",
+      "items": [
+        {
+          "title": "Galbraith 'wasn't ready' for Man United pressure",
+          "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 10 Dec 2026 14:08:50 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+      "items": [
+        {
+          "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+          "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 10 Dec 2026 13:00:11 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Could we really see Man United playing in the Championship next season?",
+      "items": [
+        {
+          "title": "Could we really see Man United playing in the Championship next season?",
+          "summary": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
+          "url": "https://www.bbc.co.uk/sport/videos/ck879qnj12edo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 09 Dec 2026 15:17:48 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Massive amount of money Man United 'will demand' in compensation over Man City charges",
+      "items": [
+        {
+          "title": "Massive amount of money Man United 'will demand' in compensation over Man City charges",
+          "summary": "Manchester United, Arsenal, Liverpool and Tottenham Hotspur are reportedly preparing to recoup an eye-watering sum of money if Manchester City lose their appeal against the 114 charges verdict",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/massive-amount-money-man-united-35034647",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 21:46:19 +0000"
+        },
+        {
+          "title": "Huge amount Arsenal, Man Utd and Liverpool 'will demand' in Man City charges compensation",
+          "summary": "Arsenal, Manchester United, Liverpool and Tottenham Hotspur are all preparing to seek compensation should Manchester City lose their 114 charges appeal next year",
+          "url": "https://www.mirror.co.uk/sport/football/news/huge-amount-arsenal-man-utd-37961909",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 21:17:25 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Bruno Fernandes can claim one more Premier League record before 2026 ends",
+      "items": [
+        {
+          "title": "Bruno Fernandes can claim one more Premier League record before 2026 ends",
+          "summary": "Manchester United have four Premier League matches remaining in 2026, with another opportunity presenting itself to Bruno Fernandes",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-manchester-united-record-35038039",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 15:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
+      "items": [
+        {
+          "title": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
+          "summary": "Man Utd are looking for a new director of football and transfer guru Christopher Vivell has a strong reputation inside Old Trafford.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/talent-spotter-chelsea-mistake-sesko-35032384",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 13:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United chief Omar Berrada's behaviour towards Sir Jim Ratcliffe speaks volumes",
+      "items": [
+        {
+          "title": "Man United chief Omar Berrada's behaviour towards Sir Jim Ratcliffe speaks volumes",
+          "summary": "Manchester United CEO Omar Berrada is feeling the pressure from angry supporters, but his behaviour towards the club's owners says it all",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-omar-berrada-ratcliffe-35036538",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 12:12:32 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United youngster Tyler Fletcher thanks Mauricio Pochettino - 'A really proud moment'",
+      "items": [
+        {
+          "title": "Man United youngster Tyler Fletcher thanks Mauricio Pochettino - 'A really proud moment'",
+          "summary": "Man Utd youngster Tyler Fletcher made a late substitute appearance against RB Leipzig in the Champions League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-youngster-tyler-fletcher-35035668",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 10:38:37 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Nico Paz reveals his delight as he's given Man United transfer advice",
+      "items": [
+        {
+          "title": "Nico Paz reveals his delight as he's given Man United transfer advice",
+          "summary": "Nico Paz has been linked with a move to Manchester United and the Argentine prodigy has been handed some valuable transfer advice",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-nico-paz-como-35035477",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 10:01:09 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United news LIVE: Glazers get green light to sell club as two more players issue a response",
+      "items": [
+        {
+          "title": "Man United news LIVE: Glazers get green light to sell club as two more players issue a response",
+          "summary": "Manchester United are just days away from another crucial Premier League clash as bottom-placed Crystal Palace prepare to host Mauricio Pochettino's side",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-glazer-takeover-35034845",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 07:33:39 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
+      "items": [
+        {
+          "title": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
+          "summary": "Get ready for the January transfer window with our comprehensive Premium Man Utd coverage on offer for £1 for 4 months",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-utd-transfer-news-offer-35024940",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Two more players have responded to Mauricio Pochettino demand at Manchester United",
+      "items": [
+        {
+          "title": "Two more players have responded to Mauricio Pochettino demand at Manchester United",
+          "summary": "Man Utd boss Mauricio Pochettino wants competition for places in his squad and some players are delivering in that regard.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/two-more-players-responded-mauricio-35030341",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Why Man United snubbed Harry Kane transfer finally explained by ex-Reds coach",
+      "items": [
+        {
+          "title": "Why Man United snubbed Harry Kane transfer finally explained by ex-Reds coach",
+          "summary": "Steve McClaren has shed light on Manchester United's decision to pass on deals for Harry Kane and Declan Rice, claiming Kane was deemed 'too old' to sign",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-snubbed-harry-kane-35034481",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 20:32:04 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Peter Schmeichel explains why he backed out of fight with Rio Ferdinand",
+      "items": [
+        {
+          "title": "Peter Schmeichel explains why he backed out of fight with Rio Ferdinand",
+          "summary": "Manchester United legends Peter Schmeichel and Rio Ferdinand almost came to blows in the ring when the defender aimed to become a professional boxer",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/peter-schmeichel-explains-backed-out-35034294",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 19:30:26 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino advised to go to Plan B as Man United transfer budget announced",
+      "items": [
+        {
+          "title": "Mauricio Pochettino advised to go to Plan B as Man United transfer budget announced",
+          "summary": "Manchester United sit 19th in the Premier League and the consensus is that they should be adding players to their squad in the January transfer window",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/mauricio-pochettino-advised-go-plan-35033847",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 17:24:10 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Wayne Rooney's reaction says it all as he's told Man United results after I'm A Celeb exit",
+      "items": [
+        {
+          "title": "Wayne Rooney's reaction says it all as he's told Man United results after I'm A Celeb exit",
+          "summary": "Manchester United legend Wayne Rooney was crowned King of the Jungle on I'm a Celebrity... Get Me Out of Here! on Monday night",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooneys-reaction-says-hes-35033521",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 16:42:50 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United have to accelerate transfer plan in January to fix chronic issue",
+      "items": [
+        {
+          "title": "Manchester United have to accelerate transfer plan in January to fix chronic issue",
+          "summary": "Man Utd have a dismal defensive record this season and unless they tighten up at the back their season is going to be one of struggle.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-accelerate-transfer-plan-35030928",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 15:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Meet the transfer expert playing a key role in Man Utd's biggest-ever January window",
+      "items": [
+        {
+          "title": "Meet the transfer expert playing a key role in Man Utd's biggest-ever January window",
+          "summary": "Manchester United will head into the January transfer window without a Director of Football following Jason Wilcox's axing, with Christopher Vivell set to play a key role",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-united-january-transfer-window-37964244",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 13:58:39 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ex-Man Utd coach reveals why chiefs really snubbed Harry Kane and Declan Rice transfers",
+      "items": [
+        {
+          "title": "Ex-Man Utd coach reveals why chiefs really snubbed Harry Kane and Declan Rice transfers",
+          "summary": "Former Manchester United assistant coach Steve McClaren has shed more light on the club's transfer activity during his time working alongside Erik ten Hag at Old Trafford",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-kane-rice-transfers-37961224",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 19:21:41 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Antonio Nusa's Arsenal transfer audition analysed after £85m-rated target faces Man Utd",
+      "items": [
+        {
+          "title": "Antonio Nusa's Arsenal transfer audition analysed after £85m-rated target faces Man Utd",
+          "summary": "ANALYSIS: Antonio Nusa was in action against Manchester United on Tuesday, with the Champions League fixture coming days after Mirror Football revealed the truth behind Arsenal's interest",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/antonio-nusa-arsenal-manchester-united-37960446",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 16:07:45 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'I'm A Celeb win has shown there are two Wayne Rooneys - maybe he likes the spotlight'",
+      "items": [
+        {
+          "title": "'I'm A Celeb win has shown there are two Wayne Rooneys - maybe he likes the spotlight'",
+          "summary": "Wayne Rooney was crowned King of the Jungle on Monday night and a Manchester United hero has discussed his appearance on ITV's hit show",
+          "url": "https://www.mirror.co.uk/sport/football/news/wayne-rooney-celeb-man-utd-37960600",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 14:47:45 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "RB Leipzig slam officials after controversial Man Utd red card decision - 'Very clear'",
+      "items": [
+        {
+          "title": "RB Leipzig slam officials after controversial Man Utd red card decision - 'Very clear'",
+          "summary": "Ayden Heaven avoided a red card after the Manchester United defender handled the ball in the closing stages of their 1-1 draw with RB Leipzig in the Champions League on Tuesday",
+          "url": "https://www.mirror.co.uk/sport/football/news/leipzig-manchester-united-champions-league-37959502",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 9 Dec 2026 12:46:42 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+      "items": [
+        {
+          "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+          "summary": "<ul><li><p>Former Spurs and Manchester United midfielder retires</p></li><li><p>‘It’s my own decision. No doctor has told me to stop’</p></li></ul><p>Christian Eriksen, the former Tottenham and Manchester United midfielder, has announced his retirement from football at the age of 34.</p><p>The midfielder, who made 151 appearances for Denmark, collapsed during his country’s opening group match at Euro 2020 in Copenhagen but returned to football with Brentford in early 2022, going on to join Manchester United and, in 2025, Wolfsburg.</p> <a href=\"https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 12:38:52 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd: Saudi consortium 'preparing takeover bid' as Fabrizio Romano reveals Glazers', Ratcliffe asking price - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Saudi consortium 'preparing takeover bid' as Fabrizio Romano reveals Glazers', Ratcliffe asking price - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2lxQ083ZFRfMlBJeU9FRGN2S253djU3NlFOclZQTV9wRU9oMUl4SklTUi1vMnh2c0QxWGttYVBxZm8zUE1MRGdRQ25ZVjFuMW54Q0l6bi1wcHlfR2s3SmFPbVZVM3pIRmtZUE5KQ2FyYmk0c3V2eGV4MXVobWhaV3AzQXoyUlIxeGRCazdDQmtHYTQ4emtteXdRWUh0RnlBUVNST1B4U0NUbGVOWFFzUVQ2bHBFNGNQT18tOWwxYTh1WURTenhRcUJISmFBVUJS?oc=5\" target=\"_blank\">Man Utd: Saudi consortium 'preparing takeover bid' as Fabrizio Romano reveals Glazers', Ratcliffe asking price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2lxQ083ZFRfMlBJeU9FRGN2S253djU3NlFOclZQTV9wRU9oMUl4SklTUi1vMnh2c0QxWGttYVBxZm8zUE1MRGdRQ25ZVjFuMW54Q0l6bi1wcHlfR2s3SmFPbVZVM3pIRmtZUE5KQ2FyYmk0c3V2eGV4MXVobWhaV3AzQXoyUlIxeGRCazdDQmtHYTQ4emtteXdRWUh0RnlBUVNST1B4U0NUbGVOWFFzUVQ2bHBFNGNQT18tOWwxYTh1WURTenhRcUJISmFBVUJS?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 08:12:44 GMT"
+        },
+        {
+          "title": "Man Utd takeover: Romano confirms Saudi consortium 'preparing bid' for 2027 as Glazers set asking price - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNMUVyZTdvUFhOb1kxLUJmUnFBT3NuR3VPcEp2SmdoR0JTakx1QWVPY0U5bzF5WXRST2JHRFAybFpkd2dWdnExOWtsd3ozRU1XRFNBMFhIVWlTVjZMbnBGTjluLU8xdXJybnBlSUlaTDNESjFGaFBnYTJsMS1UZDEzTEdrOWxBc2lpMlZ2RFZsek9XSXBQZlk5MnVvd2pDbEZENTBiM0Z1cDlvSGZJUTk0bElYOA?oc=5\" target=\"_blank\">Man Utd takeover: Romano confirms Saudi consortium 'preparing bid' for 2027 as Glazers set asking price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMUVyZTdvUFhOb1kxLUJmUnFBT3NuR3VPcEp2SmdoR0JTakx1QWVPY0U5bzF5WXRST2JHRFAybFpkd2dWdnExOWtsd3ozRU1XRFNBMFhIVWlTVjZMbnBGTjluLU8xdXJybnBlSUlaTDNESjFGaFBnYTJsMS1UZDEzTEdrOWxBc2lpMlZ2RFZsek9XSXBQZlk5MnVvd2pDbEZENTBiM0Z1cDlvSGZJUTk0bElYOA?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 09:01:48 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January - Football365",
+      "items": [
+        {
+          "title": "Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHNUdWpjNl9jYlI0ZXlZQVFaaDNzYk8yU0Vpa3poS2VyQTlDRmUweVRZbGxfMnVVZUZzRW5tV1AtTmRYMEhuOFlzUW5pQ2ZUdEM3TjVLQzRGcUtRUTdqSFFXRE1rdC1lMlRUT0RyWkRCVnJlWlFoT1I0bnJOTC04aE1mWm5OWThWWXQ1aHNTaXEwaTdEbGY0UGVoQlNKZ254V0kxOTV2V3lXdW1v?oc=5\" target=\"_blank\">Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHNUdWpjNl9jYlI0ZXlZQVFaaDNzYk8yU0Vpa3poS2VyQTlDRmUweVRZbGxfMnVVZUZzRW5tV1AtTmRYMEhuOFlzUW5pQ2ZUdEM3TjVLQzRGcUtRUTdqSFFXRE1rdC1lMlRUT0RyWkRCVnJlWlFoT1I0bnJOTC04aE1mWm5OWThWWXQ1aHNTaXEwaTdEbGY0UGVoQlNKZ254V0kxOTV2V3lXdW1v?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 22:18:45 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'I Can Confirm' - Fabrizio Romano Issues Man Utd And Saudi Takeover Update - GiveMeSport",
+      "items": [
+        {
+          "title": "'I Can Confirm' - Fabrizio Romano Issues Man Utd And Saudi Takeover Update - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmI5cXZPQ083dEF3dnhmTkNRN1kxOEx3bkFTXzh2TzRkOEdQU0xtSjJWejJzQWRmZFphMTRLR2JadFNzbXQ2aUlkUDVFcXI4ZnlUcjBBWnpyQzVTeHp3bWRGLXY2SGd1MjdRYTVlb3BMeEozYzR2U2hlMFJVWDFfeU9ybWNGZw?oc=5\" target=\"_blank\">'I Can Confirm' - Fabrizio Romano Issues Man Utd And Saudi Takeover Update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmI5cXZPQ083dEF3dnhmTkNRN1kxOEx3bkFTXzh2TzRkOEdQU0xtSjJWejJzQWRmZFphMTRLR2JadFNzbXQ2aUlkUDVFcXI4ZnlUcjBBWnpyQzVTeHp3bWRGLXY2SGd1MjdRYTVlb3BMeEozYzR2U2hlMFJVWDFfeU9ybWNGZw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 19:15:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "“Let’s see” about €80m star joining Arsenal but Man Utd transfer “not realistic”, says Romano - CaughtOffside",
+      "items": [
+        {
+          "title": "“Let’s see” about €80m star joining Arsenal but Man Utd transfer “not realistic”, says Romano - CaughtOffside",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUFzVlF2bnJuOWx6U19oLUF3RHFKT3otSWFFRzBseEFsOFQ4SHRFSU5MeE0xckdHdVlReFRZSXdjZGZWYkF1NEtfdDZZMHE0SElPeTVxY05OTTFoX284M2JJYUc0ckVrYVFVZXFOMWRSUzl6eFB1RXozS1VzeG1NV0ZodzdxRHNIcFl1Szl1NnDSAZYBQVVfeXFMUEIwSnNMRTNzaGlGSTgtQVYyOUo0RFJEZjFJNzZ1c2RtRlZLUUZTZmlzamdJSmF1SlJxSjhGeG9lQVJXMXI5YmJmWUo3Sk50MVMzNkpMLVlOcDdJVnhvcmtOdUl3SnczbGFSbTcwMjhDYVVOcTlFQzg1dGNjX1hYcnd6bjZFMm45a3dIQVNnbE82SmR6MGtB?oc=5\" target=\"_blank\">“Let’s see” about €80m star joining Arsenal but Man Utd transfer “not realistic”, says Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CaughtOffside</font>",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUFzVlF2bnJuOWx6U19oLUF3RHFKT3otSWFFRzBseEFsOFQ4SHRFSU5MeE0xckdHdVlReFRZSXdjZGZWYkF1NEtfdDZZMHE0SElPeTVxY05OTTFoX284M2JJYUc0ckVrYVFVZXFOMWRSUzl6eFB1RXozS1VzeG1NV0ZodzdxRHNIcFl1Szl1NnDSAZYBQVVfeXFMUEIwSnNMRTNzaGlGSTgtQVYyOUo0RFJEZjFJNzZ1c2RtRlZLUUZTZmlzamdJSmF1SlJxSjhGeG9lQVJXMXI5YmJmWUo3Sk50MVMzNkpMLVlOcDdJVnhvcmtOdUl3SnczbGFSbTcwMjhDYVVOcTlFQzg1dGNjX1hYcnd6bjZFMm45a3dIQVNnbE82SmR6MGtB?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 12:15:11 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Antonio Nusa: Fabrizio Romano issues update on Man United’s January pursuit of RB Leipzig ace - The Peoples Person",
+      "items": [
+        {
+          "title": "Antonio Nusa: Fabrizio Romano issues update on Man United’s January pursuit of RB Leipzig ace - The Peoples Person",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUJlbFZhRXNlUFp3Wmh5VlJGbWhuZEpCS0FHcXNYbmpuTXJmZFp4Yy1kb0tIeHNOZmVRWnVZaEZBZlN2N0h0SlFDMEdYZnN2RDhXcWwzTkNDOVRCOVdtUFpiYVQwWlBIMHE3ck5JYWIzSmVzWUVSY1V2U3E0THFJZ3AtWFpsWFNja0lSSUJRNlJQMXBySDVQb3dOcGtGZ2k4Z09jSVZwblJQTmF5eVBB?oc=5\" target=\"_blank\">Antonio Nusa: Fabrizio Romano issues update on Man United’s January pursuit of RB Leipzig ace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Peoples Person</font>",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUJlbFZhRXNlUFp3Wmh5VlJGbWhuZEpCS0FHcXNYbmpuTXJmZFp4Yy1kb0tIeHNOZmVRWnVZaEZBZlN2N0h0SlFDMEdYZnN2RDhXcWwzTkNDOVRCOVdtUFpiYVQwWlBIMHE3ck5JYWIzSmVzWUVSY1V2U3E0THFJZ3AtWFpsWFNja0lSSUJRNlJQMXBySDVQb3dOcGtGZ2k4Z09jSVZwblJQTmF5eVBB?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 09:00:37 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Rumoured Man Utd transfer ‘not realistic’ as G/A machine passes Arsenal checks - TEAMtalk",
+      "items": [
+        {
+          "title": "Rumoured Man Utd transfer ‘not realistic’ as G/A machine passes Arsenal checks - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQS0sxeE5EbS1KdWdBd004UlpyZHRfdVVGUERTcmtsejMtTVpFdFFGSXNJTkZZQzlka2pCR3R2QVdlaVJuc0FwTzNjM1NtNjk3YlV5cy0zVkxQVHI4bTJkOFU2YkNXV3ROWHJ5TlF2SDA5QW5iakxqMHRYNlh5djM2aXd3ZDlHSURmZ2dTSzYzUjZQNDhmRnpUS0o1S1NqUQ?oc=5\" target=\"_blank\">Rumoured Man Utd transfer ‘not realistic’ as G/A machine passes Arsenal checks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0sxeE5EbS1KdWdBd004UlpyZHRfdVVGUERTcmtsejMtTVpFdFFGSXNJTkZZQzlka2pCR3R2QVdlaVJuc0FwTzNjM1NtNjk3YlV5cy0zVkxQVHI4bTJkOFU2YkNXV3ROWHJ5TlF2SDA5QW5iakxqMHRYNlh5djM2aXd3ZDlHSURmZ2dTSzYzUjZQNDhmRnpUS0o1S1NqUQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 22:21:34 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: Manchester United January move for Antonio Nusa \"not realistic at all\" - 懂球帝",
+      "items": [
+        {
+          "title": "Romano: Manchester United January move for Antonio Nusa \"not realistic at all\" - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hd1hwX254VEVrV3l3WGw5akFBT3hQc0lNNnFBRjdTQmJwU3JwbXNnb0JVNzU5LVBtY0R3VDZSRDByb0xXU0h1TTN5RVRtMGc?oc=5\" target=\"_blank\">Romano: Manchester United January move for Antonio Nusa \"not realistic at all\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hd1hwX254VEVrV3l3WGw5akFBT3hQc0lNNnFBRjdTQmJwU3JwbXNnb0JVNzU5LVBtY0R3VDZSRDByb0xXU0h1TTN5RVRtMGc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 15:50:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ornstein: Glazers unlikely to sell Manchester United soon despite Saudi interest - 懂球帝",
+      "items": [
+        {
+          "title": "Ornstein: Glazers unlikely to sell Manchester United soon despite Saudi interest - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qbHIzSjJwa3lKcUFYb3lXWmhUWWxqem1Sclc5YVlXdkR3SjNTVnhrdXFUVFl6bnAwN25SUGdodHpRYUdPQlpsVXpwajlkVk0?oc=5\" target=\"_blank\">Ornstein: Glazers unlikely to sell Manchester United soon despite Saudi interest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qbHIzSjJwa3lKcUFYb3lXWmhUWWxqem1Sclc5YVlXdkR3SjNTVnhrdXFUVFl6bnAwN25SUGdodHpRYUdPQlpsVXpwajlkVk0?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Wed, 09 Dec 2026 13:35:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Important update on potential Manchester United arrival in January",
+      "items": [
+        {
+          "title": "Important update on potential Manchester United arrival in January",
+          "summary": "<p>Manchester United reportedly don&#8217;t expect to appoint a new sporting director to replace Jason Wilcox before the end of the January transfer window. This means the Red Devils look set to go into the upcoming winter window with the likes of Christopher Vivell and Omar Berrada as the main figures assisting manager Mauricio Pochettino in [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/10/man-united-dont-expect-new-sporting-director-for-january/\">Important update on potential Manchester United arrival in January</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/10/man-united-dont-expect-new-sporting-director-for-january/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Thu, 10 Dec 2026 14:09:42 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "“Seems like that is happening” – Man Utd legend speaks out on potential Old Trafford exits",
+      "items": [
+        {
+          "title": "“Seems like that is happening” – Man Utd legend speaks out on potential Old Trafford exits",
+          "summary": "<p>Manchester United legend Gary Pallister has discussed the futures of several defenders currently on the books at Old Trafford. Mauricio Pochettino recently took over as Man Utd manager and may be looking at making changes to this squad, as he&#8217;s inherited a badly struggling side currently sitting 19th in the Premier League table. A lot [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/10/man-united-legend-on-defender-transfers/\">&#8220;Seems like that is happening&#8221; &#8211; Man Utd legend speaks out on potential Old Trafford exits</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/10/man-united-legend-on-defender-transfers/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Thu, 10 Dec 2026 13:13:29 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United expert reveals what he's been 'told' about Mason Mount after unexpected transformation",
+      "items": [
+        {
+          "title": "Man United expert reveals what he's been 'told' about Mason Mount after unexpected transformation",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/man-united-expert-reveals-what-hes-been-told-about-mason-mount-after-unexpected-transformation",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Thu, 10 Dec 2026 13:40:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 38,
+    "story_count": 35
+  }
+}
