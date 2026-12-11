@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:08:39.339285+00:00",
+  "match_data": {
+    "collected_at": "2026-12-11T16:08:33.668679+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Coventry to file report over Man Utd delay",
+      "items": [
+        {
+          "title": "Coventry to file report over Man Utd delay",
+          "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 15:59:58 GMT"
+        },
+        {
+          "title": "Coventry to give dossier to Premier League after 'difficult' Man Utd delay",
+          "summary": "Coventry City are compiling a dossier following the events that disrupted and saw last weekend's clash at Manchester United delayed by more than an hour and a half",
+          "url": "https://www.mirror.co.uk/sport/football/news/coventry-man-utd-delay-lampard-37969159",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 14:59:45 +0000"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "Pochettino battles with troublesome chair",
+      "items": [
+        {
+          "title": "Pochettino battles with troublesome chair",
+          "summary": "Manchester United head coach Mauricio Pochettino had to deal with a troublesome chair at the start of Friday's press conference.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6z9dl9vk548o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 16:05:26 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd 'need to face reality and be brave'",
+      "items": [
+        {
+          "title": "Man Utd 'need to face reality and be brave'",
+          "summary": "Manchester United head coach Mauricio Pochettino says his players need to 'face the current reality and be brave' with the club sitting in the relegation zone ahead of their must-win game against Crystal Palace on Sunday.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwdr14rjvlvko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 15:27:23 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd 'on a race to believe' - Pochettino",
+      "items": [
+        {
+          "title": "Man Utd 'on a race to believe' - Pochettino",
+          "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 14:49:35 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Premier League sides are falling short in the Champions League",
+      "items": [
+        {
+          "title": "Premier League sides are falling short in the Champions League",
+          "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
+          "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 12:02:09 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+      "items": [
+        {
+          "title": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+          "summary": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck3rgy02reedo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 11 Dec 2026 09:30:06 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Galbraith on training with Ronaldo at Man Utd",
+      "items": [
+        {
+          "title": "Galbraith on training with Ronaldo at Man Utd",
+          "summary": "Northern Ireland midfielder Ethan Galbraith talks about his experience of training with Manchester United's first team and legendary forward Cristiano Ronaldo during his time at the club.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckd71wyz0w8wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 10 Dec 2026 16:53:15 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "David Beckham 'intends to buy Man United' as club legend backed to restore winning culture",
+      "items": [
+        {
+          "title": "David Beckham 'intends to buy Man United' as club legend backed to restore winning culture",
+          "summary": "Manchester United legend Sir David Beckham has been tipped by many fans as a potential saviour for the club amidst the anger at the Glazers and Ineos' ownership",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-intends-buy-man-35041862",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 11:49:27 +0000"
+        },
+        {
+          "title": "David Beckham backed to save Man Utd with 'intention to buy club' made public",
+          "summary": "Former Manchester United striker Dwight Yorke believes Sir David Beckham intends to take control of the Reds in the future amid growing anger towards the current ownership",
+          "url": "https://www.mirror.co.uk/sport/football/news/i-know-david-beckham-well-37968076",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 12:11:26 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
+      "items": [
+        {
+          "title": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
+          "summary": "Manchester United have led the tributes to lifelong fan Eamonn Holmes after he passed away at the age of 67, describing him as a 'friend of the club'",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/eamonn-holmes-manchester-united-ferguson-35040471",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 06:53:05 +0000"
+        },
+        {
+          "title": "Manchester United shares heartfelt tribute to 'friend of the club' Eamonn Holmes after passing",
+          "summary": "Eamonn Holmes, a friend of legendary Manchester United boss Sir Alex Ferguson, joined the club's foundation's board of trustees when the charity was established in 2007",
+          "url": "https://www.mirror.co.uk/3am/celebrity-news/eamonn-holmes-death-manchester-united-37966616",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 04:11:20 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United's five January transfer targets named as Mauricio Pochettino gets very good news",
+      "items": [
+        {
+          "title": "Man United's five January transfer targets named as Mauricio Pochettino gets very good news",
+          "summary": "Manchester United fans are hoping for a big January transfer window as they aim to drag themselves out of a Premier League relegation battle",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-uniteds-five-january-transfer-35039758",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 18:42:14 +0000"
+        },
+        {
+          "title": "Mauricio Pochettino's dream Man Utd XI as first January transfer target emerges",
+          "summary": "Manchester United are preparing for a busy January transfer window, with Mauricio Pochettino desperate for new signings after winning just one of his opening six games",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-mauricio-pochettino-richarlison-37966737",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 09:21:39 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Beckham in new Man United takeover hint as fans plead for icon's return",
+      "items": [
+        {
+          "title": "David Beckham in new Man United takeover hint as fans plead for icon's return",
+          "summary": "Manchester United legend David Beckham has gained experience in the football boardroom co-owning both Inter Miami and Salford City",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-new-man-united-35043891",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 14:49:02 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+      "items": [
+        {
+          "title": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+          "summary": "Coventry City are set to submit a dossier of their account of last weekend's dramatic delay to their Premier League clash with Manchester United, boss Frank Lampard confirmed",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-coventry-united-delay-35043819",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 14:27:36 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Marcus Rashford hands Man United a huge boost vs Palace as Mauricio Pochettino makes 'massive' claim",
+      "items": [
+        {
+          "title": "Marcus Rashford hands Man United a huge boost vs Palace as Mauricio Pochettino makes 'massive' claim",
+          "summary": "Marcus Rashford could return to the Man Utd squad against Crystal Palace as he looks to make his first appearance under Mauricio Pochettino.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/marcus-rashford-hands-man-united-35042520",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 14:15:53 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
+      "items": [
+        {
+          "title": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
+          "summary": "Man Utd head coach Mauricio Pochettino has told the club's injured players they need to spend 12 hours a day at Carrington.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-telling-demand-35042502",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 14:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United news LIVE: David Beckham 'wants' takeover as Glazers sale claim made",
+      "items": [
+        {
+          "title": "Man United news LIVE: David Beckham 'wants' takeover as Glazers sale claim made",
+          "summary": "Manchester United travel to Crystal Palace on Sunday in a crucial Premier League clash as they look to rise up the table",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-transfers-35034845",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 12:02:27 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+      "items": [
+        {
+          "title": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+          "summary": "Mauricio Pochettino has walked into a huge challenge at Manchester United with the Reds sitting inside the relegation zone heading towards Christmas",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-son-issues-ineos-35040744",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 09:39:15 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
+      "items": [
+        {
+          "title": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
+          "summary": "Unrest among Manchester United fans with The Glazers' ownership of the club has heightened this season after a poor start to the season",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-sale-suspicion-raised-fresh-35039981",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
+      "items": [
+        {
+          "title": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
+          "summary": "The school says they 'respect the right to peaceful protest' but have to balance that against the 'safety, wellbeing and educational needs' of their pupils",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 20:54:41 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino confirms Man Utd star's punishment after being late to meeting",
+      "items": [
+        {
+          "title": "Mauricio Pochettino confirms Man Utd star's punishment after being late to meeting",
+          "summary": "Mauricio Pochettino has explained why he won't tolerate any tardiness from his Manchester United players",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-mauricio-pochettino-meeting-37969448",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 15:53:08 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
+      "items": [
+        {
+          "title": "Jason Wilcox secretly 'blamed' Michael Carrick for huge problem before both left Man Utd",
+          "summary": "Andrey Santos was one of three major summer signings made by Manchester United in the summer but Jason Wilcox felt that Michael Carrick wasn't getting the most out of him",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-wilcox-carrick-santos-37968510",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 13:48:28 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd captain Bruno Fernandes in race against time to break Premier League record",
+      "items": [
+        {
+          "title": "Man Utd captain Bruno Fernandes in race against time to break Premier League record",
+          "summary": "This season hasn't been one to remember so far for Bruno Fernandes, but the Manchester United captain can end the calendar year on a high note by breaking a Premier League record",
+          "url": "https://www.mirror.co.uk/sport/football/news/bruno-fernandes-assist-record-ozil-37967270",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 11:05:05 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd's January transfer chance as Tottenham outcast Richarlison eyes move",
+      "items": [
+        {
+          "title": "Man Utd's January transfer chance as Tottenham outcast Richarlison eyes move",
+          "summary": "Manchester United are eyeing reinforcements in the New Year and Richarlison is keen to quit Tottenham and join the Premier League strugglers as Mauricio Pochettino considers his options",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utds-january-transfter-chance-37966163",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 21:05:28 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Glazers told running Man Utd 'can't be fun' as latest sales pitch given to underfire owners",
+      "items": [
+        {
+          "title": "Glazers told running Man Utd 'can't be fun' as latest sales pitch given to underfire owners",
+          "summary": "Manchester United fan anger peaked last weekend with an extreme protest as a member of the Glazer family was forced to face the music - with calls to sell up remaining",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-sale-glazers-shearer-37966052",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 19:49:26 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Premier League: 10 things to look out for this weekend",
+      "items": [
+        {
+          "title": "Premier League: 10 things to look out for this weekend",
+          "summary": "<p>Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest</p><p>In previous years Fulham could rely on Harry Wilson to take down Brentford. But Wilson left last summer and Álvaro Arbeloa is counting on different attackers this season. It is a work-in-progress and, despite playing well in many games, Fulham are not winning or scoring enough. They have hit two goals in only three of their 14 games and have injury problems before hosting Brentford. Oscar Bobb needs groin surgery and Fulham, only a point above the bottom three, suffered another blow when a bad tackle injured Josh King during last week’s <a href=\"https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report\">draw at Everton</a>. The selection issues are mounting and Arbeloa needs squad players to step up. Kevin, who made his first league appearance in almost two months during the Everton game, could have an important role to play on the wing. <strong>Jacob Steinberg</strong></p> <a href=\"https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 00:01:41 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Romano reveals striker ‘dreams’ of Man Utd move as far superior option shortlisted - TEAMtalk",
+      "items": [
+        {
+          "title": "Romano reveals striker ‘dreams’ of Man Utd move as far superior option shortlisted - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWxKVF9vWnI3bjlqWTNuX1dMbTZGdTIydGk4T0JYTC1OMW1udU9pV1M1NkNjcHg5SVdJQTNscjhqQ0ZLZ0ExZXJWVWc1dmYtVU9NZmhZZWY3MFNyVUVjUzJzcl85cUdhdS02emFyQlRGVHlQTDNhM2ZiYXo3aXRaZkEwUkhHdVl1dTZUMmV0VDJObE9SNTJmVFBkUHhnMHNwcDM2NkpHdG1LSm8?oc=5\" target=\"_blank\">Romano reveals striker ‘dreams’ of Man Utd move as far superior option shortlisted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWxKVF9vWnI3bjlqWTNuX1dMbTZGdTIydGk4T0JYTC1OMW1udU9pV1M1NkNjcHg5SVdJQTNscjhqQ0ZLZ0ExZXJWVWc1dmYtVU9NZmhZZWY3MFNyVUVjUzJzcl85cUdhdS02emFyQlRGVHlQTDNhM2ZiYXo3aXRaZkEwUkhHdVl1dTZUMmV0VDJObE9SNTJmVFBkUHhnMHNwcDM2NkpHdG1LSm8?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 21:27:37 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd reach decision on signing Richarlison in January as Spurs outcast 'dreams' of joining - Romano - Football365",
+      "items": [
+        {
+          "title": "Man Utd reach decision on signing Richarlison in January as Spurs outcast 'dreams' of joining - Romano - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFHNUcwXzN4YmdvNGNkdXN6aDlYaHd6aHZjUXpMSHZFdENrdXpfNVJ0NVBZX1MzMV9NSXNud2J0RWd3aEI4TG5LWHlOTmpLaHZRbEluZFpaZXJ4STJYVlhUVWJzQW5ORTd4SGlUVTQyeUdrdGNWcjNJTkZLVWswMEh1ekQteTlwMnFtc05XUUVlangwV3lEOVZQVm8tUWlWS0xMX1RYMzV3NUNhUXc?oc=5\" target=\"_blank\">Man Utd reach decision on signing Richarlison in January as Spurs outcast 'dreams' of joining - Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFHNUcwXzN4YmdvNGNkdXN6aDlYaHd6aHZjUXpMSHZFdENrdXpfNVJ0NVBZX1MzMV9NSXNud2J0RWd3aEI4TG5LWHlOTmpLaHZRbEluZFpaZXJ4STJYVlhUVWJzQW5ORTd4SGlUVTQyeUdrdGNWcjNJTkZLVWswMEh1ekQteTlwMnFtc05XUUVlangwV3lEOVZQVm8tUWlWS0xMX1RYMzV3NUNhUXc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 19:12:03 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "‘My information…’: Romano drops Man Utd bombshell as he claims 75-goal PL frontman ‘dreams’ of playing for the club - utdreport",
+      "items": [
+        {
+          "title": "‘My information…’: Romano drops Man Utd bombshell as he claims 75-goal PL frontman ‘dreams’ of playing for the club - utdreport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZLaWFqNlBuVE5yVjFTNm8wWklaZEVURXJlbzBkZm50MVFvcmc5YmZUUDYyck5qTlJrWlNrWXVjVm1UelpYdVlfbXMyOTBGMXFtWHpzMWVoM3F0VlJPSUtvdExZYkFpblgwdEVXT2lhS2YyUWlTQjF1clFBXzREQTluR283TERrQmx3OUxLVUNrU1JRdTRlVk1MS2vSAaIBQVVfeXFMTXNEYmo1YmV4aVVzampwbXdaeDhWdW4tWlQ3d1dNejc5OG5zdGhmZzJ4WWk5cjdPclJjWm51Q0R0WW00bUlVYjZEVHR4b2xORkduSWtpYlQ2UjBmako1c1RWT2t2ZjdWQ05ZWVRTWWxHSlI5M2YyYW9WLVlfd2RvWWxabjN3N1ZGZjdkWTVkd1Nfc1dPM1NwS1E0VlZUNXFjbHN3?oc=5\" target=\"_blank\">‘My information…’: Romano drops Man Utd bombshell as he claims 75-goal PL frontman ‘dreams’ of playing for the club</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">utdreport</font>",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZLaWFqNlBuVE5yVjFTNm8wWklaZEVURXJlbzBkZm50MVFvcmc5YmZUUDYyck5qTlJrWlNrWXVjVm1UelpYdVlfbXMyOTBGMXFtWHpzMWVoM3F0VlJPSUtvdExZYkFpblgwdEVXT2lhS2YyUWlTQjF1clFBXzREQTluR283TERrQmx3OUxLVUNrU1JRdTRlVk1MS2vSAaIBQVVfeXFMTXNEYmo1YmV4aVVzampwbXdaeDhWdW4tWlQ3d1dNejc5OG5zdGhmZzJ4WWk5cjdPclJjWm51Q0R0WW00bUlVYjZEVHR4b2xORkduSWtpYlQ2UjBmako1c1RWT2t2ZjdWQ05ZWVRTWWxHSlI5M2YyYW9WLVlfd2RvWWxabjN3N1ZGZjdkWTVkd1Nfc1dPM1NwS1E0VlZUNXFjbHN3?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 06:31:16 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: Man Utd Have Already Made Decision on Signing Ait-Nouri From Man City in January - GiveMeSport",
+      "items": [
+        {
+          "title": "Romano: Man Utd Have Already Made Decision on Signing Ait-Nouri From Man City in January - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNQThEbEI1TERONUF4TDJBUFlRZkJQNW5Sd1ZDRUMtbWNJYTBqZEhILWJZOHp6WjFjMy0zR0V0bmFHOElndlk5WHpOU3p3NnJfWWRyTGk1WGlXVFVqM0ctV0M2eUlDaDBJUVUxNDZRQWZwSXRoQmJPT1FKY29ydjdaZnI3T2Zhc3Z0Y0JhTFlXdEJyTTY5WElGMWln?oc=5\" target=\"_blank\">Romano: Man Utd Have Already Made Decision on Signing Ait-Nouri From Man City in January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQThEbEI1TERONUF4TDJBUFlRZkJQNW5Sd1ZDRUMtbWNJYTBqZEhILWJZOHp6WjFjMy0zR0V0bmFHOElndlk5WHpOU3p3NnJfWWRyTGk1WGlXVFVqM0ctV0M2eUlDaDBJUVUxNDZRQWZwSXRoQmJPT1FKY29ydjdaZnI3T2Zhc3Z0Y0JhTFlXdEJyTTY5WElGMWln?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 11 Dec 2026 12:15:13 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Chelsea close in on €120m signing as Man Utd get shock January transfer offer: FT Recap - footballtransfers.com",
+      "items": [
+        {
+          "title": "Chelsea close in on €120m signing as Man Utd get shock January transfer offer: FT Recap - footballtransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNl94aDVGbXdMeTdTRTlWaENoMnlmUk42QktPSDZIMVE0eVNadXhyRW1TVklaSENrWEdMdE1GajltZzlsOVEyeW9EREk0MkhTaG5JU2NWMWxrR1BCbWd6R3dKMFdPd21yajM1UEFPUHlaT0Z2bWlYRlBwTXRpR1N2eXo0V3hiQ2JFcGJ1ZnFteG5YbS1NbndzQXBXMGFJS1l2Y2xEVmM4WFpFWDdLdnlZLWYyeHZKTDhka2gtSEQ2MmQ4M0RGX1dQWVZCWUx2SV9MSEFMZW1qRHJjaE15SHBCXw?oc=5\" target=\"_blank\">Chelsea close in on €120m signing as Man Utd get shock January transfer offer: FT Recap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">footballtransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNl94aDVGbXdMeTdTRTlWaENoMnlmUk42QktPSDZIMVE0eVNadXhyRW1TVklaSENrWEdMdE1GajltZzlsOVEyeW9EREk0MkhTaG5JU2NWMWxrR1BCbWd6R3dKMFdPd21yajM1UEFPUHlaT0Z2bWlYRlBwTXRpR1N2eXo0V3hiQ2JFcGJ1ZnFteG5YbS1NbndzQXBXMGFJS1l2Y2xEVmM4WFpFWDdLdnlZLWYyeHZKTDhka2gtSEQ2MmQ4M0RGX1dQWVZCWUx2SV9MSEFMZW1qRHJjaE15SHBCXw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 21:07:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Richarlison offered to Man United, but no active talks - Tu Futbolero",
+      "items": [
+        {
+          "title": "Richarlison offered to Man United, but no active talks - Tu Futbolero",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVBNTWk4bk9FdXQyRWY3OWE3RnZFOFBnTC0tRGtLMEw1N2x2bFd6a2ptY2VBRTVsdnh0RzJzMWVNTjVmZ1dnNk1uYW1HNTFVdHZUUmNNNWZXdU5qX0l0R21EZ3NUMTNNRHdubVNyS2hSRkFYVHZndVRLcTdTMnJ1YWwwc2NmYjJHWDd0U3ZqNHd3aS1mNU1NMW0teEM?oc=5\" target=\"_blank\">Richarlison offered to Man United, but no active talks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tu Futbolero</font>",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVBNTWk4bk9FdXQyRWY3OWE3RnZFOFBnTC0tRGtLMEw1N2x2bFd6a2ptY2VBRTVsdnh0RzJzMWVNTjVmZ1dnNk1uYW1HNTFVdHZUUmNNNWZXdU5qX0l0R21EZ3NUMTNNRHdubVNyS2hSRkFYVHZndVRLcTdTMnJ1YWwwc2NmYjJHWDd0U3ZqNHd3aS1mNU1NMW0teEM?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 19:59:47 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd takeover: Chances of Glazers selling club INCREASE with deal tipped for 2027 on one condition - Football365",
+      "items": [
+        {
+          "title": "Man Utd takeover: Chances of Glazers selling club INCREASE with deal tipped for 2027 on one condition - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVBtOG1HdU8zaHBzNVNjSGFwTFFOZXl1QkJ6dW9lRllzemgwT0k3SDhoU19CNEdtT2hKaHJIeTFNb3ZmTkI1ODVtUXpyNDdYeDNQUTRCbFc3MlgzMkU3bjZhT2VKOHJBcFg3TWgwYklVUDc0OWRnQVp3VUhSNkViNUJoYXdOY0RQWFZVNG14NHN3XzFqZkZ0S05TNDUxUW9GcHBnN0dhWUd6cTlacHQ1NA?oc=5\" target=\"_blank\">Man Utd takeover: Chances of Glazers selling club INCREASE with deal tipped for 2027 on one condition</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVBtOG1HdU8zaHBzNVNjSGFwTFFOZXl1QkJ6dW9lRllzemgwT0k3SDhoU19CNEdtT2hKaHJIeTFNb3ZmTkI1ODVtUXpyNDdYeDNQUTRCbFc3MlgzMkU3bjZhT2VKOHJBcFg3TWgwYklVUDc0OWRnQVp3VUhSNkViNUJoYXdOY0RQWFZVNG14NHN3XzFqZkZ0S05TNDUxUW9GcHBnN0dhWUd6cTlacHQ1NA?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 04:18:33 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd legend makes takeover claim on Beckham buying out Glazer family as 'perfect future owner' - Football365",
+      "items": [
+        {
+          "title": "Man Utd legend makes takeover claim on Beckham buying out Glazer family as 'perfect future owner' - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDZnRVoxUFljeHpVWDE1Q01Ob3RSQjNHeXh6Y3lXZXJXRDZUUk9nNWtkd3R6SDlta0MzbFB4bHFQN0FfTkczTDZIVGtjd0ozRkktS2owbkJCNEhNRks4dW4xNDlPeDhvZDd0eHlRNVl0SVNOTExXYW9RZ25hWHBUZ0h6aUtudDNMX2M3ZG1tdElqYlhMQTYyNFo3bXdnQWxh?oc=5\" target=\"_blank\">Man Utd legend makes takeover claim on Beckham buying out Glazer family as 'perfect future owner'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRDZnRVoxUFljeHpVWDE1Q01Ob3RSQjNHeXh6Y3lXZXJXRDZUUk9nNWtkd3R6SDlta0MzbFB4bHFQN0FfTkczTDZIVGtjd0ozRkktS2owbkJCNEhNRks4dW4xNDlPeDhvZDd0eHlRNVl0SVNOTExXYW9RZ25hWHBUZ0h6aUtudDNMX2M3ZG1tdElqYlhMQTYyNFo3bXdnQWxh?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Thu, 10 Dec 2026 14:56:48 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Positive talks held: Man United star making progress on transfer to Euro giants",
+      "items": [
+        {
+          "title": "Positive talks held: Man United star making progress on transfer to Euro giants",
+          "summary": "<p>The agent of Manchester United forward Joshua Zirkzee has reportedly held positive talks over a potential transfer to Como. The Netherlands international has struggled during his time at Old Trafford and it makes sense that his future is now in serious doubt as we get closer to January. Man Utd will surely need to make [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/11/man-uniteds-joshua-zirkzee-in-positive-como-transfer-talks/\">Positive talks held: Man United star making progress on transfer to Euro giants</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/11/man-uniteds-joshua-zirkzee-in-positive-como-transfer-talks/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 11 Dec 2026 10:06:46 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Arsenal & Manchester United eyeing €60m star who’s open to transfer",
+      "items": [
+        {
+          "title": "Arsenal & Manchester United eyeing €60m star who’s open to transfer",
+          "summary": "<p>Arsenal and Manchester United are reportedly among the clubs interested in a potential transfer move for Freiburg striker Igor Matanovic. The Croatia international has established himself as an exciting talent in the Bundesliga in recent times, and one imagines it won&#8217;t be long before he secures himself a big move. As reported by Ekrem Konur, [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/11/arsenal-and-man-united-eye-igor-matanovic-transfer/\">Arsenal &#038; Manchester United eyeing €60m star who&#8217;s open to transfer</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/11/arsenal-and-man-united-eye-igor-matanovic-transfer/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 11 Dec 2026 09:28:50 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Kobbie Mainoo's running stats are a serious concern, they harm his Man United chances",
+      "items": [
+        {
+          "title": "Kobbie Mainoo's running stats are a serious concern, they harm his Man United chances",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/kobbie-mainoos-running-stats-are-a-serious-concern-they-harm-his-man-united-chances",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Fri, 11 Dec 2026 13:50:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 39,
+    "story_count": 35
+  }
+}
