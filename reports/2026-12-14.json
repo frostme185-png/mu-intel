@@ -1,0 +1,957 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T15:20:33.129456+00:00",
+  "match_data": {
+    "collected_at": "2026-12-14T15:20:27.788992+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "How Man Utd defence has got worse - and a dilemma for January",
+      "items": [
+        {
+          "title": "How Man Utd defence has got worse - and a dilemma for January",
+          "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Mon, 14 Dec 2026 13:07:01 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "'We'll be down there all season' - Man Utd fan on relegation",
+      "items": [
+        {
+          "title": "'We'll be down there all season' - Man Utd fan on relegation",
+          "summary": "Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\".",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c8r4gv5490x0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Mon, 14 Dec 2026 12:58:06 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Could Gibbs-White replace Fernandes?",
+      "items": [
+        {
+          "title": "Could Gibbs-White replace Fernandes?",
+          "summary": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
+          "url": "https://www.bbc.co.uk/sport/videos/cq62pkwwppp0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Mon, 14 Dec 2026 10:14:30 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "items": [
+        {
+          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+          "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sun, 13 Dec 2026 23:23:53 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "‘The lowest point in a season of lows’ - Man Utd fan",
+      "items": [
+        {
+          "title": "‘The lowest point in a season of lows’ - Man Utd fan",
+          "summary": "Man Utd fan Jay Motty says the club are 'in relegation form'.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmn4k5q717g9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sun, 13 Dec 2026 23:14:44 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+      "items": [
+        {
+          "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+          "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Sun, 13 Dec 2026 21:01:31 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd relegation fears deepen as Mauricio Pochettino's men LOSE Crystal Palace six-pointer",
+      "items": [
+        {
+          "title": "Man Utd relegation fears deepen as Mauricio Pochettino's men LOSE Crystal Palace six-pointer",
+          "summary": "CRYSTAL PALACE 2-1 MANCHESTER UNITED: A brace from Jean-Phillipe Mateta was enough to earn Thomas Frank's side a priceless victory and leave Manchester United joint-bottom",
+          "url": "https://www.mirror.co.uk/sport/football/match-reports/man-utd-crystal-palace-highlights-37973986",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 20:53:43 +0000"
+        },
+        {
+          "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+          "summary": "<p>Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”. The idea was that it would come together in this relegation six-pointer at Crystal Palace, who also needed something as they propped up the Premier League table.</p><p>All that Pochettino got was more misery; further evidence that it is going to take something significant to keep England’s biggest club in the top division. For all of the manager’s big talk and cajoling, his plan to stabilise belief, United continue to look like an accident waiting to happen. The prospect of the biggest one in living memory continues to lurk.</p> <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:06:06 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Cunha, De Ligt, Sesko, Yoro - Man United injury news and return dates after Crystal Palace loss",
+      "items": [
+        {
+          "title": "Cunha, De Ligt, Sesko, Yoro - Man United injury news and return dates after Crystal Palace loss",
+          "summary": "Man United lost 2-1 to Crystal Palace on Sunday evening and now face the very real possibility of being bottom of the Premier League table at Christmas.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-de-ligt-sesko-yoro-35053757",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 14:39:36 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+      "items": [
+        {
+          "title": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+          "summary": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 12:12:52 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Salford taxi driver taken to court after he's snared at Manchester United match",
+      "items": [
+        {
+          "title": "Salford taxi driver taken to court after he's snared at Manchester United match",
+          "summary": "Mohammed Aldaj was rumbled outside Old Trafford",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 11:49:41 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
+      "items": [
+        {
+          "title": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
+          "summary": "Joshua Zirkzee is yet to score for Man Utd under Mauricio Pochettino but looks set to continue to play a big role for the club.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-transfer-priority-obvious-35051914",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 11:27:27 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Wayne Rooney makes Pep Guardiola claim in scathing Manchester United assessment",
+      "items": [
+        {
+          "title": "Wayne Rooney makes Pep Guardiola claim in scathing Manchester United assessment",
+          "summary": "Man United slumped to their eighth league defeat of the season on Sunday as they went down 2-1 at bottom club Crystal Palace.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/wayne-rooney-makes-pep-guardiola-35051296",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 08:59:08 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
+      "items": [
+        {
+          "title": "Man United news LIVE: Bryan Mbeumo's accusation at teammates as Pochettino confirms transfer talks",
+          "summary": "Manchester United have plunged to a new low after a farcical defeat at Crystal Palace left Mauricio Pochettino's men above the bottom spot only on goal difference",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-mbeumo-pochettino-35051119",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 07:55:30 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
+      "items": [
+        {
+          "title": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
+          "summary": "Crystal Palace manager Thomas Frank spoke after his side's 2-1 win over Man Utd in the Premier League on Sunday.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-sends-warning-mauricio-35050835",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 06:30:00 +0000"
+        },
+        {
+          "title": "Manchester United stance on Ayden Heaven sub as Mauricio Pochettino defends player",
+          "summary": "Man Utd centre-back Ayden Heaven needed treatment after a whack to the head at Selhurst Park and he made a mistake a couple of moments later.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-stance-ayden-heaven-35050843",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+      "items": [
+        {
+          "title": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+          "summary": "Mauricio Pochettino has struggled to reverse fortunes with Manchester United since taking the reins in November, but has a major opportunity to change things this week",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-palace-35050930",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+      "items": [
+        {
+          "title": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+          "summary": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
+      "items": [
+        {
+          "title": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
+          "summary": "Man Utd lost 2-1 against Crystal Palace in the Premier League on Sunday, another miserable result in a dismal season.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-reaction-teammate-shows-35049785",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
+      "items": [
+        {
+          "title": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
+          "summary": "Crystal Palace striker Jean-Philippe Mateta has been linked with a move away from Selhurst Park again this winter.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-gives-transfer-update-35050915",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 04:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino gives verdict on whether Man United players are good enough to stay up",
+      "items": [
+        {
+          "title": "Mauricio Pochettino gives verdict on whether Man United players are good enough to stay up",
+          "summary": "Man Utd were beaten 2-1 by Crystal Palace and are only off the bottom of the Premier League table on goal difference.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-said-asked-35050853",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 22:15:15 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
+      "items": [
+        {
+          "title": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
+          "summary": "Jean-Philippe Mateta scored twice on Sunday as Crystal Palace condemned Man United to yet another defeat.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-manchester-united-can-35050862",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:39:43 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "What Mauricio Pochettino did immediately after Man United loss vs Palace is a cause for concern",
+      "items": [
+        {
+          "title": "What Mauricio Pochettino did immediately after Man United loss vs Palace is a cause for concern",
+          "summary": "Man Utd remain in the Premier League relegation zone after losing to the only team below them in the table.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-immediately-after-35050512",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:13:30 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Crystal Palace vs Manchester United highlights and reaction from bruising defeat",
+      "items": [
+        {
+          "title": "Crystal Palace vs Manchester United highlights and reaction from bruising defeat",
+          "summary": "Man Utd lost 2-1 to Crystal Palace in the Premier League on Sunday.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-crystal-palace-live-35045018",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:01:10 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United player ratings vs Crystal Palace as two get 4/10 but Rashford and Lacey good",
+      "items": [
+        {
+          "title": "Manchester United player ratings vs Crystal Palace as two get 4/10 but Rashford and Lacey good",
+          "summary": "Man United's miserable season hit a new low as they lost 2-1 to the Premier League's bottom club Crystal Palace.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35050522",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 20:53:35 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
+      "items": [
+        {
+          "title": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
+          "summary": "Luke Shaw was spotted with strange marks on his necks during Manchester United's trip to Selhurst Park on Sunday evening, with social media ablaze with questions",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/luke-shaw-united-palace-neck-35050788",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 20:46:55 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
+      "items": [
+        {
+          "title": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
+          "summary": "Things went from bad to worse for Manchester United",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/ayden-heaven-crystal-palace-united-35050760",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 20:36:43 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino gives Man United return timeframe after Matheus Cunha and Matthijs de Ligt injuries",
+      "items": [
+        {
+          "title": "Mauricio Pochettino gives Man United return timeframe after Matheus Cunha and Matthijs de Ligt injuries",
+          "summary": "Man Utd player Crystal Palace this evening as they look to secure the win that will take them out of the Premier League relegation zone.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-return-timeframe-35050535",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 18:53:27 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Why Matheus Cunha and Matthijs de Ligt are missing from Man United squad vs Crystal Palace",
+      "items": [
+        {
+          "title": "Why Matheus Cunha and Matthijs de Ligt are missing from Man United squad vs Crystal Palace",
+          "summary": "Man Utd play Crystal Palace in the Premier League on Sunday night but they are without two important senior players.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/matheus-cunha-matthijs-de-ligt-35049788",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 18:13:34 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
+      "items": [
+        {
+          "title": "Man Utd face bleak relegation reality THIRTY sides have failed to overcome",
+          "summary": "Manchester United face the prospect of being bottom of the Premier League at Christmas after this weekend's results - which would see them facing an uphill battle",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-face-bleak-relegation-37976372",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 14:30:17 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd under scrutiny over Ayden Heaven decision after head clash with Harry Maguire",
+      "items": [
+        {
+          "title": "Man Utd under scrutiny over Ayden Heaven decision after head clash with Harry Maguire",
+          "summary": "Manchester United defender Ayden Heaven was involved in a head collision and allowed to remain on the pitch following medical attention, before making an error that would cost his team",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-heaven-head-injury-37975625",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 11:43:16 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Wayne Rooney urges Man Utd to sign Jean-Philippe Mateta and sticks boot into Red Devils flops",
+      "items": [
+        {
+          "title": "Wayne Rooney urges Man Utd to sign Jean-Philippe Mateta and sticks boot into Red Devils flops",
+          "summary": "Manchester United icon Wayne Rooney was left unimpressed on his return from the I'm A Celebrity jungle as the Red Devils lost again on Sunday",
+          "url": "https://www.mirror.co.uk/sport/football/news/wayne-rooney-man-utd-mateta-37975038",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 09:57:33 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer news LIVE: Pochettino hints at Man Utd spree, Arsenal step up Nusa chase, Liverpool latest",
+      "items": [
+        {
+          "title": "Transfer news LIVE: Pochettino hints at Man Utd spree, Arsenal step up Nusa chase, Liverpool latest",
+          "summary": "The January transfer window is just around the corner and a host of Premier League clubs are vying to do business to strengthen for the second half of the season",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-man-utd-37974711",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 09:10:28 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd 'secret clause' Glazers could activate that will make fans furious",
+      "items": [
+        {
+          "title": "Man Utd 'secret clause' Glazers could activate that will make fans furious",
+          "summary": "The Glazers are reportedly likely to hold a break-in-case-of-emergency option at Manchester United",
+          "url": "https://www.mirror.co.uk/sport/football/news/glazers-man-utd-ratcliffe-sale-37973735",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino's concerning Man Utd transfer plan as crisis club hit new low",
+      "items": [
+        {
+          "title": "Mauricio Pochettino's concerning Man Utd transfer plan as crisis club hit new low",
+          "summary": "Manchester United boss Mauricio Pochettino made a damning admission as he discussed their January transfer plans",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-mauricio-pochettino-transfers-37974268",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 22:21:52 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino sets record straight on Ayden Heaven controversy after Crystal Palace loss",
+      "items": [
+        {
+          "title": "Mauricio Pochettino sets record straight on Ayden Heaven controversy after Crystal Palace loss",
+          "summary": "Manchester United are now at risk of being in the relegation zone over Christmas after falling to a damaging 2-1 defeat away at Crystal Palace - the only team now below them",
+          "url": "https://www.mirror.co.uk/sport/football/news/mauricio-pochettino-man-utd-palace-37974199",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:49:56 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Premier League: 10 talking points from the weekend’s action",
+      "items": [
+        {
+          "title": "Premier League: 10 talking points from the weekend’s action",
+          "summary": "<p>Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a> | <a href=\"https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race\">Barney Ronay’s verdict</a></p></li></ul><p>Bruno Guimarães was pumped up when he scored Arsenal’s third goal in their 4-1 win over Bournemouth. The Brazil midfielder appears to have noticed the criticism of his performances since his summer move from Newcastle. Guimarães cupped his ears and shouted “they speak, I won” down the television camera. Mikel Arteta said: “I could sense yesterday, I had a conversation with him, how much he wants it and what he’s trying to do and he got rewarded. He has a big personality, he plays every game, he gives his best and today he was outstanding. Who hasn’t been questioned? Which player, which manager? Every day it’s perfection, standards, win or a disaster. That’s part of our job and we’re going to get questioned again in the next week or the following. That’s the nature of what we are, we have to accept that. That’s our normality, that’s the standards that we set.” <strong>Jacob Steinberg</strong></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/13/arsenal-bournemouth-premier-league-match-report\">Arsenal 4-1 Bournemouth</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report\">Crystal Palace 2-1 Manchester United</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report\">Manchester City 3-3 Chelsea</a></p><p>Match report: <a href=\"https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report\">Coventry 0-6 Aston Villa</a></p> <a href=\"https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 08:00:28 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+      "items": [
+        {
+          "title": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+          "summary": "<ul><li><p>Crystal Palace loss leaves team only off bottom on goal difference</p></li><li><p>Pochettino: ‘We have enough quality to be in a different place’</p></li></ul><p>Mauricio Pochettino said that Manchester United must learn from their defeat to Crystal Palace but insisted they have enough quality to avoid relegation.</p><p>United are 19th in the league, only ahead of Palace on goal difference after <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report\">Jean-Philippe Mateta struck twice</a> to clinch Thomas Frank’s first Premier League victory at the club. Marcus Rashford came off the bench for his first appearance since 13 October to set up Bryan Mbeumo late on, but the hosts held on in a frenzied finale. United go to leaders Arsenal, the league leaders, on Sunday but Pochettino tried to see the positives in their performance despite having the club’s lowest points tally at this stage of a season since 1931, when they were relegated.</p> <a href=\"https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 23:22:47 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+      "items": [
+        {
+          "title": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+          "summary": "<p>Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal</p><p>If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find themselves in, it came in the 54th minute at Selhurst Park. With his team <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report\">already trailing in this relegation six-pointer</a> to Jean-Philippe Mateta’s strike just before half-time, Crystal Palace pumped a harmless long ball forward as they attempted to clear their lines.</p><p>Ayden Heaven and Harry Maguire both went to head it away, only to collide in a slapstick moment that seemed to be the perfect metaphor for their disastrous season so far.</p> <a href=\"https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 23:05:05 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
+      "items": [
+        {
+          "title": "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
+          "summary": "<p>Mauricio Pochettino’s side found new ways to be bad as Jean-Philippe Mateta kicked them while they were down</p><p><strong>On the subject of Lammens …</strong> “Utd have no excuses not to win this one,” says Tim Stappard, “especially as you said better rested. But equally indeed dumb and dumber are the defences. Lammens needs to stop parrying the ball back into centre goal.”</p><p>Yes, he’s having the difficult second season. Makes you wonder why managers don’t rotate keepers more. Tom Heaton may be 40, but he was good in pre-season and he would surely be good at yelling at the defence.</p> <a href=\"https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 21:30:34 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Fabrizio Romano delivers double Man Utd transfer verdict - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Fabrizio Romano delivers double Man Utd transfer verdict - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWNPSW5YOWVfMkRxV1VTRUU4V0FybkljUkJhVGdpUmlwTHYtaG1QaGJSS01NWHlta0RUdW90c3AzWEtFbFFORFJVNnA1R3JIM1YtVXJnRnpvb0k5MVZDTXJSUmdEQnl2SU9wZzd5X1l4a1llT2Z6emtJN1hoTGVkQjRxV3ZrZWtaOTRWUGc0Z2JPc2RhLTBkTnltS29DdzE5ekZIbUZWTHFBd3pONVdLQmo4UWpMM2VOZE1aNWZtLUNBdHRIZlBhQkxkbDlsZw?oc=5\" target=\"_blank\">Fabrizio Romano delivers double Man Utd transfer verdict</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYWNPSW5YOWVfMkRxV1VTRUU4V0FybkljUkJhVGdpUmlwTHYtaG1QaGJSS01NWHlta0RUdW90c3AzWEtFbFFORFJVNnA1R3JIM1YtVXJnRnpvb0k5MVZDTXJSUmdEQnl2SU9wZzd5X1l4a1llT2Z6emtJN1hoTGVkQjRxV3ZrZWtaOTRWUGc0Z2JPc2RhLTBkTnltS29DdzE5ekZIbUZWTHFBd3pONVdLQmo4UWpMM2VOZE1aNWZtLUNBdHRIZlBhQkxkbDlsZw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 07:04:00 GMT"
+        },
+        {
+          "title": "Fabrizio Romano News: Arsenal get Vinicius message as Fernandez learns Man Utd stance - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRFJhRnBONWVWSDZfTUp0TjZfVnIzZVJDMXNfVXF6UzNhaG5EN0tKOHMtWGVycnVxSFpoZE42bm5Ib3c5TlRrVzQteVdGazJSZGY5S0FRTkZvMzNUYXRvOTdhZVpKak5aRGlQc1ZRTGVzczdzQXpMcGZJMjl3XzRlUlloZ0EyTmtidTlZaUJmYmd4a2ZCeFl1bmpEWFJNZ3BZb0JRUEFZMl9GbWlxSkxyVDdCTngzbWFCd3Bmb0VYeE53UXNJN0N6QmpfUnNkY2tfSXpaV3RPT21ORGJBVlNNemk5VnBQWHBYaF9UM3NtMUE4LWs?oc=5\" target=\"_blank\">Fabrizio Romano News: Arsenal get Vinicius message as Fernandez learns Man Utd stance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRFJhRnBONWVWSDZfTUp0TjZfVnIzZVJDMXNfVXF6UzNhaG5EN0tKOHMtWGVycnVxSFpoZE42bm5Ib3c5TlRrVzQteVdGazJSZGY5S0FRTkZvMzNUYXRvOTdhZVpKak5aRGlQc1ZRTGVzczdzQXpMcGZJMjl3XzRlUlloZ0EyTmtidTlZaUJmYmd4a2ZCeFl1bmpEWFJNZ3BZb0JRUEFZMl9GbWlxSkxyVDdCTngzbWFCd3Bmb0VYeE53UXNJN0N6QmpfUnNkY2tfSXpaV3RPT21ORGJBVlNNemk5VnBQWHBYaF9UM3NtMUE4LWs?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 08:06:02 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Benjamin Sesko: Fabrizio Romano issues verdict on Man United star’s January Juventus links - The Peoples Person",
+      "items": [
+        {
+          "title": "Benjamin Sesko: Fabrizio Romano issues verdict on Man United star’s January Juventus links - The Peoples Person",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmhMV052ZmxXY3ZHLW9BSG5hR2JOTmFuM0xJbnJLS19Gdk1zTm1yamh1VlBoVVNWMGRMVG51UXMtZmZ3S0lrbUY2WmpJbllmVklBd0dBMFdyaldwbzR6ZXc5eDNWc1pJd3pzbGZaSnd4NFQzQlBtTDUzTW5fSmFWSjRYWktiTmgyUmx6dEV4SWk3eDFPQmpFNkdkUWctdDVHM0lzOHNtRS1Wb2swUmc?oc=5\" target=\"_blank\">Benjamin Sesko: Fabrizio Romano issues verdict on Man United star’s January Juventus links</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Peoples Person</font>",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmhMV052ZmxXY3ZHLW9BSG5hR2JOTmFuM0xJbnJLS19Gdk1zTm1yamh1VlBoVVNWMGRMVG51UXMtZmZ3S0lrbUY2WmpJbllmVklBd0dBMFdyaldwbzR6ZXc5eDNWc1pJd3pzbGZaSnd4NFQzQlBtTDUzTW5fSmFWSjRYWktiTmgyUmx6dEV4SWk3eDFPQmpFNkdkUWctdDVHM0lzOHNtRS1Wb2swUmc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sat, 12 Dec 2026 16:30:06 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano cools talk of January double swoop by Man United - CaughtOffside",
+      "items": [
+        {
+          "title": "Fabrizio Romano cools talk of January double swoop by Man United - CaughtOffside",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeF80X3FNQjRvTkt2QmZLTUREVUdxakFaR3dsYlloWU1lTXpfR3B5aTNIQlRySWNmdUJDbkd4NmZnM1hBcUFyOWN3THFCOXR6MUNxU1pSQ3dDMF94NlZ4eXppbjZDbFBHOWlXbWpZa3N5NFRCVDVOSEVqSXRWdXV4TDVxbnFIUExJR3NJd0FjYXNGSkhRcklnRUZJNHJoTHZVWVNFemxLSDJqZ9IBrwFBVV95cUxNZFJmc091aDB1cFRQV0poOWtyRUk3NU44Y1diV3JUN0pOVkJVazJFSWpHdlJEQlViR3BnUE1PYlMzeEl1YmhpdVlYNjdSVGNGZEd2VDYwTVVGOEtrdUtDbWJVZkpjLVhZcUdZbkV6SDBPeUYxakJDM25aZF9ldDNUam9sUW41QnRaaEJXckZsVXRkRjhET1NWOTN3NWszTlgtcjBpWUY2RlFDOXU3RmZV?oc=5\" target=\"_blank\">Fabrizio Romano cools talk of January double swoop by Man United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CaughtOffside</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeF80X3FNQjRvTkt2QmZLTUREVUdxakFaR3dsYlloWU1lTXpfR3B5aTNIQlRySWNmdUJDbkd4NmZnM1hBcUFyOWN3THFCOXR6MUNxU1pSQ3dDMF94NlZ4eXppbjZDbFBHOWlXbWpZa3N5NFRCVDVOSEVqSXRWdXV4TDVxbnFIUExJR3NJd0FjYXNGSkhRcklnRUZJNHJoTHZVWVNFemxLSDJqZ9IBrwFBVV95cUxNZFJmc091aDB1cFRQV0poOWtyRUk3NU44Y1diV3JUN0pOVkJVazJFSWpHdlJEQlViR3BnUE1PYlMzeEl1YmhpdVlYNjdSVGNGZEd2VDYwTVVGOEtrdUtDbWJVZkpjLVhZcUdZbkV6SDBPeUYxakJDM25aZF9ldDNUam9sUW41QnRaaEJXckZsVXRkRjhET1NWOTN3NWszTlgtcjBpWUY2RlFDOXU3RmZV?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 15:37:54 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Romano reveals chances of Estupinan, Osimhen moves - 'There is a serious possibility' - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Romano reveals chances of Estupinan, Osimhen moves - 'There is a serious possibility' - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOMnVWZ09JLVBfZGhNd3libHB5cWxVaU5jdktKZFltcDFiclVKVnQ5QV9YRFkzNUV3azFMUlNNdmNkaVVjeDNfSzV2eWxCdG82QXlEY0JYUEhPZ1FZR2ZGMGhadVdhSE5lU3AtUmd3ZXEzYUNLM0NMdDNaZ00zbTRYdlZLdW81b0gzdFE?oc=5\" target=\"_blank\">Man Utd: Romano reveals chances of Estupinan, Osimhen moves - 'There is a serious possibility'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMnVWZ09JLVBfZGhNd3libHB5cWxVaU5jdktKZFltcDFiclVKVnQ5QV9YRFkzNUV3azFMUlNNdmNkaVVjeDNfSzV2eWxCdG82QXlEY0JYUEhPZ1FZR2ZGMGhadVdhSE5lU3AtUmd3ZXEzYUNLM0NMdDNaZ00zbTRYdlZLdW81b0gzdFE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 08:57:28 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd January targets: Romano explains transfer stance - Dave.Sport",
+      "items": [
+        {
+          "title": "Man Utd January targets: Romano explains transfer stance - Dave.Sport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YQzJQTkNsQjcwM01fYmJTMGJZTXB6UzY0Z1VXTmJQUkZzMnJveWdpOEpSMzNRbzR5dzg4S05lelNxMHNJaVNKUy1nLTFNU01mRjdlbjdja2NxeEF5MjR3R1hjX1dJUQ?oc=5\" target=\"_blank\">Man Utd January targets: Romano explains transfer stance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dave.Sport</font>",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YQzJQTkNsQjcwM01fYmJTMGJZTXB6UzY0Z1VXTmJQUkZzMnJveWdpOEpSMzNRbzR5dzg4S05lelNxMHNJaVNKUy1nLTFNU01mRjdlbjdja2NxeEF5MjR3R1hjX1dJUQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Sun, 13 Dec 2026 10:15:42 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "🚨 Arsenal make enquiry for versatile attacker, Chelsea track €100m striker, Man United clear forward to leave, Liverpool contact defender’s camp and more. - the Daily Briefing | Substack",
+      "items": [
+        {
+          "title": "🚨 Arsenal make enquiry for versatile attacker, Chelsea track €100m striker, Man United clear forward to leave, Liverpool contact defender’s camp and more. - the Daily Briefing | Substack",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9OVEIwSlJQTmlGYVB4S09aTU5IdjNwY2ZmU09ybTU2UGhqVE1sYjBKSWZwNzJoWWpOS1N2ampWQmRRZmtaYXpFVGRDeHg2ZVpTVTJWTE5ucHB4eWV5OHE2THdDMWVuelZoc1VRdVV2Qmdsdw?oc=5\" target=\"_blank\">🚨 Arsenal make enquiry for versatile attacker, Chelsea track €100m striker, Man United clear forward to leave, Liverpool contact defender’s camp and more.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">the Daily Briefing | Substack</font>",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OVEIwSlJQTmlGYVB4S09aTU5IdjNwY2ZmU09ybTU2UGhqVE1sYjBKSWZwNzJoWWpOS1N2ampWQmRRZmtaYXpFVGRDeHg2ZVpTVTJWTE5ucHB4eWV5OHE2THdDMWVuelZoc1VRdVV2Qmdsdw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 07:32:22 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Pochettino impressed by €65m Champions League midfielder as he eyes new signings",
+      "items": [
+        {
+          "title": "Pochettino impressed by €65m Champions League midfielder as he eyes new signings",
+          "summary": "<p>RB Leipzig midfielder Ezechiel Banzuzi reportedly impressed Mauricio Pochettino during Manchester United’s 1–1 Champions League draw at Old Trafford on Tuesday. Dutch outlet Voetbal International first reported Premier League interest in the 21-year-old. TEAMtalk’s account of the report says Pochettino liked what he saw from Banzuzi when the two sides met. English clubs have reportedly [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/14/pochettino-impressed-by-champions-league-midfielder-signings/\">Pochettino impressed by €65m Champions League midfielder as he eyes new signings</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/14/pochettino-impressed-by-champions-league-midfielder-signings/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Mon, 14 Dec 2026 08:42:25 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Report: Ben Jacobs names Bournemouth star that Tottenham ‘really like’",
+      "items": [
+        {
+          "title": "Report: Ben Jacobs names Bournemouth star that Tottenham ‘really like’",
+          "summary": "<p>Tottenham are interested in Bournemouth left-back Adrien Truffert, according to journalist Ben Jacobs, who has previously linked the France international with Manchester United. Jacobs identified Truffert as a player Spurs admire while discussing where Roberto De Zerbi could strengthen. He also named RB Leipzig’s David Raum as another left-back Tottenham have looked at, although Leipzig [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/14/report-ben-jacobs-names-bournemouth-tottenham-really-like/\">Report: Ben Jacobs names Bournemouth star that Tottenham ‘really like’</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/14/report-ben-jacobs-names-bournemouth-tottenham-really-like/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Mon, 14 Dec 2026 08:34:32 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United's Luke Shaw replacement is ready-made, his recovery and crossing stats are elite",
+      "items": [
+        {
+          "title": "Man United's Luke Shaw replacement is ready-made, his recovery and crossing stats are elite",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/man-uniteds-luke-shaw-replacement-is-ready-made-his-recovery-and-crossing-stats-are-elite",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Mon, 14 Dec 2026 14:50:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Sources: Man United make January decision on Matthijs de Ligt",
+      "items": [
+        {
+          "title": "Sources: Man United make January decision on Matthijs de Ligt",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/transfers/sources-man-united-make-january-decision-on-matthijs-de-ligt",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Mon, 14 Dec 2026 13:01:54 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 51,
+    "story_count": 48
+  }
+}
