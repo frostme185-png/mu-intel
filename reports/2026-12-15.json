@@ -1,0 +1,863 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T20:03:51.914040+00:00",
+  "match_data": {
+    "collected_at": "2026-12-15T20:03:46.446675+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Pochettino needs time but does Man Utd have any to spare?",
+      "items": [
+        {
+          "title": "Pochettino needs time but does Man Utd have any to spare?",
+          "summary": "Pochettino doesn't have time to turn Manchester United around",
+          "url": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 15 Dec 2026 16:45:45 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "items": [
+        {
+          "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+          "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 15 Dec 2026 12:55:52 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Charity renews calls for temporary concussion subs",
+      "items": [
+        {
+          "title": "Charity renews calls for temporary concussion subs",
+          "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Mon, 14 Dec 2026 18:33:28 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "How much would it cost Man Utd if they were relegated?",
+      "items": [
+        {
+          "title": "How much would it cost Man Utd if they were relegated?",
+          "summary": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Mon, 14 Dec 2026 16:49:25 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Wayne Rooney rips into Man United ‘babies’ and tells Bruno Fernandes and three others to quit",
+      "items": [
+        {
+          "title": "Wayne Rooney rips into Man United ‘babies’ and tells Bruno Fernandes and three others to quit",
+          "summary": "Manchester United legend Wayne Rooney was speaking for the first time since winning I'm a Celebrity... Get Me Out of Here!",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wayne-rooney-quit-35056453",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 08:52:54 +0000"
+        },
+        {
+          "title": "Wayne Rooney tells Bruno Fernandes and three others to QUIT Man Utd in astonishing rant",
+          "summary": "Manchester United legend Wayne Rooney has ripped into the club's struggling squad, branding them \"big babies\" in a passionate rant",
+          "url": "https://www.mirror.co.uk/sport/football/news/rooney-man-utd-fernandes-transfers-37979179",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 10:37:42 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+      "items": [
+        {
+          "title": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+          "summary": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 08:22:14 +0000"
+        },
+        {
+          "title": "Glazers 'closer than ever' to selling Man Utd amid family split",
+          "summary": "Manchester United co-owners the Glazers are reportedly closer than ever to selling the club, but the American family are divided on whether to stay or go",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-sale-glazer-family-37979751",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:26:21 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC",
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
+      "items": [
+        {
+          "title": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
+          "summary": "The Glazers will be mindful of a key date as pressure on them to sell Manchester United intensifies",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-sale-ratcliffe-35060626",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 18:08:03 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United supporters' group releases statement condemning 'vile racist abuse' aimed at fan",
+      "items": [
+        {
+          "title": "Manchester United supporters' group releases statement condemning 'vile racist abuse' aimed at fan",
+          "summary": "Man United supporters' group Stretford Sikhs has released a statement after a Reds fan was the subject of 'disgusting racist abuse'.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-supporters-group-releases-35059609",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 17:05:16 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United could fall into hidden January transfer window trap",
+      "items": [
+        {
+          "title": "Manchester United could fall into hidden January transfer window trap",
+          "summary": "Man Utd will look to strengthen their squad in the January transfer window to help steer them into the top half.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-fall-hidden-35052313",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:36:10 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+      "items": [
+        {
+          "title": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+          "summary": "Joshua Zirkzee has scored two goals in 17 games for Man United this season but has been trusted to lead the line by Mauricio Pochettino.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-joshua-zirkzee-dropped-35057764",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:03:12 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
+      "items": [
+        {
+          "title": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
+          "summary": "Manchester United need a new director of football and the solution might be the person who pointed out the club's problems almost five years ago.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-bosses-ignored-best-35054755",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Surprise transfer response uncovers Manchester United dilemma",
+      "items": [
+        {
+          "title": "Surprise transfer response uncovers Manchester United dilemma",
+          "summary": "A double from Jean-Philippe Mateta ensured Man United failed to make it back-to-back Premier League wins under Mauricio Pochettino.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/surprise-transfer-response-uncovers-manchester-35056822",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 11:43:55 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Kai Rooney caught up in Man United protests as fuming dad speaks out on Glazers and Ineos",
+      "items": [
+        {
+          "title": "Kai Rooney caught up in Man United protests as fuming dad speaks out on Glazers and Ineos",
+          "summary": "Manchester United fans blockaded their team bus at Carrington delaying kick off against Coventry by 95 minutes on Saturday, December 5",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-glazers-ratcliffe-35056612",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 09:57:30 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United will add three players to their strongest starting team this week",
+      "items": [
+        {
+          "title": "Manchester United will add three players to their strongest starting team this week",
+          "summary": "Man United are preparing for a huge clash with Arsenal on Sunday as they look to avoid the ignominy of being bottom of the Premier League table at Christmas.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-add-three-players-35056348",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 09:31:20 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
+      "items": [
+        {
+          "title": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
+          "summary": "Mauricio Pochettino has specified he wants players with Premier League experience in January",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-window-35055909",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
+      "items": [
+        {
+          "title": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
+          "summary": "Mauricio Pochettino will have been Man Utd head coach for a month on Wednesday and for the first time he has a chance to really get his ideas across this week.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-what-hes-been-35054163",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
+      "items": [
+        {
+          "title": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
+          "summary": "Bruno Fernandes has been torn to shreds as Manchester United's struggles continue",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-fernandes-maguire-evra-35055985",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 23:07:40 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
+      "items": [
+        {
+          "title": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
+          "summary": "Speaking exclusively to Dianne Bourne, \"King of the Jungle\" Rooney talks Manchester, Chrsitmas, what comes next and how Angry Ginge updated him on United's plight.",
+          "url": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-king-wayne-rooney-next-35055464",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 19:57:26 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
+      "items": [
+        {
+          "title": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
+          "summary": "Manchester United's misery continued against Crystal Palace on Sunday and Liverpool icon Steven Gerrard couldn't help but produce a barb",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gerrard-crystal-palace-35055382",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 17:59:49 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Number of Manchester United fans against a new stadium grows after 'huge swing'",
+      "items": [
+        {
+          "title": "Number of Manchester United fans against a new stadium grows after 'huge swing'",
+          "summary": "There is growing support among Man Utd's match-going fanbase for the club to abandon the new stadium project.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/number-manchester-united-fans-against-35054022",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 15:17:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd make shock transfer plan for £70m-rated Championship striker",
+      "items": [
+        {
+          "title": "Man Utd make shock transfer plan for £70m-rated Championship striker",
+          "summary": "Manchester United face a pivotal January transfer window and as they eye more firepower a move for Middlesbrough frontman Will Lankshear, the leading scorer in the Championship, is being discussed",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-targets-middlesbrough-lankshear-37981452",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 18:01:17 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ralf Rangnick tried to sound the Man Utd alarm - his exit accelerated their demise",
+      "items": [
+        {
+          "title": "Ralf Rangnick tried to sound the Man Utd alarm - his exit accelerated their demise",
+          "summary": "Manchester United have continued to fall deeper and deeper into trouble with Ralf Rangnick's brutal assessment of the club has come full circle",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-ralf-rangnick-comments-37981202",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 16:47:24 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd identify two flops to sell in January in order to sign new striker",
+      "items": [
+        {
+          "title": "Man Utd identify two flops to sell in January in order to sign new striker",
+          "summary": "Manchester United are in desperate need of reinforcements in the January transfer window but may need to sell in order to bolster their funds and save their season",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-zirkzee-heaven-37980202",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 13:53:33 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd news: Bombshell 'transfer request' made as approach for £58m England star snubbed",
+      "items": [
+        {
+          "title": "Man Utd news: Bombshell 'transfer request' made as approach for £58m England star snubbed",
+          "summary": "Manchester United are expected to be busy in the January transfer window as Mauricio Pochettino attempts to rescue what has been a dreadful Premier League season so far",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-amad-quansah-pochettino-37979593",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:11:40 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mauricio Pochettino set to front new racing syndicate established by ardent Spurs fan",
+      "items": [
+        {
+          "title": "Mauricio Pochettino set to front new racing syndicate established by ardent Spurs fan",
+          "summary": "The Manchester United manager has joined Tottenham legend Osvaldo Ardiles in accepting a role with stud owner Graham Smith-Bernal",
+          "url": "https://www.mirror.co.uk/sport/horse-racing/manchester-united-pochettino-spurs-syndicate-37979413",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 11:05:31 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Paul Scholes accuses Man Utd of 'throwing Ayden Heaven to the lions' after Palace nightmare",
+      "items": [
+        {
+          "title": "Paul Scholes accuses Man Utd of 'throwing Ayden Heaven to the lions' after Palace nightmare",
+          "summary": "Ayden Heaven had a poor game for Manchester United in their relegation six-pointer against Crystal Palace on Sunday, but Paul Scholes feels that the blame lies elsewhere",
+          "url": "https://www.mirror.co.uk/sport/football/news/paul-scholes-ayden-heaven-united-37978721",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 09:34:15 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd legend joins Wayne Rooney in Man City conspiracy theory - 'The biggest robbery'",
+      "items": [
+        {
+          "title": "Man Utd legend joins Wayne Rooney in Man City conspiracy theory - 'The biggest robbery'",
+          "summary": "Manchester City's Premier League title win on the final day of the 2011/12 season has become legendary but Patrice Evra believes Sergio Aguero's winner against QPR wasn't all it seemed",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-qpr-evra-rooney-37978467",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 08:10:25 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Jamie Carragher slams Harry Maguire for bad habit that could cost Man Utd - 'I'd be furious'",
+      "items": [
+        {
+          "title": "Jamie Carragher slams Harry Maguire for bad habit that could cost Man Utd - 'I'd be furious'",
+          "summary": "Manchester United are facing the possibility of relegation from the Premier League and Jamie Carragher believes that Harry Maguire is making things harder for his side",
+          "url": "https://www.mirror.co.uk/sport/football/news/carragher-harry-maguire-man-utd-37978410",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 07:41:15 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted",
+      "items": [
+        {
+          "title": "Man Utd flop 'offering nothing' called out as 'toxic behaviour' spotted",
+          "summary": "Manchester United's squad has been torn apart for their behaviour following their 2-1 defeat to Crystal Palace, as one star is singled out",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-crystal-palace-gerrard-37977702",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 18:25:12 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino eyes first Man Utd signing amid competition from Premier League rivals",
+      "items": [
+        {
+          "title": "Mauricio Pochettino eyes first Man Utd signing amid competition from Premier League rivals",
+          "summary": "Manchester United are languishing second-bottom of the Premier League with just over two weeks to go until the transfer window opens, and Mauricio Pochettino is desperate for new signings",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-amar-memic-everton-37977001",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 15:52:12 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Paul Merson adamant he could keep Man Utd in Premier League and says 'I'd do it for free'",
+      "items": [
+        {
+          "title": "Paul Merson adamant he could keep Man Utd in Premier League and says 'I'd do it for free'",
+          "summary": "Manchester United lost once again at the weekend, keeping them in the bottom three, but Paul Merson is convinced he could save the troubled side from relegation",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-relegation-paul-merson-37976755",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 15:24:18 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+      "items": [
+        {
+          "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+          "summary": "<p>Fans have no faith in club hierarchy to get it right in transfer window even as  spectre of relegation looms large</p><p>The Manchester United School for Delinquents had arrived for their trip&nbsp;to London on Sunday and the head count off the bus was going well. Mainoo? Here. Rashford? Here. And then it was not. Cunha? Has anyone seen Cunha? De&nbsp;Ligt? De&nbsp;Ligt? Where&nbsp;is&nbsp;De&nbsp;Ligt?</p><p>The scene played out in front of a gaggle of journalists at Selhurst&nbsp;Park <a href=\"https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report\">before United’s relegation six-pointer against Crystal Palace</a>. The initial concern was for Matheus Cunha because the forward can make things happen, even if he appears to have struggled to win the trust of Mauricio&nbsp;Pochettino.</p> <a href=\"https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 16:05:44 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd transfer news: Fabrizio Romano drops Scott McTominay update - Football365",
+      "items": [
+        {
+          "title": "Man Utd transfer news: Fabrizio Romano drops Scott McTominay update - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVRweG01NU90eWhHTlhHVHdZclJ3Ri1BZV94aDRaSE1pU3kwOEFveUdQZkVmUV91dnVVNTBUWnBkZHVDYUtuMHZXZElfV3lKaE0xY3JnRWlTeTVialFURUM2VDd5Qi0xb0xBYjI5bGZ0a3FYVWdMZ1FfRVFWZGJ6OW1RaFY5VGdoVzVrMFE2RXdxXzFGR2JRU0JLc3lESzZ0SzlBa3hn?oc=5\" target=\"_blank\">Man Utd transfer news: Fabrizio Romano drops Scott McTominay update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVRweG01NU90eWhHTlhHVHdZclJ3Ri1BZV94aDRaSE1pU3kwOEFveUdQZkVmUV91dnVVNTBUWnBkZHVDYUtuMHZXZElfV3lKaE0xY3JnRWlTeTVialFURUM2VDd5Qi0xb0xBYjI5bGZ0a3FYVWdMZ1FfRVFWZGJ6OW1RaFY5VGdoVzVrMFE2RXdxXzFGR2JRU0JLc3lESzZ0SzlBa3hn?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 08:11:04 GMT"
+        },
+        {
+          "title": "Man Utd transfer news: Fabrizio Romano delivers major update on Red Devils' January pursuit of Scott McTominay - Sports Mole",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0U5V3Ric2QtcF91UVVlbVVteHRvX1hlQzRCME94YVBkVU9wcGhJX1MxWUYxeUYxenQzVkp1ZDBjdVprQjN1WXBES00zaS0xbHJtMXBrVm5EX1Byak9HUElzaEllWXlncWdJaFhKYnYtNVllbFQtb1o1dGtBb0tCVjF2M1lJZVB1dnVVeUUzd0hmb0VLcTdFTDNtczJLNFcxMWxRbWpKOTFUMWhVaVZmcHpEVWJ5X1VrdXlMb0xlX3J4Z2phV09VdDg2ZGtTSWdhcGZjSEZnUVlYUG8yUUtEbVJxclY2UUZoRXc?oc=5\" target=\"_blank\">Man Utd transfer news: Fabrizio Romano delivers major update on Red Devils' January pursuit of Scott McTominay</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sports Mole</font>",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0U5V3Ric2QtcF91UVVlbVVteHRvX1hlQzRCME94YVBkVU9wcGhJX1MxWUYxeUYxenQzVkp1ZDBjdVprQjN1WXBES00zaS0xbHJtMXBrVm5EX1Byak9HUElzaEllWXlncWdJaFhKYnYtNVllbFQtb1o1dGtBb0tCVjF2M1lJZVB1dnVVeUUzd0hmb0VLcTdFTDNtczJLNFcxMWxRbWpKOTFUMWhVaVZmcHpEVWJ5X1VrdXlMb0xlX3J4Z2phV09VdDg2ZGtTSWdhcGZjSEZnUVlYUG8yUUtEbVJxclY2UUZoRXc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 12:20:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Ollie Watkins: Al-Hilal make key decision on Man United target’s future - The Peoples Person",
+      "items": [
+        {
+          "title": "Ollie Watkins: Al-Hilal make key decision on Man United target’s future - The Peoples Person",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWVITDRaTlBpVUxQWnBaV2d6UzFnXzIzTjRGQ3lGU0praEQ1bVVzWW1mczB3RUFHZVVCcFEyaW1xbW4zNExHTzBZSXRvVURncEZyRnRkTldsNU0zeVRjRXhnOVU3alJ0bFZOeFhqekJTdDR4SUQxX1VUYWtfWU53NTNxWVhwQ0VnbzdRZVhMLTE2dVB3Z2lTd3A5UHEzRVhGYzFHazJKbTE?oc=5\" target=\"_blank\">Ollie Watkins: Al-Hilal make key decision on Man United target’s future</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Peoples Person</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWVITDRaTlBpVUxQWnBaV2d6UzFnXzIzTjRGQ3lGU0praEQ1bVVzWW1mczB3RUFHZVVCcFEyaW1xbW4zNExHTzBZSXRvVURncEZyRnRkTldsNU0zeVRjRXhnOVU3alJ0bFZOeFhqekJTdDR4SUQxX1VUYWtfWU53NTNxWVhwQ0VnbzdRZVhMLTE2dVB3Z2lTd3A5UHEzRVhGYzFHazJKbTE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 17:07:19 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Al-Hilal reach decision on selling Ollie Watkins to Man Utd - TEAMtalk",
+      "items": [
+        {
+          "title": "Al-Hilal reach decision on selling Ollie Watkins to Man Utd - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0UxRDlCcGdsS3BSWEtzUjE3YU5BRHNubktnc25QeXdrNC10YWtERzI5cGo5S0xLZDV5Y3NwS3djOXozSU1qT2tfVlJzNF9XV0dYUF9HZE1RUEFuSFdrY3ZDSG5FSGJHdDlaM1YzdlYyMW9zRHg1VUpKN0lVdDdxX2ItT3c0cXNwYWtRVHRRXzJpSGVieElGcFJrZ21QYUxTY2ZEaVg5ZGw?oc=5\" target=\"_blank\">Al-Hilal reach decision on selling Ollie Watkins to Man Utd</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX0UxRDlCcGdsS3BSWEtzUjE3YU5BRHNubktnc25QeXdrNC10YWtERzI5cGo5S0xLZDV5Y3NwS3djOXozSU1qT2tfVlJzNF9XV0dYUF9HZE1RUEFuSFdrY3ZDSG5FSGJHdDlaM1YzdlYyMW9zRHg1VUpKN0lVdDdxX2ItT3c0cXNwYWtRVHRRXzJpSGVieElGcFJrZ21QYUxTY2ZEaVg5ZGw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 09:11:35 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd ‘open Osimhen talks’ as Bayern threaten transfer battle - London Evening Standard",
+      "items": [
+        {
+          "title": "Man Utd ‘open Osimhen talks’ as Bayern threaten transfer battle - London Evening Standard",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjIyLWhxbXB2Ym4xd19ad3NkZkJSZmYyWlpOR3hWc1I3ODJNZmpMZTF4MDhUMlpPVVJsODhzczl6RVZRVkZNcU5neVNka1JyYWlrRTVDQnVLZGkzc0RkcFNsQU5EWllXZjEyaDFFbnhpYkNUVlAtUFhiOUw5NE1xVWFWRm5aSEVwek0xQ193QXVMdDFxTk5JUTRGUQ?oc=5\" target=\"_blank\">Man Utd ‘open Osimhen talks’ as Bayern threaten transfer battle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">London Evening Standard</font>",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjIyLWhxbXB2Ym4xd19ad3NkZkJSZmYyWlpOR3hWc1I3ODJNZmpMZTF4MDhUMlpPVVJsODhzczl6RVZRVkZNcU5neVNka1JyYWlrRTVDQnVLZGkzc0RkcFNsQU5EWllXZjEyaDFFbnhpYkNUVlAtUFhiOUw5NE1xVWFWRm5aSEVwek0xQ193QXVMdDFxTk5JUTRGUQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Mon, 14 Dec 2026 18:38:44 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer: Galatasaray Unwilling to Sell Osimhen to Manchester United in January – Romano - Real Broadcasting Network",
+      "items": [
+        {
+          "title": "Transfer: Galatasaray Unwilling to Sell Osimhen to Manchester United in January – Romano - Real Broadcasting Network",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW55SDZfbHAtb0tER0U3NFVjNDlqU0RaVXU5MVdFTzlXaWo4VjVUeFowMGZsVm5qazNHQVJ0SkpfdVBBMl9NSktRMGREVloxNDRmVnhRT1pTanNybFlWWWZJLUdrekxKZUNzNlhmZnE5OXdhWjJBWkxQT2hnb29STWxsNEtQMV9maVEwNS1RdnM1R1JoUm42Q3l0Z0ZwZU5PY0ZDazlZWmkyTV9jMlhOY3RtQ1NmMzlQSjNj?oc=5\" target=\"_blank\">Transfer: Galatasaray Unwilling to Sell Osimhen to Manchester United in January – Romano</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Real Broadcasting Network</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW55SDZfbHAtb0tER0U3NFVjNDlqU0RaVXU5MVdFTzlXaWo4VjVUeFowMGZsVm5qazNHQVJ0SkpfdVBBMl9NSktRMGREVloxNDRmVnhRT1pTanNybFlWWWZJLUdrekxKZUNzNlhmZnE5OXdhWjJBWkxQT2hnb29STWxsNEtQMV9maVEwNS1RdnM1R1JoUm42Q3l0Z0ZwZU5PY0ZDazlZWmkyTV9jMlhOY3RtQ1NmMzlQSjNj?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 15 Dec 2026 05:38:38 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United target 25-year-old Europa League standout as January defensive plans take shape",
+      "items": [
+        {
+          "title": "Man United target 25-year-old Europa League standout as January defensive plans take shape",
+          "summary": "<p>Manchester United are reportedly considering a January move for Viktoria Plzen defender Amar Memic, with the Premier League giants keeping a close eye on the versatile Bosnia and Herzegovina international ahead of the winter transfer window. The 25-year-old has attracted considerable attention after his impressive performances in the Czech Republic, and Everton are also interested [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/15/man-united-target-25-year-old-europa-league-standout-as-january-defensive-plans-take-shape/\">Man United target 25-year-old Europa League standout as January defensive plans take shape</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/15/man-united-target-25-year-old-europa-league-standout-as-january-defensive-plans-take-shape/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 17:58:17 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
+      "items": [
+        {
+          "title": "Man United eye prolific 16-goal striker as Sesko injury creates attacking concern",
+          "summary": "<p>Manchester United are reportedly exploring a January move for Middlesbrough striker Will Lankshear, with the Premier League giants identifying the highly-rated English forward as a potential solution to their attacking problems. The 21-year-old has enjoyed a remarkable start at the Riverside Stadium since his summer departure from Tottenham Hotspur. His impressive goalscoring record has attracted [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/15/man-united-eye-prolific-16-goal-striker-as-sesko-injury-creates-attacking-concern/\">Man United eye prolific 16-goal striker as Sesko injury creates attacking concern</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/15/man-united-eye-prolific-16-goal-striker-as-sesko-injury-creates-attacking-concern/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 16:21:28 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage",
+      "items": [
+        {
+          "title": "Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage",
+          "summary": "<p>Chelsea and Manchester United are reportedly interested in signing Bayer Leverkusen defender Jarell Quansah, with both Premier League clubs exploring a potential January transfer. However, the Bundesliga outfit are determined to retain the England international until the end of the season. The 23-year-old has attracted significant attention following his impressive performances in Germany, with several [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/15/chelsea-and-man-united-battle-for-e70m-rated-defender-but-liverpool-hold-key-advantage/\">Chelsea and Man United battle for €70m-rated defender but Liverpool hold key advantage</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/15/chelsea-and-man-united-battle-for-e70m-rated-defender-but-liverpool-hold-key-advantage/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 16:09:36 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "“Stop being nice”: Man United star issues blunt warning after Palace defeat",
+      "items": [
+        {
+          "title": "“Stop being nice”: Man United star issues blunt warning after Palace defeat",
+          "summary": "<p>Manchester United forward Bryan Mbeumo has urged his teammates to demand more from one another after Sunday’s 2-1 defeat to Crystal Palace left them above the bottom of the Premier League only on goal difference. Mbeumo pulled a goal back in the 81st minute, turning in Marcus Rashford’s cross after Jean-Philippe Mateta had scored twice [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/15/stop-being-nice-man-united-star-issues-blunt-warning/\">“Stop being nice”: Man United star issues blunt warning after Palace defeat</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/15/stop-being-nice-man-united-star-issues-blunt-warning/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 09:50:35 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Romano pours cold water on January exit talk for 23-year-old Man United attacker",
+      "items": [
+        {
+          "title": "Romano pours cold water on January exit talk for 23-year-old Man United attacker",
+          "summary": "<p>Manchester United are not planning to let Benjamin Šeško leave in January, according to Fabrizio Romano, despite reports in Italy linking Juventus with the striker and raising the possibility of a loan to help him regain match fitness. Juventus are monitoring the Slovenia international and Nottingham Forest striker Liam Delap, according to La Gazzetta dello [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/15/romano-pours-cold-water-on-january-exit-talk-man-united-attacker/\">Romano pours cold water on January exit talk for 23-year-old Man United attacker</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/15/romano-pours-cold-water-on-january-exit-talk-man-united-attacker/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 09:45:22 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United fear players are 'skipping games' after 'strange' Matheus Cunha absence - Expert",
+      "items": [
+        {
+          "title": "Man United fear players are 'skipping games' after 'strange' Matheus Cunha absence - Expert",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/man-united-fear-players-are-skipping-games-after-strange-matheus-cunha-absence-expert",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Tue, 15 Dec 2026 17:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 46,
+    "story_count": 43
+  }
+}
