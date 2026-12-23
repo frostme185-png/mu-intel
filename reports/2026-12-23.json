@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:56:03.806648+00:00",
+  "match_data": {
+    "collected_at": "2026-12-23T06:55:58.975524+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Which striker will Manchester United target in January?",
+      "items": [
+        {
+          "title": "Which striker will Manchester United target in January?",
+          "summary": "Guillem Balague and Julien Laurens on two of Manchester United's January transfer targets",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmvgglvew8j9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 22 Dec 2026 19:52:12 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd consider move for England striker Toney",
+      "items": [
+        {
+          "title": "Man Utd consider move for England striker Toney",
+          "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 22 Dec 2026 19:46:42 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United fans need to 'get behind' the players",
+      "items": [
+        {
+          "title": "Manchester United fans need to 'get behind' the players",
+          "summary": "Joe McGrath has a message for Manchester United fans this Christmas",
+          "url": "https://www.bbc.co.uk/news/videos/cmp3391y7yygo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 22 Dec 2026 11:57:14 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Watkins has 'no interest' in Premier League return",
+      "items": [
+        {
+          "title": "Watkins has 'no interest' in Premier League return",
+          "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Tue, 22 Dec 2026 10:12:36 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United have given 7 stars January transfer green lights for £143million boost",
+      "items": [
+        {
+          "title": "Man United have given 7 stars January transfer green lights for £143million boost",
+          "summary": "Manchester United will be in desperate need of reinforcements in the January transfer window and they could sanction seven exits to raise funds",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 05:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
+      "items": [
+        {
+          "title": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
+          "summary": "Man Utd have taken 11 points from 16 Premier League games, meaning they will spend Christmas Day at the bottom of the table.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-season-35089144",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+      "items": [
+        {
+          "title": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+          "summary": "Manchester United sorely need a proven goalscorer and Paul Scholes reckons he knows just the short-term signing for Mauricio Pochettino",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/paul-scholes-united-striker-transfer-35093764",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 22:15:16 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United transfer news LIVE: Mauricio Pochettino issues demand as five stars up for sale",
+      "items": [
+        {
+          "title": "Man United transfer news LIVE: Mauricio Pochettino issues demand as five stars up for sale",
+          "summary": "The latest news and updates from Manchester United as the club prepare for a hectic January transfer window in terms of incomings and outgoings",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-live-updates-transfers-35088512",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 20:09:14 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
+      "items": [
+        {
+          "title": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
+          "summary": "Man Utd fans are keen to keep the spotlight on the club's ownership as they attempt to force a change.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-announce-new-35091135",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 17:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Four Manchester United games moved including Arsenal clash as Reds handed fresh schedule",
+      "items": [
+        {
+          "title": "Four Manchester United games moved including Arsenal clash as Reds handed fresh schedule",
+          "summary": "Manchester United's February fixture list has been confirmed after the Premier League released the latest changes",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/four-manchester-united-games-moved-35092963",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 16:35:54 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+      "items": [
+        {
+          "title": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+          "summary": "Man United fans are becoming increasingly worried about potentially being relegated",
+          "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 13:07:03 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United have something up their sleeve for the January transfer window",
+      "items": [
+        {
+          "title": "Manchester United have something up their sleeve for the January transfer window",
+          "summary": "The January transfer window is eight days away from opening and Man Utd are planning to strengthen their squad.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-something-up-sleeve-35089310",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 13:00:00 +0000"
+        },
+        {
+          "title": "Manchester United set to make two loan recalls in January transfer window",
+          "summary": "Man Utd are planning to recall two young players from loans, with their spells away from Carrington not going to plan.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-set-make-two-35090185",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 12:10:20 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+      "items": [
+        {
+          "title": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+          "summary": "Manchester United have struggled for form in the Premier League this season, with Roy Keane and Wayne Rooney having their say on the state of the club",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-keane-pochettino-35089035",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 09:49:51 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
+      "items": [
+        {
+          "title": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
+          "summary": "Man Utd youngster Shea Lacey has made a positive impact when he has made appearances from the bench this season.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/ryan-giggs-surprised-manchester-united-35088610",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 09:05:35 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
+      "items": [
+        {
+          "title": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
+          "summary": "Jungle king and queen Wayne and Coleen Rooney enjoyed a festive day out in Manchester with their kids Kai, Klay, Kit and Cass",
+          "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/wayne-rooney-heads-favourite-manchester-35088688",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 08:59:54 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion",
+      "items": [
+        {
+          "title": "Gary Neville and Jamie Carragher agree on 'ridiculous' Man United transfer suggestion",
+          "summary": "Manchester United have struggled for form this season and Mauricio Pochettino is expected to turn to the January transfer window to help in the club's fight against relegation",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-fernandes-carragher-neville-35088726",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 08:53:40 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd braced for another protest at Old Trafford with demands made over new stadium plans",
+      "items": [
+        {
+          "title": "Man Utd braced for another protest at Old Trafford with demands made over new stadium plans",
+          "summary": "Manchester United fans have announced plans for a 'Global Green and Gold Day' for Sunday's game against Nottingham Forest, calling on supporters to protest against the club's new stadium plans",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-protest-new-stadium-38005097",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 20:50:39 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+      "items": [
+        {
+          "title": "Man Utd January transfers: State of play with three stars targeted and six ready to leave",
+          "summary": "Manchester United have some important business to do in the January transfer window, with a striker, left-back and centre-back on their wish list, while players could also be offloaded",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-transfer-news-38004790",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 18:56:56 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "8 moments that defined Man Utd's 2026 as brief highs turn to the ultimate low",
+      "items": [
+        {
+          "title": "8 moments that defined Man Utd's 2026 as brief highs turn to the ultimate low",
+          "summary": "Manchester United's 2026 began with a managerial change and has ended with one two as Ruben Amorim, Michael Carrick and Mauricio Pochettino oversee very contrasting fortunes",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-premier-league-season-38004744",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 17:38:23 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Ryan Giggs calls for Mauricio Pochettino to make one change to his Man Utd line-up",
+      "items": [
+        {
+          "title": "Ryan Giggs calls for Mauricio Pochettino to make one change to his Man Utd line-up",
+          "summary": "Mauricio Pochettino is facing two crunch Premier League matches against Nottingham Forest and Sunderland over the festive period as he tries to haul Manchester United off the bottom",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-giggs-lacey-38004521",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 16:45:59 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd make double January transfer window decision with striker poised to leave",
+      "items": [
+        {
+          "title": "Man Utd make double January transfer window decision with striker poised to leave",
+          "summary": "Manchester United are set to recall striker Chido Obi from Willem II and goalkeeper Solomon Honor from Southport in the January transfer window, with Swedish side Hammarby reportedly interested in signing Obi on a permanent deal",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-chido-obi-38004225",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 15:35:27 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Roy Keane accuses Marcus Rashford of 'sticking two fingers up at Man Utd' in latest rant",
+      "items": [
+        {
+          "title": "Roy Keane accuses Marcus Rashford of 'sticking two fingers up at Man Utd' in latest rant",
+          "summary": "Marcus Rashford has been on the receiving end of two Roy Keane rants inside 48 hours as the Manchester United star is called out for his off pitch antics",
+          "url": "https://www.mirror.co.uk/sport/football/news/roy-keane-rashford-man-utd-38003787",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 14:41:44 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd face double transfer blow inside 24 hours as striker targets unlikely to move",
+      "items": [
+        {
+          "title": "Man Utd face double transfer blow inside 24 hours as striker targets unlikely to move",
+          "summary": "Manchester United are in the market for a striker come January with Ollie Watkins and Roberto Fernandez two men on the club's radar - but the duo could prove beyond them",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-targets-watkins-38003179",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 12:28:22 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
+      "items": [
+        {
+          "title": "Patrice Evra urges Bruno Fernandes to QUIT Man Utd in January in brutal rant",
+          "summary": "Bruno Fernandes continues to be Manchester United's most productive player but Patrice Evra believes the Red Devils would be better off without him",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-bruno-fernandes-transfer-38002187",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 09:59:51 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man Utd relegation clause clarity amid astronomical £302m wage bill",
+      "items": [
+        {
+          "title": "Man Utd relegation clause clarity amid astronomical £302m wage bill",
+          "summary": "Manchester United are rock bottom of the Premier League at Christmas and face a potentially huge financial problem should they be relegated to the Championship",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-relegation-clause-clarity-38002018",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 08:59:42 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+      "items": [
+        {
+          "title": "Man Utd's stunning starting XI after January window with £229m transfers approved",
+          "summary": "Manchester United need a huge revamp in January",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-latest-38001962",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 08:30:51 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
+      "items": [
+        {
+          "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership? - The New York Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5\" target=\"_blank\">David Ornstein’s The Athletic FC Q&amp;A: Man Utd relegation clauses? Gibbs-White’s future? Liverpool ownership?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUdOVU9kVmQzOGZ5MDE4VmtFTkNHMW9TUHYwRU5adlM3QUpDdWZkaVZJWE4xVWdPY0xTZ2l4N2pNU2JnUHJxR1RPb18wVWdDU3pXdTN1UXdISEpTVUZheVVMU1FVemZOMGw4VjBUd0dLZXRDUnUyM2JYekRWUWJzVmZDZ2xJQk9Dc0RFNkljRzhXcDBlVkE?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 16:20:09 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "‘Conversations Are Taking Place’ - David Ornstein Shares Behind-The-Scenes Update Out of Man Utd - GiveMeSport",
+      "items": [
+        {
+          "title": "‘Conversations Are Taking Place’ - David Ornstein Shares Behind-The-Scenes Update Out of Man Utd - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQaEM2QTI2SmE4dFZCSmJmb3ZRalRDcElZOTk0ZDBqdEs0Z3AwR01XU09waFl2T3VNeTVLaThYbWRkc0dWd1V3OGFtVHo3djVuUXJHOU9XMzQyTkxjYllQYlVzQTd3NzVXQ0hQTkk3UXo4aEJsRXlnTWxZdFFWMlQ4cUh3ZG92UUl5TlE?oc=5\" target=\"_blank\">‘Conversations Are Taking Place’ - David Ornstein Shares Behind-The-Scenes Update Out of Man Utd</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaEM2QTI2SmE4dFZCSmJmb3ZRalRDcElZOTk0ZDBqdEs0Z3AwR01XU09waFl2T3VNeTVLaThYbWRkc0dWd1V3OGFtVHo3djVuUXJHOU9XMzQyTkxjYllQYlVzQTd3NzVXQ0hQTkk3UXo4aEJsRXlnTWxZdFFWMlQ4cUh3ZG92UUl5TlE?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 12:15:13 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Fulham reach decision on selling Calvin Bassey in January - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Fulham reach decision on selling Calvin Bassey in January - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmlDejlPbzV6bkpZbmpVUXRQRUhuYmkzc2dpMklnVzYwYTFYQVpmdXBCWkhrT0FaeU5DNXNFSlRsWG5EVncwOUZ2SjFsVVdJVTdVZ0ZDQ3hMWWJCVHVkNXlfREhDNzc2eUwtRUp5eUhHbXEwTEFhQzdEbkYteUlPRVRSQTdOVkRiOVVjN0Z4UEZpcUxkamxVOHk3VEhTckhJNTZ2VQ?oc=5\" target=\"_blank\">Man Utd: Fulham reach decision on selling Calvin Bassey in January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmlDejlPbzV6bkpZbmpVUXRQRUhuYmkzc2dpMklnVzYwYTFYQVpmdXBCWkhrT0FaeU5DNXNFSlRsWG5EVncwOUZ2SjFsVVdJVTdVZ0ZDQ3hMWWJCVHVkNXlfREhDNzc2eUwtRUp5eUhHbXEwTEFhQzdEbkYteUlPRVRSQTdOVkRiOVVjN0Z4UEZpcUxkamxVOHk3VEhTckhJNTZ2VQ?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Mon, 21 Dec 2026 09:24:42 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United could get bigger January transfer budget amid Premier League relegation battle, says report - Livemint",
+      "items": [
+        {
+          "title": "Manchester United could get bigger January transfer budget amid Premier League relegation battle, says report - Livemint",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxQNXctT19YbGpwRDZudGVsem5EWk1hY1FaQ3lhQ1QybTk2eFNaY294Z2tfcDdWV3U4eno2bXFEMDFVU0Fkb2o0M2RldHhlX05sbDdoQlppU2xtZnRVWUpYVDVzWUJSd3h0cV9penRCN0Ytc1IwQ250WFV1TmI2YlR5THNmX2JlTjk5d1J4QV9nQ3E0NW0yN0JEYjl6dzVsb0ZsNmwwaGRVNzFsMVVPTzRQMFdibXFKS05aRDJ5ckFKUV9LV3RnaEZPS3NpS3hlV3Rnb1VEaVJaS2p5S1hNQnE5NjAzbDREblFYd0otSmNhS0l4ZURTMDdfcjNfUmx0MHVEd013StIBigJBVV95cUxPMXF1VlBmN2dsSklwc09fTmNzMTN2ajQySWV6TXR6TmJQdzVTTi1VeVp1UDJEUlRMSnBYNlpSWXJySXBZbGNKVkZJT1RoQlJyck5vSjg5OWREazRVSXVjTjRTaVdiSTRmREJLbjg5Nl9DQ2ZFRWxTNWR0MkR6cWk0cGdHQTc0OHVtd21WTFlid0VNaGlHQ3ZZeVB4QTRvckg1aEEzTmtYeU14ZkZCQU1sYU9STHpFYWZUcW9SZXo1ejlvY2xDUEU1Nm5aUkthMnFRal9jZS1vcllkUzJPbXNIV0xwQmZLYTBVRk9NZHRCZEpsUFd1SlRfQVNGNklXX2ZYSktEVUFyd2I5Zw?oc=5\" target=\"_blank\">Manchester United could get bigger January transfer budget amid Premier League relegation battle, says report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Livemint</font>",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNXctT19YbGpwRDZudGVsem5EWk1hY1FaQ3lhQ1QybTk2eFNaY294Z2tfcDdWV3U4eno2bXFEMDFVU0Fkb2o0M2RldHhlX05sbDdoQlppU2xtZnRVWUpYVDVzWUJSd3h0cV9penRCN0Ytc1IwQ250WFV1TmI2YlR5THNmX2JlTjk5d1J4QV9nQ3E0NW0yN0JEYjl6dzVsb0ZsNmwwaGRVNzFsMVVPTzRQMFdibXFKS05aRDJ5ckFKUV9LV3RnaEZPS3NpS3hlV3Rnb1VEaVJaS2p5S1hNQnE5NjAzbDREblFYd0otSmNhS0l4ZURTMDdfcjNfUmx0MHVEd013StIBigJBVV95cUxPMXF1VlBmN2dsSklwc09fTmNzMTN2ajQySWV6TXR6TmJQdzVTTi1VeVp1UDJEUlRMSnBYNlpSWXJySXBZbGNKVkZJT1RoQlJyck5vSjg5OWREazRVSXVjTjRTaVdiSTRmREJLbjg5Nl9DQ2ZFRWxTNWR0MkR6cWk0cGdHQTc0OHVtd21WTFlid0VNaGlHQ3ZZeVB4QTRvckg1aEEzTmtYeU14ZkZCQU1sYU9STHpFYWZUcW9SZXo1ejlvY2xDUEU1Nm5aUkthMnFRal9jZS1vcllkUzJPbXNIV0xwQmZLYTBVRk9NZHRCZEpsUFd1SlRfQVNGNklXX2ZYSktEVUFyd2I5Zw?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 08:01:19 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
+      "items": [
+        {
+          "title": "Report: Man United face fresh transfer decision as Serie A club target 22-year-old",
+          "summary": "<p>Manchester United defender Patrick Dorgu has emerged as a potential January transfer target for AS Roma as the Italian club look to strengthen their squad under Gian Piero Gasperini. The Denmark international has struggled to establish himself in a settled position at Old Trafford this season, raising questions about how he fits into Mauricio Pochettino&#8217;s [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old/\">Report: Man United face fresh transfer decision as Serie A club target 22-year-old</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/23/report-man-united-face-fresh-transfer-decision-22-year-old/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 06:50:12 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+      "items": [
+        {
+          "title": "13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links",
+          "summary": "<p>Liverpool and Manchester United have reportedly been alerted to FC Groningen striker Thom van Bergen&#8217;s impressive performances, although the 22-year-old is not getting carried away by speculation linking him to a move to the Premier League. The Dutch forward has enjoyed an outstanding campaign, attracting attention from several English clubs with his goalscoring exploits. However, [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links/\">13 goals in 17 games: Prolific attacker opens up on Liverpool and Man United links</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/22/13-goals-in-17-games-prolific-attacker-opens-up-on-liverpool-and-man-united-links/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 22 Dec 2026 20:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Arteta sends scouts to monitor €30m defender as Man United and Tottenham join race",
+      "items": [
+        {
+          "title": "Arteta sends scouts to monitor €30m defender as Man United and Tottenham join race",
+          "summary": "<p>Arsenal have reportedly joined Manchester City, Manchester United and Tottenham Hotspur in the race to sign Villarreal defender Alex Freeman, with the Premier League clubs considering a move for the highly-rated United States international. The 22-year-old has attracted considerable attention after his impressive development in Spain, and his performances have convinced several English clubs to [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/22/arteta-sends-scouts-to-monitor-e30m-defender-as-man-united-and-tottenham-join-race/\">Arteta sends scouts to monitor €30m defender as Man United and Tottenham join race</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/22/arteta-sends-scouts-to-monitor-e30m-defender-as-man-united-and-tottenham-join-race/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 22 Dec 2026 19:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+      "items": [
+        {
+          "title": "Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender",
+          "summary": "<p>Liverpool have reportedly entered the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the highly-rated Argentine youngster amid growing competition for his signature. The 20-year-old has attracted considerable attention following his impressive breakthrough in senior football, with several European clubs keeping tabs on his development. However, Boca [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender/\">Liverpool join Arsenal and Manchester United in race for highly-rated Argentine defender</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/22/liverpool-join-arsenal-and-manchester-united-in-race-for-highly-rated-argentine-defender/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 22 Dec 2026 18:00:29 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
+      "items": [
+        {
+          "title": "Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move",
+          "summary": "<p>Manchester United have reportedly renewed contact with Crystal Palace over a potential deal for Jean-Philippe Mateta after the French striker gave the green light to a move to Old Trafford ahead of the January transfer window. The 29-year-old has emerged as a serious attacking target for the Red Devils, with Mauricio Pochettino keen to strengthen [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move/\">Man United reopen transfer talks after 29-year-old star approves potential Old Trafford move</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/22/man-united-reopen-transfer-talks-after-29-year-old-star-approves-potential-old-trafford-move/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Tue, 22 Dec 2026 16:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Forget Ollie Watkins' claim, he 'isn't happy' in Saudi - ex-Villa man says door is open for Man United and Tottenham",
+      "items": [
+        {
+          "title": "Forget Ollie Watkins' claim, he 'isn't happy' in Saudi - ex-Villa man says door is open for Man United and Tottenham",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/forget-ollie-watkins-claim-he-isnt-happy-in-saudi-ex-villa-man-says-door-is-open-for-man-united-and-tottenham",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 06:45:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Sources: Man United set sights on signing Darwin Nunez",
+      "items": [
+        {
+          "title": "Sources: Man United set sights on signing Darwin Nunez",
+          "summary": "",
+          "url": "https://www.footballinsider247.com/manchester-united/transfers/sources-man-united-set-sights-on-signing-darwin-nunez",
+          "source": "Football Insider",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 06:45:00 +0000"
+        }
+      ],
+      "sources": [
+        "Football Insider"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 38,
+    "story_count": 37
+  }
+}
