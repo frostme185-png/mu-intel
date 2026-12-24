@@ -1,0 +1,779 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:07:28.592827+00:00",
+  "match_data": {
+    "collected_at": "2026-12-24T07:07:24.005563+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "items": [
+        {
+          "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+          "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Wed, 23 Dec 2026 06:57:24 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
+      "items": [
+        {
+          "title": "Mauricio Pochettino's two new Man United rule changes as star admits 'it was a shock'",
+          "summary": "Manchester United boss Mauricio Pochettino is hoping to turn around his side's Premier League fortunes and has made changes behind the scenes",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-pochettino-lammens-35097265",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 14:43:20 +0000"
+        },
+        {
+          "title": "Man Utd strugglers hit with two new Mauricio Pochettino rule changes as he cracks the whip",
+          "summary": "Manchester United goalkeeper Senne Lammens has shared the two major rule changes Mauricio Pochettino has implemented at Carrington",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-news-mauricio-pochettino-38008037",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 15:01:43 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
+      "items": [
+        {
+          "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
+          "summary": "Manchester United are days away from the transfer window opening and may be forced to act for Mauricio Pochettino's side to march up the table",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35093943",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 07:40:11 +0000"
+        },
+        {
+          "title": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named - Manchester Evening News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeFo1U1VGT2lwSkR3ZS1WWEJldllCS09td2gta1pNV3BORW1meHlqckRpRi1ZQVdmV0xEV3ZuYkdZZy1zNUtOX3hLWmZmMEdJTGp5YkRERFF1Xzh1dEo2Vm55cGVELV9FeWtGMW16bmNEOGRvdkphdloxSURSLVdnYTJGOXhXUFNjSVBnN2t0NEpZYW9BMFZ3aGgtcjlaSEtRX1R2RlV1bGJYU3c?oc=5\" target=\"_blank\">Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Manchester Evening News</font>",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeFo1U1VGT2lwSkR3ZS1WWEJldllCS09td2gta1pNV3BORW1meHlqckRpRi1ZQVdmV0xEV3ZuYkdZZy1zNUtOX3hLWmZmMEdJTGp5YkRERFF1Xzh1dEo2Vm55cGVELV9FeWtGMW16bmNEOGRvdkphdloxSURSLVdnYTJGOXhXUFNjSVBnN2t0NEpZYW9BMFZ3aGgtcjlaSEtRX1R2RlV1bGJYU3c?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 20:29:35 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano",
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
+      "items": [
+        {
+          "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
+          "summary": "Man Utd are bottom of the Premier League on Christmas Day and the spectre of relegation is hanging over the club this season.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 24 Dec 2026 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three years ago",
+      "items": [
+        {
+          "title": "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three years ago",
+          "summary": "It's three years since Sir Jim Ratcliffe got his foot in the door at Man Utd and it's hard to see how it could have gone much worse.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffe-failed-manchester-35096144",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 24 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+      "items": [
+        {
+          "title": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+          "summary": "Players from Manchester United paid a festive visit to children at Royal Manchester Children's hospital",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-stars-bring-christmas-35093040",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 19:53:45 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+      "items": [
+        {
+          "title": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+          "summary": "Mauricio Pochettino will give the latest Manchester United team news on Boxing Day ahead of his side's clash with Nottingham Forest in the Premier League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/martinez-de-ligt-sesko-yoro-35099160",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 18:54:51 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "David Beckham's telling Man United comment after he's told takeover would be a 'statement'",
+      "items": [
+        {
+          "title": "David Beckham's telling Man United comment after he's told takeover would be a 'statement'",
+          "summary": "David Beckham was recently in attendance at a Christmas event with Harry Redknapp",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckhams-telling-man-united-35098642",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 18:12:59 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United guaranteed to be without four players for crucial Nottingham Forest game",
+      "items": [
+        {
+          "title": "Manchester United guaranteed to be without four players for crucial Nottingham Forest game",
+          "summary": "Man United will try to lift themselves from the foot of the Premier League table when they face Nottingham Forest the day after Boxing Day.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35098976",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 17:58:55 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man United told relegation moment of no return - and it's sooner than feared",
+      "items": [
+        {
+          "title": "Man United told relegation moment of no return - and it's sooner than feared",
+          "summary": "Manchester United are in deep trouble as they head into the festive period with the club sitting bottom of the Premier League",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 15:50:16 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
+      "items": [
+        {
+          "title": "David Beckham and Sir Alex Ferguson 'bitterly disappointed' as true Man United thoughts emerge",
+          "summary": "Manchester United legends David Beckham and Sir Alex Ferguson met up this weekend to celebrate Christmas and reflect on a torrid time for the club",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/beckham-alex-ferguson-manchester-united-35097398",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 15:17:19 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Man United get new penalty verdict as Premier League panel admit referee mistake",
+      "items": [
+        {
+          "title": "Man United get new penalty verdict as Premier League panel admit referee mistake",
+          "summary": "Manchester United lost 2-1 to Crystal Palace, a result that contributed to them sitting bottom of the Premier League table on Christmas Day",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-penalty-crystal-palace-35095970",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 12:16:41 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Five Manchester United players could agree transfer moves next week",
+      "items": [
+        {
+          "title": "Five Manchester United players could agree transfer moves next week",
+          "summary": "Man Utd have several players out of contract at the end of the season and they could talk to clubs about a transfer next week.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/five-manchester-united-players-could-35095051",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 11:55:31 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United get third hands-off transfer warning as another striker target crossed off",
+      "items": [
+        {
+          "title": "Man United get third hands-off transfer warning as another striker target crossed off",
+          "summary": "Manchester United have work to do in the transfer market, with signing a striker next month already looking difficult for Old Trafford chiefs",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-fernandez-35094103",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 08:35:52 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd snubbed Ivan Toney for Joshua Zirkzee as they look to address transfer blunder",
+      "items": [
+        {
+          "title": "Man Utd snubbed Ivan Toney for Joshua Zirkzee as they look to address transfer blunder",
+          "summary": "Manchester United are eyeing up a move for Ivan Toney but several summers ago they opted against pursuing the striker, instead favouring a move for Joshua Zirkzee",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-january-toney-zirkzee-38008810",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 21:32:36 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration",
+      "items": [
+        {
+          "title": "Sir Alex Ferguson and David Beckham on the same page as they admit to Man Utd frustration",
+          "summary": "Manchester United's horrific season has them bottom at Christmas and the likes of David Beckham and Sir Alex Ferguson have found it a tough watch",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-season-beckham-ferguson-38008847",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 19:22:43 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
+      "items": [
+        {
+          "title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
+          "summary": "Manchester United are desperate to bring in defenders in the January transfer window, but one potential target prefers a move to Premier League rivals Liverpool",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-liverpool-transfer-news-38008612",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 17:50:41 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd's new approach under Mauricio Pochettino could force coach into new job",
+      "items": [
+        {
+          "title": "Man Utd's new approach under Mauricio Pochettino could force coach into new job",
+          "summary": "Manchester United have embarked on their new regime under Mauricio Pochettino and his desire for more intensity has had an impact on the role of their fitness coach",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-pochettino-fitness-coach-38008568",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 17:14:29 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Paul Scholes urges Man Utd to sign Robert Lewandowski in desperate bid to avoid relegation",
+      "items": [
+        {
+          "title": "Paul Scholes urges Man Utd to sign Robert Lewandowski in desperate bid to avoid relegation",
+          "summary": "Manchester United are looking to sign a striker in the January transfer window after slipping to the bottom of the Premier League table and Paul Scholes has put forward Robert Lewandowski",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfers-scholes-lewandowski-38007720",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 14:57:13 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer news LIVE: Toney linked with shock Man Utd move, Arsenal scout defender, Liverpool latest",
+      "items": [
+        {
+          "title": "Transfer news LIVE: Toney linked with shock Man Utd move, Arsenal scout defender, Liverpool latest",
+          "summary": "Ivan Toney is playing his football in Saudi Arabia but has been linked with a shock move to Manchester United as they bid to claw themselves out of danger",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-man-utd-38002358",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 13:04:36 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd see ANOTHER transfer target ruled out after Mauricio Pochettino admission",
+      "items": [
+        {
+          "title": "Man Utd see ANOTHER transfer target ruled out after Mauricio Pochettino admission",
+          "summary": "Manchester United manager Mauricio Pochettino wants the club to sign a new central defender as early as possible in the January transfer window, but they have already encountered issues",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-transfers-militao-pochettino-38006932",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 12:23:03 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd player ratings: Four players handed 2/10 with just one 7/10 after dreadful 2026/27",
+      "items": [
+        {
+          "title": "Man Utd player ratings: Four players handed 2/10 with just one 7/10 after dreadful 2026/27",
+          "summary": "Manchester United have been a disaster in 2026/27, with a historically bad defence the biggest issue for Mauricio Pochettino to fix if they are to get off bottom spot",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-season-player-ratings-38006337",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 11:21:27 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Ivan Toney on Man Utd's January radar but astronomical wages could prove stumbling block",
+      "items": [
+        {
+          "title": "Ivan Toney on Man Utd's January radar but astronomical wages could prove stumbling block",
+          "summary": "Manchester United are desperate for January reinforcements and Ivan Toney has emerged as a potential target for the Red Devils",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/ivan-toney-man-utd-transfer-38006115",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 10:06:05 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "items": [
+        {
+          "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+          "summary": "<ul><li><p>United bottom of the Premier League at Christmas</p></li><li><p>Pochettino’s side have two home games coming up</p></li></ul><p>Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spend Christmas at the foot of the Premier League table having managed a paltry 11 points from their opening 16 matches.</p><p>It is the first time they will be bottom of the league on 25 December since 1936 but the captain, Bruno Fernandes, insisted they would stay up following Sunday’s spirited <a href=\"https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report\">3-2 loss at reigning champions Arsenal</a>.</p> <a href=\"https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 12:13:29 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd: Romano delivers shock Mourinho 'message' on signing 'perfect' Real Madrid star in January - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Romano delivers shock Mourinho 'message' on signing 'perfect' Real Madrid star in January - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGN6Uk1uS2xjQjNfdnpjNk8xZmhCdDJrZkdxbTdaZ0lDODhxamM5QTc3Q25oVkhzQVdqNk9YWDN5LUk4WHdKNkR2dDlKTVRrc1Frc1FpN1AxZzQxN2FIUWVPM2NhckJUMzBzQWVFamdmTTBYQVo0azlTSkk3bEJTYmJkamYzRjdvRHhUMlQxR3NFenBlQVdTYWNJb2xJdkFmRUpZQy1Oakl1U1dXVEMzag?oc=5\" target=\"_blank\">Man Utd: Romano delivers shock Mourinho 'message' on signing 'perfect' Real Madrid star in January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGN6Uk1uS2xjQjNfdnpjNk8xZmhCdDJrZkdxbTdaZ0lDODhxamM5QTc3Q25oVkhzQVdqNk9YWDN5LUk4WHdKNkR2dDlKTVRrc1Frc1FpN1AxZzQxN2FIUWVPM2NhckJUMzBzQWVFamdmTTBYQVo0azlTSkk3bEJTYmJkamYzRjdvRHhUMlQxR3NFenBlQVdTYWNJb2xJdkFmRUpZQy1Oakl1U1dXVEMzag?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 18:44:29 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: Man Utd 'Will Sign' Striker as Forward Closes on January Move - GiveMeSport",
+      "items": [
+        {
+          "title": "Romano: Man Utd 'Will Sign' Striker as Forward Closes on January Move - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEhhMTBFeFRyLVlYcWEzSDJTNlBGZFRKdWpMaEpzWFFYOFo5NDBZNWQ2X2xPQzNQQUdBZm5DZ0ZkVnl1YmMyWFd6SWZQRFhTaXNxbGdtdS03b2ZVdUJmNURiM2RuZDJsYnJhOFVRN3JSdkcwMWJVcTBsal9xeFpvSGpTWUo?oc=5\" target=\"_blank\">Romano: Man Utd 'Will Sign' Striker as Forward Closes on January Move</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSEhhMTBFeFRyLVlYcWEzSDJTNlBGZFRKdWpMaEpzWFFYOFo5NDBZNWQ2X2xPQzNQQUdBZm5DZ0ZkVnl1YmMyWFd6SWZQRFhTaXNxbGdtdS03b2ZVdUJmNURiM2RuZDJsYnJhOFVRN3JSdkcwMWJVcTBsal9xeFpvSGpTWUo?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 12:16:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Fabrizio Romano hints whether Ivan Toney is joining in January as 'discussions' confirmed - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Fabrizio Romano hints whether Ivan Toney is joining in January as 'discussions' confirmed - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGRBTmE4eXpEUW4xYnZlRVFYclZPM0laQ0EtOENuT2U1NXc4c1VoSUlXQktBR3MyWXV2YTkzT0NJMDZXTXlPM2NKOUhwbVM2aE5MckZPZmFlVlpRaVhjdUtMa0ZvVGJVNEpxc05XcDk2Mk53cHV5b3FGNDRWSWU2SmR1NXo0WXFBSVl4WkJSQUVyWW01Q0pYdEdCdGlWMzBWVzJkb1hJdjFDUzQ0ajEtTlVzUjBUUV9Ib005X2hDam5VNWFTVUZhcA?oc=5\" target=\"_blank\">Man Utd: Fabrizio Romano hints whether Ivan Toney is joining in January as 'discussions' confirmed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGRBTmE4eXpEUW4xYnZlRVFYclZPM0laQ0EtOENuT2U1NXc4c1VoSUlXQktBR3MyWXV2YTkzT0NJMDZXTXlPM2NKOUhwbVM2aE5MckZPZmFlVlpRaVhjdUtMa0ZvVGJVNEpxc05XcDk2Mk53cHV5b3FGNDRWSWU2SmR1NXo0WXFBSVl4WkJSQUVyWW01Q0pYdEdCdGlWMzBWVzJkb1hJdjFDUzQ0ajEtTlVzUjBUUV9Ib005X2hDam5VNWFTVUZhcA?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 16:10:12 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd’s first January arrival as Romano confirms striker signing - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Man Utd’s first January arrival as Romano confirms striker signing - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXNCYzhOT2lIOUlXT3lyaXNmNkd5Z3JDcGJBYXh2S29MakFtcGRyUmJQNDg5UTA0TWRJSHFBTHQwNGFHTTB0SnR2ZlBsWXZuRDNVTllzb3BYTk5ncElkZTlVVTYyeGR0WVdJekd2VzZvcjRKalhOYUpuS0tFUEpYRG1vN0hfRDUyRjViakUzZzJodjd0VGJ0aGtKbk1XYmZOcWNsOUJGTk9JVVFvOUZJa21zUk1LTHA2M19MNWE5cWRzUzVaR0xpRE5WUUd6N3FCT0NOak9mcFhuZw?oc=5\" target=\"_blank\">Man Utd’s first January arrival as Romano confirms striker signing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXNCYzhOT2lIOUlXT3lyaXNmNkd5Z3JDcGJBYXh2S29MakFtcGRyUmJQNDg5UTA0TWRJSHFBTHQwNGFHTTB0SnR2ZlBsWXZuRDNVTllzb3BYTk5ncElkZTlVVTYyeGR0WVdJekd2VzZvcjRKalhOYUpuS0tFUEpYRG1vN0hfRDUyRjViakUzZzJodjd0VGJ0aGtKbk1XYmZOcWNsOUJGTk9JVVFvOUZJa21zUk1LTHA2M19MNWE5cWRzUzVaR0xpRE5WUUd6N3FCT0NOak9mcFhuZw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 10:09:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano ‘100% sure’ Man Utd actively working to sign ‘formidable’ £29m star - utdreport",
+      "items": [
+        {
+          "title": "Fabrizio Romano ‘100% sure’ Man Utd actively working to sign ‘formidable’ £29m star - utdreport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQci1GaWVrcUl2U2JHU3pxZTVaSEgwZllkeXJ3TFJNZVJIVkpwbUxDVExXc1JLbFRHUTdBb1pRamItck5EV1B3bm1hQUUwMFVWdnUwUzhKcm1SMXhOd25BV1YyLVoyNHpaRmo0RUJEd3Y5SUM5RGYxMXRCMkM4YU5LZ01NQnc3WVpHRHJJVtIBkgFBVV95cUxOd3BBckdyVG5BOHlINGR5UEpYazlIWl9qSFVBd2hHMm5EMEc4aXZuUW1Pb1l5Q09rNFdNWXlQaWNPbTZ3VFNycGZoSlZ3RmlyX3VRbU1YRGs5bGwzX2NIbklXY0ZDMVJTd2FTaVBXLWo3TmVLaFZqNmt1N0xqVi1Nbm9xVnoyb3JYU3Fyak1WUHh1UQ?oc=5\" target=\"_blank\">Fabrizio Romano ‘100% sure’ Man Utd actively working to sign ‘formidable’ £29m star</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">utdreport</font>",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQci1GaWVrcUl2U2JHU3pxZTVaSEgwZllkeXJ3TFJNZVJIVkpwbUxDVExXc1JLbFRHUTdBb1pRamItck5EV1B3bm1hQUUwMFVWdnUwUzhKcm1SMXhOd25BV1YyLVoyNHpaRmo0RUJEd3Y5SUM5RGYxMXRCMkM4YU5LZ01NQnc3WVpHRHJJVtIBkgFBVV95cUxOd3BBckdyVG5BOHlINGR5UEpYazlIWl9qSFVBd2hHMm5EMEc4aXZuUW1Pb1l5Q09rNFdNWXlQaWNPbTZ3VFNycGZoSlZ3RmlyX3VRbU1YRGs5bGwzX2NIbklXY0ZDMVJTd2FTaVBXLWo3TmVLaFZqNmt1N0xqVi1Nbm9xVnoyb3JYU3Fyak1WUHh1UQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 10:37:08 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Al-Nassr react to Simakan approach as Romano makes ‘100%’ claim - TEAMtalk",
+      "items": [
+        {
+          "title": "Man Utd: Al-Nassr react to Simakan approach as Romano makes ‘100%’ claim - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURiZnd4Mko0eEtGNm5mZzQwTnh2VENSZG14WmhXZ1ZoakZmallkMk8wMDVNdXpFOHdtbVJhczVEbmhGTXZhdXBJSVl5M2Q0a2JlUlUyLUdaVzNiTnYxVkVQemtxUTQzeV9QSzdjVVRSSjBKV3ZnS1pheUtoZEFHaGJyRFVMbUJDajBoWkFQaXh3SmwweTM0NnNQZ1NVeGdjeFFRcVZYWVpMajNwNUVFVnFGa19VWHc3R19kQUs1UQ?oc=5\" target=\"_blank\">Man Utd: Al-Nassr react to Simakan approach as Romano makes ‘100%’ claim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURiZnd4Mko0eEtGNm5mZzQwTnh2VENSZG14WmhXZ1ZoakZmallkMk8wMDVNdXpFOHdtbVJhczVEbmhGTXZhdXBJSVl5M2Q0a2JlUlUyLUdaVzNiTnYxVkVQemtxUTQzeV9QSzdjVVRSSjBKV3ZnS1pheUtoZEFHaGJyRFVMbUJDajBoWkFQaXh3SmwweTM0NnNQZ1NVeGdjeFFRcVZYWVpMajNwNUVFVnFGa19VWHc3R19kQUs1UQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 10:11:37 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'I'm Told' - Fabrizio Romano Shares Update On Man Utd Move For New Sporting Director - GiveMeSport",
+      "items": [
+        {
+          "title": "'I'm Told' - Fabrizio Romano Shares Update On Man Utd Move For New Sporting Director - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeU5kUm45SWVZSTAzNFN1STJuUDBFVmljcDhxN2JBTkRGT2EtM2JFVm1EdmhqNlVsTk9aNzZMNlVvMDVxSmVJWlVvQ1UwTXI2dHZXc1dzQ1BSRmw0dVk2ckMzZzh3cG9OMVc2SEFUUVhES0dxM3NYYlJ3MWxRZ20zZ0R4bw?oc=5\" target=\"_blank\">'I'm Told' - Fabrizio Romano Shares Update On Man Utd Move For New Sporting Director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeU5kUm45SWVZSTAzNFN1STJuUDBFVmljcDhxN2JBTkRGT2EtM2JFVm1EdmhqNlVsTk9aNzZMNlVvMDVxSmVJWlVvQ1UwTXI2dHZXc1dzQ1BSRmw0dVk2ckMzZzh3cG9OMVc2SEFUUVhES0dxM3NYYlJ3MWxRZ20zZ0R4bw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 17:35:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’ - Football365",
+      "items": [
+        {
+          "title": "Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’ - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2RYdTRlMWpIS0FaMHFEZ0xvN3hlX1hkeDFwa1JkRzE4X2ZoTmdLUDUxSUNOalh5bm56TUxrLVpFdy1aWF9hOGdJQkhxSEVDWFlPUjBrTnZObFJWZGdxX2V3WEFCbUpfRkNLeXdtN09STmF0S0pNTjA5UFhhRXYtOEQ3U3drUEJteTBIWlFVejRwSVVB?oc=5\" target=\"_blank\">Romano reiterates ‘most likely’ move for Man Utd striker ‘unless something crazy happens’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2RYdTRlMWpIS0FaMHFEZ0xvN3hlX1hkeDFwa1JkRzE4X2ZoTmdLUDUxSUNOalh5bm56TUxrLVpFdy1aWF9hOGdJQkhxSEVDWFlPUjBrTnZObFJWZGdxX2V3WEFCbUpfRkNLeXdtN09STmF0S0pNTjA5UFhhRXYtOEQ3U3drUEJteTBIWlFVejRwSVVB?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 06:26:35 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano Reveals Message Over Man Utd Signing Real Madrid Centre-Back Eder Militao - GiveMeSport",
+      "items": [
+        {
+          "title": "Romano Reveals Message Over Man Utd Signing Real Madrid Centre-Back Eder Militao - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1JwSHNTajU0OE5aVlZLZlRCUUJsOEttdXhOUTdETlgxeldrNUxLU2d5ZTh6ZWdJeGZRenRpWFZPSjhBNDgyOUpxVkpJVUdqMms3X2xBTFVKLVlQdmY0LUVOV2FfWlBiNDlQek4xT1lGeF9IX3ZWcHNYZ3Jtdk9yeXdWRTk2SGQwYUIwRVJ6WldBZ1JOSUNZ?oc=5\" target=\"_blank\">Romano Reveals Message Over Man Utd Signing Real Madrid Centre-Back Eder Militao</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1JwSHNTajU0OE5aVlZLZlRCUUJsOEttdXhOUTdETlgxeldrNUxLU2d5ZTh6ZWdJeGZRenRpWFZPSjhBNDgyOUpxVkpJVUdqMms3X2xBTFVKLVlQdmY0LUVOV2FfWlBiNDlQek4xT1lGeF9IX3ZWcHNYZ3Jtdk9yeXdWRTk2SGQwYUIwRVJ6WldBZ1JOSUNZ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 17:15:14 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing - Football365",
+      "items": [
+        {
+          "title": "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHFuc0tndzhHd09ucmp6UW9GZ0otTWxwY1hhNW9yQ3hrTlc0UEh5eThqRWFSb28ya2FVNlYyN0hycHpYZ3AzTHN2d0RjSlJXM0VPOWR3OFB5QVBHem5pME9na29mQUpra2JNaXNGRHhVODhCOUJxUEVlcTlnTmZpcnJmdG5fUUh3MnhpNTdnUjlPQjRzZ3RYTjlwcWp0dEh2YlRQQUl4SGN5ZG9OUnE0MlRON0wyc2pY?oc=5\" target=\"_blank\">Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHFuc0tndzhHd09ucmp6UW9GZ0otTWxwY1hhNW9yQ3hrTlc0UEh5eThqRWFSb28ya2FVNlYyN0hycHpYZ3AzTHN2d0RjSlJXM0VPOWR3OFB5QVBHem5pME9na29mQUpra2JNaXNGRHhVODhCOUJxUEVlcTlnTmZpcnJmdG5fUUh3MnhpNTdnUjlPQjRzZ3RYTjlwcWp0dEh2YlRQQUl4SGN5ZG9OUnE0MlRON0wyc2pY?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Tue, 22 Dec 2026 14:33:07 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun - ESPN",
+      "items": [
+        {
+          "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun - ESPN",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOeU1YTW9uX3Y1YlFpRGYyaHdiWDMtVFQ3dEkxUkxqRjBrdVhudGFMZTJNVXM2NktLSWJkYUtQajR1TWVQN0hHT0duSHVNYTlRUlVLZFA4T3dXMjZuZ2E1akRueHg2WmYxRFg3bkNZT3B1c3RZRWFPR241RFFFazJzYnJQbzJzTFZ4eUJYUS1BcVRLR0c5Q0JLWWhn?oc=5\" target=\"_blank\">Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font>",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeU1YTW9uX3Y1YlFpRGYyaHdiWDMtVFQ3dEkxUkxqRjBrdVhudGFMZTJNVXM2NktLSWJkYUtQajR1TWVQN0hHT0duSHVNYTlRUlVLZFA4T3dXMjZuZ2E1akRueHg2WmYxRFg3bkNZT3B1c3RZRWFPR241RFFFazJzYnJQbzJzTFZ4eUJYUS1BcVRLR0c5Q0JLWWhn?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 23 Dec 2026 14:00:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Report: Man United target 23-year-old defender to address defensive crisis",
+      "items": [
+        {
+          "title": "Report: Man United target 23-year-old defender to address defensive crisis",
+          "summary": "<p>Manchester United are reportedly considering a move for Lille centre-back Nathan Ngoy as Mauricio Pochettino looks to address his side&#8217;s defensive problems during the January transfer window. The 23-year-old Belgium international has emerged as a player of interest following his encouraging development in Ligue 1 since joining Lille from Standard Liège in the summer of [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis/\">Report: Man United target 23-year-old defender to address defensive crisis</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/24/report-man-united-target-23-year-old-defender-crisis/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Thu, 24 Dec 2026 06:44:55 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+      "items": [
+        {
+          "title": "Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them",
+          "summary": "<p>Patrice Evra has revealed how Manchester United turned down the opportunity to sign Victor Osimhen despite the prolific Galatasaray striker dreaming of a move to Old Trafford. Speaking on the Rio Ferdinand Presents podcast alongside Rio Ferdinand and Ryan Giggs, the former United left-back recalled personally contacting an unnamed club official in an attempt to [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection/\">Patrice Evra reveals Man United turned down chance to sign 183-goal striker who dreamed of playing for them</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/23/patrice-evra-victor-osimhen-manchester-united-transfer-rejection/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 20:54:14 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd make contact to sign 28-year-old Champions League winner to fix key weakness",
+      "items": [
+        {
+          "title": "Man Utd make contact to sign 28-year-old Champions League winner to fix key weakness",
+          "summary": "<p>Manchester United have reportedly enquired about signing Real Madrid defender Eder Militao, but the Spanish giants are reluctant to sanction his departure during the January transfer window as Jose Mourinho continues to count on the Brazilian international. The 28-year-old has attracted attention from several Premier League clubs despite struggling with fitness problems in recent seasons. [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/23/man-utd-make-contact-to-sign-28-year-old-champions-league-winner-to-fix-key-weakness/\">Man Utd make contact to sign 28-year-old Champions League winner to fix key weakness</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/23/man-utd-make-contact-to-sign-28-year-old-champions-league-winner-to-fix-key-weakness/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 19:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "“They need to look at…”: Man Utd legend urges shock move for 11-goal veteran in January",
+      "items": [
+        {
+          "title": "“They need to look at…”: Man Utd legend urges shock move for 11-goal veteran in January",
+          "summary": "<p>Manchester United legend Paul Scholes has urged his former club to consider a surprise move for Robert Lewandowski, with the Red Devils desperately searching for attacking reinforcements after Ollie Watkins ruled out a January return to the Premier League. The 38-year-old Polish international could emerge as an unexpected solution to United&#8217;s goalscoring problems, with the [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/23/they-need-to-look-at-man-utd-legend-urges-shock-move-for-11-goal-veteran-in-january/\">&#8220;They need to look at&#8230;&#8221;: Man Utd legend urges shock move for 11-goal veteran in January</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/23/they-need-to-look-at-man-utd-legend-urges-shock-move-for-11-goal-veteran-in-january/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Wed, 23 Dec 2026 18:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "match"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 41,
+    "story_count": 39
+  }
+}
