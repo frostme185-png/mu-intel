@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:01:21.108835+00:00",
+  "match_data": {
+    "collected_at": "2026-12-26T07:01:17.820821+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "items": [
+        {
+          "title": "66 goals in 10 games - the most remarkable day in English football history?",
+          "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Fri, 25 Dec 2026 12:02:24 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+      "items": [
+        {
+          "title": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+          "summary": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 26 Dec 2026 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
+      "items": [
+        {
+          "title": "The 9 players set to miss Man United vs Nottingham Forest as Pochettino sweats on two stars",
+          "summary": "Manchester United will be looking for a crucial victory against Nottingham Forest on Sunday. Mauricio Pochettino's side will be looking to build on a much improved performance in the 3-2 defeat at leaders Arsenal, which warranted at least a point.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-forest-35094686",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 26 Dec 2026 06:00:00 +0000"
+        },
+        {
+          "title": "Manchester United could add three players to their strongest team vs Nottingham Forest",
+          "summary": "Man United are preparing for a crucial game in their bid to avoid the drop as they host Nottingham Forest in the Premier League.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-add-three-35097171",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Sat, 26 Dec 2026 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
+      "items": [
+        {
+          "title": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
+          "summary": "Phil Marsh spoke to the Manchester Evening News about the 24 hours that changed his world at Man Utd, from a first appearance at Old Trafford to fighting for his life in hospital.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/man-utd-phil-marsh-interview-25907535",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 19:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
+      "items": [
+        {
+          "title": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
+          "summary": "When Peter Crouch signed for Liverpool in 2005, he treated himself to a new car. Driving near Manchester, he pulled up beside Roy Keane at a set of traffic lights, and a classic story was born.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/roy-keane-liverpool-sell-car-25714617",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 18:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United's first January transfer 'decided' Mauricio Pochettino adds £51m striker to squad",
+      "items": [
+        {
+          "title": "Man United's first January transfer 'decided' Mauricio Pochettino adds £51m striker to squad",
+          "summary": "Manchester United enter the January transfer window needing to spend big to improve their squad and avoid Premier League relegation",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-signing-35084334",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 17:00:00 +0000"
+        },
+        {
+          "title": "Man United could have £145m added to January transfer warchest in boost for Mauricio Pochettino",
+          "summary": "Manchester United will seemingly need to spend in the January transfer window if they're to turn their dire season around",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-mauricio-pochettino-35067481",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 11:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
+      "items": [
+        {
+          "title": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
+          "summary": "Manchester United academy star Kai Rooney will be hoping to replicate his father Wayne's career success with 2027 being an important year for the forward",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/kai-rooney-wayne-manchester-united-35088581",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 16:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "The day the City vs United power balance shifted and Manchester football changed forever",
+      "items": [
+        {
+          "title": "The day the City vs United power balance shifted and Manchester football changed forever",
+          "summary": "Man United's superiority complex was shaken by Manchester City on a fateful day at Wembley in 2011 - and English football has never been the same since",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/day-city-vs-united-power-35085264",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 16:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
+      "items": [
+        {
+          "title": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
+          "summary": "Febian Brandy was a star of Man United's academy and he played with some of the biggest names in football - but he turned down a move to Barcelona",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/played-man-city-manchester-united-28477217",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 15:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
+      "items": [
+        {
+          "title": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
+          "summary": "The pair have been complimentary of each other in recent years, but Man United legend Sir Alex Ferguson admitted Thierry Henry was the catalyst for a major managerial feud.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-sir-alex-ferguson-25831340",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 14:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United tried to sign me twice in five years and I snubbed them - now I can't stand them",
+      "items": [
+        {
+          "title": "Man United tried to sign me twice in five years and I snubbed them - now I can't stand them",
+          "summary": "Manchester United and Newcastle have a strange rivalry centred around the biggest transfer snub of the formative Premier League years.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/i-cant-stand-them-manchester-25244198",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 13:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
+      "items": [
+        {
+          "title": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
+          "summary": "John Obi Mikel was unveiled at a press conference in April 2005 but never played for Manchester United.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/military-operation-led-manchester-uniteds-20721317",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 12:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
+      "items": [
+        {
+          "title": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
+          "summary": "Man Utd are looking for a new director of football and transfer guru Christopher Vivell has a strong reputation inside Old Trafford.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/talent-spotter-chelsea-mistake-sesko-35032384",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 10:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
+      "items": [
+        {
+          "title": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
+          "summary": "Cristiano Ronaldo and Wayne Rooney may be two of the most recognisable Manchester United legends but their wealth does not stack up compared to one cult hero",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-ronaldo-saha-35085565",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 09:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Ex-Man United star looks completely unrecognisable in new life as a priest",
+      "items": [
+        {
+          "title": "Ex-Man United star looks completely unrecognisable in new life as a priest",
+          "summary": "While many former footballers venture into coaching and punditry in retirement, one Manchester United talent opted to join the clergy",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-player-priest-retired-35057105",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 08:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "'You might as well punch him properly' - Roy Keane's tunnel scrap that nearly made him quit Man United",
+      "items": [
+        {
+          "title": "'You might as well punch him properly' - Roy Keane's tunnel scrap that nearly made him quit Man United",
+          "summary": "The respective Premier League careers of Roy Keane and Alan Shearer will be remembered forever, but a fiery clash that occurred between the Manchester United legend and Newcastle great in 2001 is unlikely to ever be resolved.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/roy-keane-shearer-man-united-25828575",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 07:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
+      "items": [
+        {
+          "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
+          "summary": "Kai Rooney scored eight goals across Manchester United's academy age groups so far this season and he will be targeting further success with the Red Devils in 2027",
+          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-kai-rooney-wayne-38002181",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 19:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
+      "items": [
+        {
+          "title": "Man Utd target Roberto Fernandez aware of interest and open to Red Devils transfer",
+          "summary": "Roberto Fernandez has been linked with a move to Manchester United next month and appears to have opened the door to a switch",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/roberto-fernandez-man-utd-transfer-38013025",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 15:59:48 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
+      "items": [
+        {
+          "title": "Man Utd hoping to swoop for ex-Arsenal star Folarin Balogun in January transfer window",
+          "summary": "Manchester United are intent on signing a striker during the January transfer window and Folarin Balogun has emerged as a target, having worked with Mauricio Pochettino for the USA",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-arsenal-folarin-balogun-38012372",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 10:42:57 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd sign off on £46m defender and Mateta transfer in dream January window",
+      "items": [
+        {
+          "title": "Man Utd sign off on £46m defender and Mateta transfer in dream January window",
+          "summary": "Manchester United sit bottom of the Premier League at Christmas but January transfer window investment could hand Mauricio Pochettino the tools to avoid relegation",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-37998893",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 08:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "items": [
+        {
+          "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+          "summary": "<p>While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope</p><p>Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. <a href=\"https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league\">Yet not even every side in 20th went down</a>, which is good news for one of the biggest football clubs in the world.</p><p>Manchester United <a href=\"https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino\">are bottom of the top flight at Christmas</a>. It has been a stunning decline after finishing third last season. The last 10 teams to occupy 20th place on 25 December were either promoted or finished no higher than ninth in the previous campaign. Teams rarely tumble so far, so fast.</p> <a href=\"https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 17:00:00 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "items": [
+        {
+          "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+          "summary": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists</p><p><strong>Story so far </strong>Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us. David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll.</p><p><strong>Bernard Azulay </strong><a href=\"https://onlinegooner.com/\">onlinegooner.com</a>; <a href=\"https://twitter.com/goonern5\">@GoonerN5</a></p> <a href=\"https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 08:00:48 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd transfer boost after £10m deal as striker ‘open to move’ - London Evening Standard",
+      "items": [
+        {
+          "title": "Man Utd transfer boost after £10m deal as striker ‘open to move’ - London Evening Standard",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5\" target=\"_blank\">Man Utd transfer boost after £10m deal as striker ‘open to move’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">London Evening Standard</font>",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 14:30:05 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd In’s and Out’s, Arsenal Ready to Start Real Madrid Talks, Chelsea Back In Chase, Christmas Day Transfer Talk Report - soccervoice",
+      "items": [
+        {
+          "title": "Man Utd In’s and Out’s, Arsenal Ready to Start Real Madrid Talks, Chelsea Back In Chase, Christmas Day Transfer Talk Report - soccervoice",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3NuRjg3V25yeUdIUGEzNDdTWWF6Qmk3SUdUN0FmdnlZODVoUzdud0hrTFZ4QlpCWVBfYlJHVTFsb04yRHVWbjhjb1JpMXVCMHYyS1NRYUtDOVRXZVJoRDFEc3lyM0dBVE1jbkJLZU4xQ0xQTWJqbWNQNzA2X2lKSmp5WG01c0dNS1NQX1VzcEZrZEZKT3FUTUE2QmFVSDhhVzBOdEJwYTdRS3F4NkVMcFJrbUh6c0tHcEhhb1NfeU1yMTJBbHpjZkRrT0gtenhjNWs2MTh0Vm5XeWFQbUV0YmJHeG5temctalE?oc=5\" target=\"_blank\">Man Utd In’s and Out’s, Arsenal Ready to Start Real Madrid Talks, Chelsea Back In Chase, Christmas Day Transfer Talk Report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">soccervoice</font>",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3NuRjg3V25yeUdIUGEzNDdTWWF6Qmk3SUdUN0FmdnlZODVoUzdud0hrTFZ4QlpCWVBfYlJHVTFsb04yRHVWbjhjb1JpMXVCMHYyS1NRYUtDOVRXZVJoRDFEc3lyM0dBVE1jbkJLZU4xQ0xQTWJqbWNQNzA2X2lKSmp5WG01c0dNS1NQX1VzcEZrZEZKT3FUTUE2QmFVSDhhVzBOdEJwYTdRS3F4NkVMcFJrbUh6c0tHcEhhb1NfeU1yMTJBbHpjZkRrT0gtenhjNWs2MTh0Vm5XeWFQbUV0YmJHeG5temctalE?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 14:41:22 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano provides update on Manchester United signing Darwin Nunez - DaveOCKOP",
+      "items": [
+        {
+          "title": "Fabrizio Romano provides update on Manchester United signing Darwin Nunez - DaveOCKOP",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHA3RmRMV19GTDZORE9Ga3FoV2NWSktOUm5SQlo1cXZPZ28tby1laUJKeFBlMVRDdjNfbFJ4blF3eFpGV2E2S1N3R0ZwMEdNNjUxRTRqYkVCRk5sWEFFbmdEV3piQXQ5ZWViN01yNlB1cFk0cnRsWlRNaENpYzdnMG1CNy1pYzNKYjhuTlNFMTZZRE5ZQ1c4dEplaTRUYnJWQ2lYYjZxdmU3emwtSVVYMUFXTkM?oc=5\" target=\"_blank\">Fabrizio Romano provides update on Manchester United signing Darwin Nunez</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DaveOCKOP</font>",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHA3RmRMV19GTDZORE9Ga3FoV2NWSktOUm5SQlo1cXZPZ28tby1laUJKeFBlMVRDdjNfbFJ4blF3eFpGV2E2S1N3R0ZwMEdNNjUxRTRqYkVCRk5sWEFFbmdEV3piQXQ5ZWViN01yNlB1cFk0cnRsWlRNaENpYzdnMG1CNy1pYzNKYjhuTlNFMTZZRE5ZQ1c4dEplaTRUYnJWQ2lYYjZxdmU3emwtSVVYMUFXTkM?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 10:17:42 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Simakan In, Amad Departs - 9 Transfers Man Utd Can Complete In January - GiveMeSport",
+      "items": [
+        {
+          "title": "Simakan In, Amad Departs - 9 Transfers Man Utd Can Complete In January - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9TVXNjU0dZblFYSmw5MS1pZ2d2Z0VSRHNRMEE3MlNHcVBfbGlQUjBjNFBiUFdxWk1fRldYdGVCSjlrRm9LVExibFVXdklnZVlMUU1MWklld2pIRGlhYkhKRUtTY0RKMVRiMHAzeG1uU29DX1p5X2tWZTJn?oc=5\" target=\"_blank\">Simakan In, Amad Departs - 9 Transfers Man Utd Can Complete In January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TVXNjU0dZblFYSmw5MS1pZ2d2Z0VSRHNRMEE3MlNHcVBfbGlQUjBjNFBiUFdxWk1fRldYdGVCSjlrRm9LVExibFVXdklnZVlMUU1MWklld2pIRGlhYkhKRUtTY0RKMVRiMHAzeG1uU29DX1p5X2tWZTJn?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 14:15:13 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd’s ‘Stunning’ Starting 11 After January if £229m Transfers Are Approved Revealed - GiveMeSport",
+      "items": [
+        {
+          "title": "Man Utd’s ‘Stunning’ Starting 11 After January if £229m Transfers Are Approved Revealed - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3JEZnBaZFVoRnlqNk51Wi1qT1VDMERGTExjTXRhYkpKdUFqNmlSeG4yMUVjV3JLNldxOG85ZDdjM3Y5TzFXVG8tMU1ZMFlIRXN2QS15dDZxbDVWRzZsWEt0OUptZTVMSlVZdTlMVkdPNFh4NzEzR0treVM1OVF4SkJ4LV9yWVdvMHU3b1lyV2g?oc=5\" target=\"_blank\">Man Utd’s ‘Stunning’ Starting 11 After January if £229m Transfers Are Approved Revealed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3JEZnBaZFVoRnlqNk51Wi1qT1VDMERGTExjTXRhYkpKdUFqNmlSeG4yMUVjV3JLNldxOG85ZDdjM3Y5TzFXVG8tMU1ZMFlIRXN2QS15dDZxbDVWRzZsWEt0OUptZTVMSlVZdTlMVkdPNFh4NzEzR0treVM1OVF4SkJ4LV9yWVdvMHU3b1lyV2g?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 24 Dec 2026 10:58:12 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano Issues Update on Man Utd Signing Ex-Liverpool Striker Darwin Nunez - GiveMeSport",
+      "items": [
+        {
+          "title": "Romano Issues Update on Man Utd Signing Ex-Liverpool Striker Darwin Nunez - GiveMeSport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0FfdFJxN21LYXFSZTFJMTZldWYyd2xkMjVSWUxrSTBHLXd1ZnFvR0pwWVZOa29pem9Ca1lWMVRJSVRFRElWMUdoa2xQRXh5Z0Q3SVdJWl81TUU4am9xWFpCdlZwdmlnX3Vael9XV2NLQS1rUHJySmFQNFFFWFlZTlNVVzdlbTc4YWJSRg?oc=5\" target=\"_blank\">Romano Issues Update on Man Utd Signing Ex-Liverpool Striker Darwin Nunez</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GiveMeSport</font>",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0FfdFJxN21LYXFSZTFJMTZldWYyd2xkMjVSWUxrSTBHLXd1ZnFvR0pwWVZOa29pem9Ca1lWMVRJSVRFRElWMUdoa2xQRXh5Z0Q3SVdJWl81TUU4am9xWFpCdlZwdmlnX3Vael9XV2NLQS1rUHJySmFQNFFFWFlZTlNVVzdlbTc4YWJSRg?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 09:40:16 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: Jorge Mendes has offered Folarin Balogun to Manchester United as Monaco await bids - 懂球帝",
+      "items": [
+        {
+          "title": "Romano: Jorge Mendes has offered Folarin Balogun to Manchester United as Monaco await bids - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE00ZV9XSW8wQ3A5U0JKN0tSbFN3dUtKcVZmN1BybW5CQk5tb0tYenk0bkpBTGRlOXVMM0VWNDdiRFBQM0dFdnAwbHVKOWp2d2c?oc=5\" target=\"_blank\">Romano: Jorge Mendes has offered Folarin Balogun to Manchester United as Monaco await bids</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00ZV9XSW8wQ3A5U0JKN0tSbFN3dUtKcVZmN1BybW5CQk5tb0tYenk0bkpBTGRlOXVMM0VWNDdiRFBQM0dFdnAwbHVKOWp2d2c?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 20:02:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Jean-Philippe Mateta reportedly keen on Manchester United move as Thomas Frank rules out January sale - Read Man Utd",
+      "items": [
+        {
+          "title": "Jean-Philippe Mateta reportedly keen on Manchester United move as Thomas Frank rules out January sale - Read Man Utd",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1d5UHRyVFN0dHlrdTZqeFhRRDRvbUI4Q1dBMmVZTlEwQy0zXzZfZ0dWbWM0RVU1NktFYXQ0cnFuSjNlRkVkejVrSkQ1eFcxc0ZPNXhLMHlJaFhnSWZtRHlZM3BKcThoTEFGaHg0eWVNT0g2bWgtWjlLWmhzT1hUMXA0WTRKYmRqNTlDRENiM2JfenM2T1hYMWtQeU53THU2cGlFTmRianpvdWJ2WmNkRTh3?oc=5\" target=\"_blank\">Jean-Philippe Mateta reportedly keen on Manchester United move as Thomas Frank rules out January sale</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Read Man Utd</font>",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1d5UHRyVFN0dHlrdTZqeFhRRDRvbUI4Q1dBMmVZTlEwQy0zXzZfZ0dWbWM0RVU1NktFYXQ0cnFuSjNlRkVkejVrSkQ1eFcxc0ZPNXhLMHlJaFhnSWZtRHlZM3BKcThoTEFGaHg0eWVNT0g2bWgtWjlLWmhzT1hUMXA0WTRKYmRqNTlDRENiM2JfenM2T1hYMWtQeU53THU2cGlFTmRianpvdWJ2WmNkRTh3?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Fri, 25 Dec 2026 18:43:21 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+      "items": [
+        {
+          "title": "Liverpool and Manchester United eye surprise move for £50m Arsenal utility man",
+          "summary": "<p>Liverpool and Manchester United are reportedly among several clubs monitoring Arsenal defender Ben White, with the England international&#8217;s long-term future at the Emirates Stadium remaining uncertain ahead of the summer transfer window. The 29-year-old has continued to demonstrate his importance to Mikel Arteta&#8217;s side, but competition for a regular starting place could potentially open the [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man/\">Liverpool and Manchester United eye surprise move for £50m Arsenal utility man</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/25/liverpool-and-manchester-united-eye-surprise-move-for-50m-arsenal-utility-man/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 25 Dec 2026 13:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
+      "items": [
+        {
+          "title": "Manchester United determined to sign 19-goal Serie A sensation ahead of January window",
+          "summary": "<p>Manchester United are reportedly determined to secure the signing of Donyell Malen, but Roma have made their position clear amid growing interest in the Dutch international ahead of the January transfer window. The 27-year-old has been in sensational form since moving to Italy, establishing himself as one of Roma&#8217;s most influential attacking players. His impressive [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window/\">Manchester United determined to sign 19-goal Serie A sensation ahead of January window</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/25/manchester-united-determined-to-sign-19-goal-serie-a-sensation-ahead-of-january-window/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 25 Dec 2026 12:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
+      "items": [
+        {
+          "title": "Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign",
+          "summary": "<p>Manchester United and Tottenham Hotspur are reportedly keeping tabs on Celtic striker Camilo Duran, with the Colombian forward attracting interest from several European clubs ahead of the January transfer window. The 24-year-old has enjoyed an outstanding spell since arriving in Scotland, establishing himself as one of Celtic&#8217;s most productive attacking players. His performances have attracted [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign/\">Man United and Tottenham track 21-goal South American after outstanding goalscoring campaign</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2026/12/25/man-united-and-tottenham-track-21-goal-south-american-after-outstanding-goalscoring-campaign/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 25 Dec 2026 08:35:29 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 35,
+    "story_count": 33
+  }
+}
