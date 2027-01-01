@@ -1,0 +1,816 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:55:38.994376+00:00",
+  "match_data": {
+    "collected_at": "2027-01-01T07:55:35.383101+00:00",
+    "recent_fixture": null,
+    "recent_fixture_player_stats": [],
+    "upcoming_fixture": null
+  },
+  "known_entities": {
+    "league_clubs": [],
+    "known_surnames": []
+  },
+  "stories": [
+    {
+      "representative_title": "Can Gabriel break into Real Madrid squad?",
+      "items": [
+        {
+          "title": "Can Gabriel break into Real Madrid squad?",
+          "summary": "Spanish football reporter Elizabeth Conway explains the chances of JJ Gabriel making it into the first team at Real Madrid.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckn80j779875o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 16:33:01 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "items": [
+        {
+          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+          "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 16:28:02 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "items": [
+        {
+          "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+          "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 15:32:45 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd have clicked under Pochettino - Mainoo",
+      "items": [
+        {
+          "title": "Man Utd have clicked under Pochettino - Mainoo",
+          "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 12:00:37 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Will Marcus Rashford stay at Man Utd?",
+      "items": [
+        {
+          "title": "Will Marcus Rashford stay at Man Utd?",
+          "summary": "Manchester United head coach Mauricio Pochettino was asked about Marcus Rashford's future at the club after the forward scored and assisted in their win over Sunderland.",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxg55q1gmjg8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 10:05:55 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "items": [
+        {
+          "title": "Maguire penalty award at Arsenal was incorrect - panel",
+          "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 10:02:13 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd fan hails 'rejuvenated' Rashford",
+      "items": [
+        {
+          "title": "Man Utd fan hails 'rejuvenated' Rashford",
+          "summary": "Back-to-back wins for Man Utd and Jay Motty can see the confidence returning for the likes of Marcus Rashford and Bruno Fernandes",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckvgg8qpegqgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport - Manchester United",
+          "tier": 1,
+          "published_at": "Thu, 31 Dec 2026 08:07:24 GMT"
+        }
+      ],
+      "sources": [
+        "BBC Sport - Manchester United"
+      ],
+      "min_tier": 1,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+      "items": [
+        {
+          "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+          "summary": "<ul><li><p>Forward cut ties with United in September</p></li><li><p>Madrid confirm 16-year-old joining their academy</p></li></ul><p>Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old <a href=\"https://www.theguardian.com/football/2026/sep/15/manchester-united-jj-gabriel-asks-to-leave\">walked out on the club</a> in September.</p><p>United did not want to lose the forward, who signed for the academy in 2022, but once it became clear he was determined to depart they acted to ensure the process was as smooth as possible.</p> <a href=\"https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 17:43:10 GMT"
+        },
+        {
+          "title": "JJ Gabriel signs for Real Madrid from Manchester United - Tu Futbolero",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEZrVmFMWTc1QXl2X3NQZzNtNzFjdTFBM0tpSVR6bkNZaUJaM05FNFQ1ajEzRVRzRUVOV2xRaE1rRGQ0OUlOY01HSENBUy1WVTRXSzJ4WW1oRzk1Mm1vQ2ZIeTRlYWxKYU9ONEpLdWNHclZtVmpLYktIRENPT1Y4TFphckZCQ3VKanM0R2drNUhwMU5Xd0VNV0cwOEtBdzQ?oc=5\" target=\"_blank\">JJ Gabriel signs for Real Madrid from Manchester United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tu Futbolero</font>",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEZrVmFMWTc1QXl2X3NQZzNtNzFjdTFBM0tpSVR6bkNZaUJaM05FNFQ1ajEzRVRzRUVOV2xRaE1rRGQ0OUlOY01HSENBUy1WVTRXSzJ4WW1oRzk1Mm1vQ2ZIeTRlYWxKYU9ONEpLdWNHclZtVmpLYktIRENPT1Y4TFphckZCQ3VKanM0R2drNUhwMU5Xd0VNV0cwOEtBdzQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 15:32:26 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano",
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 2,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man United transfer news: Five players free to leave today with Pochettino powerless",
+      "items": [
+        {
+          "title": "Man United transfer news: Five players free to leave today with Pochettino powerless",
+          "summary": "Manchester United are set to see a frantic January, potentially in terms of both incoming and outgoing players, but Mauricio Pochettino may not have a say on some stars",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-manchester-united-transfers-35120696",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Top January priority, free signing option and Martinez intrigue - Man United transfer state of play",
+      "items": [
+        {
+          "title": "Top January priority, free signing option and Martinez intrigue - Man United transfer state of play",
+          "summary": "The January transfer window is open and Man Utd plan to be active as they seek to strengthen Mauricio Pochettino's squad.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/top-january-priority-free-signing-35122218",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions answered",
+      "items": [
+        {
+          "title": "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions answered",
+          "summary": "The transfer window is here and Man United are going to be busy as they look to strengthen Mauricio Pochettino's squad.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mateta-deal-striker-plans-shaw-35114564",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 04:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Mystery of emotional handwritten message with £20 note left with Manchester United fans",
+      "items": [
+        {
+          "title": "Mystery of emotional handwritten message with £20 note left with Manchester United fans",
+          "summary": "'They asked us to read it, then they just seemed to run away'",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/have-drink-dad-mystery-35123805",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 18:22:10 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Kobbie Mainoo opens up about Manchester United training change",
+      "items": [
+        {
+          "title": "Kobbie Mainoo opens up about Manchester United training change",
+          "summary": "Man Utd midfielder Kobbie Mainoo spoke to the media after the Reds' win against Sunderland on Wednesday.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-kobbie-mainoo-training-35120837",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 12:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "Mauricio Pochettino might have to change his winning formula at Manchester United",
+      "items": [
+        {
+          "title": "Mauricio Pochettino might have to change his winning formula at Manchester United",
+          "summary": "Mauricio Pochettino has delivered three Premier League wins in a month at Man Utd and he has found a winning formula as head coach.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-might-change-winning-35121432",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 11:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Manchester United stance on director of football job ahead of January transfer window",
+      "items": [
+        {
+          "title": "Manchester United stance on director of football job ahead of January transfer window",
+          "summary": "Man Utd have been searching for a new director of football ever since Jason Wilcox was sacked.",
+          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-stance-director-football-35121565",
+          "source": "Manchester Evening News - MUFC",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 09:51:36 +0000"
+        }
+      ],
+      "sources": [
+        "Manchester Evening News - MUFC"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "One signing each Premier League club must make in the January transfer window",
+      "items": [
+        {
+          "title": "One signing each Premier League club must make in the January transfer window",
+          "summary": "The January transfer window is open for business, allowing all 20 Premier League clubs the chance to strengthen their squads, with Manchester United the most desperate side in the market",
+          "url": "https://www.mirror.co.uk/sport/football/january-transfer-window-premier-league-38026986",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 07:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "The 10 Man Utd transfers set to happen this month if Mauricio Pochettino gets his way",
+      "items": [
+        {
+          "title": "The 10 Man Utd transfers set to happen this month if Mauricio Pochettino gets his way",
+          "summary": "Mauricio Pochettino is expected to scour the market this month with hopes of bolstering his Manchester United team to avoid relegation from the Premier League",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/manchester-united-transfer-news-january-38027241",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 06:30:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed",
+      "items": [
+        {
+          "title": "Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed",
+          "summary": "Manchester United travel to third-placed Brighton on Saturday on the back of successive 2-0 wins, but Mauricio Pochettino's task is made harder by the team's injury list",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-injuries-mount-brighton-38028433",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 06:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "off_pitch"
+    },
+    {
+      "representative_title": "5 Man Utd stars now free to leave club as transfer talks get green light",
+      "items": [
+        {
+          "title": "5 Man Utd stars now free to leave club as transfer talks get green light",
+          "summary": "Manchester United are set for an incredibly busy January, potentially in terms of both incomings and outgoings, as Mauricio Pochettino looks to steady the ship at Old Trafford",
+          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-transfer-news-january-38025040",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Fri, 1 Jan 2027 05:00:00 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer news LIVE: Man Utd strike agreement, Liverpool face Ngumoha fight, Arsenal latest",
+      "items": [
+        {
+          "title": "Transfer news LIVE: Man Utd strike agreement, Liverpool face Ngumoha fight, Arsenal latest",
+          "summary": "It's now less than 24 hours until 2027 begins and - more importantly - the January transfer window opens, with every Premier League club looking to do business",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-van-bommel-38025678",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 17:52:48 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd end JJ Gabriel transfer saga as agreement finally reached with Real Madrid",
+      "items": [
+        {
+          "title": "Man Utd end JJ Gabriel transfer saga as agreement finally reached with Real Madrid",
+          "summary": "Manchester United have finally brought the JJ Gabriel saga to a conclusion through negotiations with Real Madrid, who will officially unveil the 16-year-old wonderkid in January",
+          "url": "https://www.mirror.co.uk/sport/football/transfer-news/man-utd-jj-gabriel-real-38028122",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 16:45:34 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Kobbie Mainoo explains how Mauricio Pochettino's drastic changes have forced Man Utd into action",
+      "items": [
+        {
+          "title": "Kobbie Mainoo explains how Mauricio Pochettino's drastic changes have forced Man Utd into action",
+          "summary": "Manchester United have climbed out of the Premier League relegation zone with back-to-back 2-0 victories and Kobbie Mainoo has lifted the lid on Mauricio Pochettino's methods",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-mainoo-pochettino-training-38027854",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 15:57:59 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+      "items": [
+        {
+          "title": "Mikel Arteta vindicated as Man Utd error confirmed by Premier League panel",
+          "summary": "Mikel Arteta was incensed after Manchester United were given a penalty in their recent loss to Arsenal - and it has now been ruled that the Arsenal manager's assessment was spot on",
+          "url": "https://www.mirror.co.uk/sport/football/news/arsenal-man-utd-var-arteta-38026514",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 12:30:46 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "match"
+    },
+    {
+      "representative_title": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
+      "items": [
+        {
+          "title": "Man Utd transfer target spotted at Old Trafford hours ahead of January window",
+          "summary": "Manchester United eased their relegation fears with a vital win over Sunderland at Old Trafford, a game that was watched by a potential target",
+          "url": "https://www.mirror.co.uk/sport/football/news/man-united-ruben-van-bommel-38026028",
+          "source": "Mirror Football - Man United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 09:39:11 +0000"
+        }
+      ],
+      "sources": [
+        "Mirror Football - Man United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Premier League: 10 things to look out for this weekend",
+      "items": [
+        {
+          "title": "Premier League: 10 things to look out for this weekend",
+          "summary": "<p>Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit</p><ul><li><p><a href=\"https://www.theguardian.com/football/premierleague/table\">Latest table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top scorers</a> | <a href=\"https://www.tiktok.com/@guardiansport\">Follow us on TikTok too</a></p></li></ul><p>Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears and bolstering hopes of West Yorkshire hosting European football for the first time in 25 years. “I’ll keep playing Europe down,” says the Leeds manager, Daniel Farke. “There’s many steps still to do. I’m realistic and not naive. But it’s been an amazing 2026 and it’s important to enjoy and value it a bit before we go full steam into the new Year.” While Farke describes his prolific former Everton centre-forward <a href=\"https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now\">Dominic Calvert-Lewin as “red hot”</a>, many fans are boiling up about the difficulties of getting to Elland Road for an 8pm New Year’s Day kick-off featuring an absence of public transport before and after the final whistle. With all local car parks sold out, taxi drivers seem set to make a killing on a night when Everton’s manager can only hope his team will spare him from chants of “taxi for Moyes”. <strong>Louise Taylor</strong></p><p><em>Leeds </em><em>v Everton, Friday 8pm (all times GMT)</em></p><p><em>Brighton v Manchester United, Saturday 12.30pm</em></p><p><em>Arsenal v Ipswich</em><em>, Saturday 3pm</em></p><p><em>Brentford v Crystal Palace, Saturday 3pm</em></p> <a href=\"https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Fri, 01 Jan 2027 00:00:05 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "items": [
+        {
+          "title": "Five great Premier League free transfers, from Gullit to Okocha",
+          "summary": "<p>With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee</p><ul><li><p><a href=\"https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now\">Calvert-Lewin finds ‘flow state’ to continue renaissance</a></p></li></ul><p>An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fide superstar of European football and Chelsea were a rather average outfit in the mid-1990s, but the Dutchman felt enough of a pull having left Sampdoria to make west London his home. And he went on to shine in trademark classy fashion in a sweeper role under Glenn Hoddle before becoming player-manager, leading Chelsea to the FA Cup in 1997, their first major trophy in 26 years.</p> <a href=\"https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings\">Continue reading...</a>",
+          "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+          "source": "The Guardian - Manchester United",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 18:00:02 GMT"
+        }
+      ],
+      "sources": [
+        "The Guardian - Manchester United"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd: Romano reveals 'here we go' for first 2027 transfer as Real Madrid deal 'signed and sealed' - Football365",
+      "items": [
+        {
+          "title": "Man Utd: Romano reveals 'here we go' for first 2027 transfer as Real Madrid deal 'signed and sealed' - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTFyaTJwVkFjYkpBRWJjS2pya0ktcFF1TUFPVlo4TS1wenRPM1NGWDV6WTFHbzViaF94WFZ2cVJXOWNoNXJfQWdjZE1XZzNnNENWdjUxYng3RXJqSktGeUdCcEJNQ1VyX3dnOUVhN0hvelpWVGUzSWtDVk5kRlNobTNRMlZ4WE1nbzFFY0NJUXlCUllVb0tMNF9ILUw0VGE1RzhOcjVNWlU1cl9udzFz?oc=5\" target=\"_blank\">Man Utd: Romano reveals 'here we go' for first 2027 transfer as Real Madrid deal 'signed and sealed'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTFyaTJwVkFjYkpBRWJjS2pya0ktcFF1TUFPVlo4TS1wenRPM1NGWDV6WTFHbzViaF94WFZ2cVJXOWNoNXJfQWdjZE1XZzNnNENWdjUxYng3RXJqSktGeUdCcEJNQ1VyX3dnOUVhN0hvelpWVGUzSWtDVk5kRlNobTNRMlZ4WE1nbzFFY0NJUXlCUllVb0tMNF9ILUw0VGE1RzhOcjVNWlU1cl9udzFz?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 16:26:07 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano drops bombshell on Man Utd signing Lukaku after transfer greenlit - TEAMtalk",
+      "items": [
+        {
+          "title": "Romano drops bombshell on Man Utd signing Lukaku after transfer greenlit - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0U0eXJjSjlOMzhlRkY1WlIyaVdFLU9LQ2RSMHVydXZ1dXNVVzNNNnFjVDl2OUNfM3N3WFdCYkpNbDZhbDFjTjZ4T05FSE5YcTViLUtCbFhQMFNfSkxoZDNNQUtXcVVUS1hrOGsxM1Fiem9NVWZYSHV2NlE5WWhJb3Vzd01qU0lPc1ZOczNicU5nd2hkWU0zUU5VcE1WTFVGR0JaZ0xhQk5XN084ZjhFN3RzZEhEUHE5emt2dWZnWGNfMmFBSUVFUXhuSUU4SUk?oc=5\" target=\"_blank\">Romano drops bombshell on Man Utd signing Lukaku after transfer greenlit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0U0eXJjSjlOMzhlRkY1WlIyaVdFLU9LQ2RSMHVydXZ1dXNVVzNNNnFjVDl2OUNfM3N3WFdCYkpNbDZhbDFjTjZ4T05FSE5YcTViLUtCbFhQMFNfSkxoZDNNQUtXcVVUS1hrOGsxM1Fiem9NVWZYSHV2NlE5WWhJb3Vzd01qU0lPc1ZOczNicU5nd2hkWU0zUU5VcE1WTFVGR0JaZ0xhQk5XN084ZjhFN3RzZEhEUHE5emt2dWZnWGNfMmFBSUVFUXhuSUU4SUk?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 12:09:41 GMT"
+        },
+        {
+          "title": "Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzBPZmh1ZE54ZEsxRVNoVnhUUkwtNjBJUlFhUzNRdWNmMVBQU1NFakQ1aGFUcG53cXpPM3VFb2l6c2l0LU9TSlFUYTJLb3JSaGNLc3JFSDE3NDNNZ3lJV1NiQU40NVlxYW04Z1JIbmhNdmozYjR3RjZ2NnpkUmppWHc4d2h3Qk1FN2l1R0ltczZ0dUxack1zdW1rX0lNSHlJOE9vNEdydDlEMDFPb01xMlh4LS1seXlKTV9yNlVjc29vS0xO?oc=5\" target=\"_blank\">Romano drops stunning Lukaku to Man Utd transfer update after green light to leave Fenerbahce</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzBPZmh1ZE54ZEsxRVNoVnhUUkwtNjBJUlFhUzNRdWNmMVBQU1NFakQ1aGFUcG53cXpPM3VFb2l6c2l0LU9TSlFUYTJLb3JSaGNLc3JFSDE3NDNNZ3lJV1NiQU40NVlxYW04Z1JIbmhNdmozYjR3RjZ2NnpkUmppWHc4d2h3Qk1FN2l1R0ltczZ0dUxack1zdW1rX0lNSHlJOE9vNEdydDlEMDFPb01xMlh4LS1seXlKTV9yNlVjc29vS0xO?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 15:09:08 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic - ESPN",
+      "items": [
+        {
+          "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic - ESPN",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQblJMcjRBSVlJdjl6VzBjU1VmcjRTVGhmUERrRVVkdHZyeHA5ZHVabzg3dkFBQTBZTk9NdDZJRXVKTGNyaUZ3ZmZyazJZOHBLMzZEaVpuWEpfZWp0TzgzaTZGYTVEcjJFRTRtdXYwdlgxVmtpNzlrSGEyMldSN203SndGNHZpLWUwaE93aVlqZE1UalRidktLbW81dHFJMzdORXBaUWt4TQ?oc=5\" target=\"_blank\">Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESPN</font>",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblJMcjRBSVlJdjl6VzBjU1VmcjRTVGhmUERrRVVkdHZyeHA5ZHVabzg3dkFBQTBZTk9NdDZJRXVKTGNyaUZ3ZmZyazJZOHBLMzZEaVpuWEpfZWp0TzgzaTZGYTVEcjJFRTRtdXYwdlgxVmtpNzlrSGEyMldSN203SndGNHZpLWUwaE93aVlqZE1UalRidktLbW81dHFJMzdORXBaUWt4TQ?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 12:09:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano confirms Man Utd star is joining Real Madrid – ‘here we go’ - TEAMtalk",
+      "items": [
+        {
+          "title": "Fabrizio Romano confirms Man Utd star is joining Real Madrid – ‘here we go’ - TEAMtalk",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWh0WHBMSENfbEJDaUVBOTU5U2VsSWlZZkNWSkkyWGc4eHFIMzdCSUE0ZHRzTDNwTmZhcHduaWxOOWt6M0w0MVE2eTRFSjcxZTBsNzlScnJDMklSTC1xMHRRWGN0QWpiazBybjlUMjFBbDNrbmFiYl9EamRQMTBQbEZqaHk4R0NYWlh2aWZXYndrMzNBLWtKb19SUWxhdGtUbU15UkRiSlY2WUJ3Y09JS3U1R1U?oc=5\" target=\"_blank\">Fabrizio Romano confirms Man Utd star is joining Real Madrid – ‘here we go’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TEAMtalk</font>",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWh0WHBMSENfbEJDaUVBOTU5U2VsSWlZZkNWSkkyWGc4eHFIMzdCSUE0ZHRzTDNwTmZhcHduaWxOOWt6M0w0MVE2eTRFSjcxZTBsNzlScnJDMklSTC1xMHRRWGN0QWpiazBybjlUMjFBbDNrbmFiYl9EamRQMTBQbEZqaHk4R0NYWlh2aWZXYndrMzNBLWtKb19SUWxhdGtUbU15UkRiSlY2WUJ3Y09JS3U1R1U?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 16:33:41 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’ - Football365",
+      "items": [
+        {
+          "title": "Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’ - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXRTR3NCSHdvM0N6Qlk3SFAwd1Z0cWMzeU9tTkNTMmxkRnltd19sejlZNmFqSFhtSEx5dEhPcU5EV3d3X0tqZHNlOWw5N1JpX2I3XzhGczE5S2d2dl9pZElMclVPajVheGRRWTF2RkF5TG9uMXRRNmFZdUxTcE1lWUFIZ3NZNU9s?oc=5\" target=\"_blank\">Man Utd transfer: Romano gives stunning double exit update – ‘It’s a difficult situation’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXRTR3NCSHdvM0N6Qlk3SFAwd1Z0cWMzeU9tTkNTMmxkRnltd19sejlZNmFqSFhtSEx5dEhPcU5EV3d3X0tqZHNlOWw5N1JpX2I3XzhGczE5S2d2dl9pZElMclVPajVheGRRWTF2RkF5TG9uMXRRNmFZdUxTcE1lWUFIZ3NZNU9s?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 08:38:20 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made - Football365",
+      "items": [
+        {
+          "title": "Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmZxaVFJLXJiVjJ1TXBtdHIwdG9LaklxbEg2TVB0bGkxNmZDQmp6bDNhOGg3NEVxWUZrcDZlTmNHZjZFa3FBbEZETGlRaTFCaDRWN2djcEdkX3NrV3JoTkdhbmM1NzBna2Z0MHRZemVfQnhCOG8xYllOSVp2SFdQbW9fS3dJc01FSmJWVFBucVhCcS1RSHBlQS1NMDZhMUF1d3RmdEh5bUREbFdnUWVya0owTFFFcm8?oc=5\" target=\"_blank\">Man Utd reach firm verdict on signing ex-Chelsea star Fikayo Tomori in January as offer made</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmZxaVFJLXJiVjJ1TXBtdHIwdG9LaklxbEg2TVB0bGkxNmZDQmp6bDNhOGg3NEVxWUZrcDZlTmNHZjZFa3FBbEZETGlRaTFCaDRWN2djcEdkX3NrV3JoTkdhbmM1NzBna2Z0MHRZemVfQnhCOG8xYllOSVp2SFdQbW9fS3dJc01FSmJWVFBucVhCcS1RSHBlQS1NMDZhMUF1d3RmdEh5bUREbFdnUWVya0owTFFFcm8?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 13:43:20 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd told to sign ex-Liverpool star in 'surprise' deal as Romano reveals chances of January transfer - Football365",
+      "items": [
+        {
+          "title": "Man Utd told to sign ex-Liverpool star in 'surprise' deal as Romano reveals chances of January transfer - Football365",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNTlJCTFdsLTJscm42S0tPeVc1cml3ejVuYkU5TUFzTy1DaTJxVWEyenNSYmJtQ1lYU1l5WUxRR3MzeEtONXU0NEhhdHc2WUVUbVBzN00wc192dlRUVFNvT3NWZEJZdlZ0cmlhQkdkeDJLcGJPeVpIS3VZcHNlUDZuYVdhbzMtaU1PYTlSYkFyY1VjNmNyYUt6dmtFeE9nMWZsSTVfa2syVWZqTEpzWVZXbl9ZbEo?oc=5\" target=\"_blank\">Man Utd told to sign ex-Liverpool star in 'surprise' deal as Romano reveals chances of January transfer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Football365</font>",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTlJCTFdsLTJscm42S0tPeVc1cml3ejVuYkU5TUFzTy1DaTJxVWEyenNSYmJtQ1lYU1l5WUxRR3MzeEtONXU0NEhhdHc2WUVUbVBzN00wc192dlRUVFNvT3NWZEJZdlZ0cmlhQkdkeDJLcGJPeVpIS3VZcHNlUDZuYVdhbzMtaU1PYTlSYkFyY1VjNmNyYUt6dmtFeE9nMWZsSTVfa2syVWZqTEpzWVZXbl9ZbEo?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 15:09:08 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Manchester United \"will not make it easy\" to sign Bayern-linked Rashford - Yahoo Sports",
+      "items": [
+        {
+          "title": "Manchester United \"will not make it easy\" to sign Bayern-linked Rashford - Yahoo Sports",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjFISkZ4a2hJUWRVcndpTlJ4WjVxaHdlMWpUcDVWSFdNRXJqZC13cmFjQ01tN3N4VElBZWJmcG1TMHBpUDdlSVdFX3ZZX1Bsb3ZtXzRnVGtVM28tUTZpZ0lodlBuVDBaalp1YS1sY3c2X0MtQnN0VU1rV1NrQ1VjdHJzNG9GZk1GUHlIMzBoaWM?oc=5\" target=\"_blank\">Manchester United \"will not make it easy\" to sign Bayern-linked Rashford</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Sports</font>",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjFISkZ4a2hJUWRVcndpTlJ4WjVxaHdlMWpUcDVWSFdNRXJqZC13cmFjQ01tN3N4VElBZWJmcG1TMHBpUDdlSVdFX3ZZX1Bsb3ZtXzRnVGtVM28tUTZpZ0lodlBuVDBaalp1YS1sY3c2X0MtQnN0VU1rV1NrQ1VjdHJzNG9GZk1GUHlIMzBoaWM?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 11:11:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Here we go: Real Madrid secure JJ Gabriel signing from Manchester United - Yahoo",
+      "items": [
+        {
+          "title": "Here we go: Real Madrid secure JJ Gabriel signing from Manchester United - Yahoo",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmE1VnQ1eHVZOTctYXBfSUw1NUgtQUVSelFsRGJkZlJSdm96eFFBVWx3N214Y3NoR044a3Ixd3F0cFg4Sk5NczJ1azdnWEFMYi1jbFJZYjRDWktFdVdLNjdxVDQzc2tBX1R2cnBIaEF1VzNNMEQtMnA5ZHJvMTV4M1poMA?oc=5\" target=\"_blank\">Here we go: Real Madrid secure JJ Gabriel signing from Manchester United</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmE1VnQ1eHVZOTctYXBfSUw1NUgtQUVSelFsRGJkZlJSdm96eFFBVWx3N214Y3NoR044a3Ixd3F0cFg4Sk5NczJ1azdnWEFMYi1jbFJZYjRDWktFdVdLNjdxVDQzc2tBX1R2cnBIaEF1VzNNMEQtMnA5ZHJvMTV4M1poMA?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 15:07:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Fabrizio Romano confirms Manchester United approach Real Madrid for Antonio Rudiger - 懂球帝",
+      "items": [
+        {
+          "title": "Fabrizio Romano confirms Manchester United approach Real Madrid for Antonio Rudiger - 懂球帝",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0?oc=5\" target=\"_blank\">Fabrizio Romano confirms Manchester United approach Real Madrid for Antonio Rudiger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">懂球帝</font>",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HSF91X1BLRHNvNjVIRm9nN3dlTEpnNk5KWXZFU1dobnZnc2xMblFFZjVkS2xqV05OZW5XVWJrU3AzMUxmNXpZcTFrSzhySk0?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 23:47:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Man Utd in shock talks with Chelsea fan favourite - FootballTransfers.com",
+      "items": [
+        {
+          "title": "Man Utd in shock talks with Chelsea fan favourite - FootballTransfers.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0xTZkFCNEVfQlhyRnhiNWs1ZjUtVEw4S24xNmtnMk13aU1aX3I1Q25aTkFOc1hSNjF5eE5yVG1sc2JGY3BtSmtqbHVnTlAtcDdyTndva2s5Tm95dUNLRWo3QjBRWVpERnZ2NkQxbHp1aTY1NWZKVG4yWW5TLVRrMGZ4S0stNGdRSDhOMzg5WHd5QXFDaGI0SWx6ZVdsVGt2RFRBeDk3YV8zcU1uZHNPMDhVcEJQclBjb3JILWtLVm5EZXdkWmhHV0RCTWhwWE1uZXc?oc=5\" target=\"_blank\">Man Utd in shock talks with Chelsea fan favourite</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FootballTransfers.com</font>",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0xTZkFCNEVfQlhyRnhiNWs1ZjUtVEw4S24xNmtnMk13aU1aX3I1Q25aTkFOc1hSNjF5eE5yVG1sc2JGY3BtSmtqbHVnTlAtcDdyTndva2s5Tm95dUNLRWo3QjBRWVpERnZ2NkQxbHp1aTY1NWZKVG4yWW5TLVRrMGZ4S0stNGdRSDhOMzg5WHd5QXFDaGI0SWx6ZVdsVGt2RFRBeDk3YV8zcU1uZHNPMDhVcEJQclBjb3JILWtLVm5EZXdkWmhHV0RCTWhwWE1uZXc?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Wed, 30 Dec 2026 18:02:00 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Romano: Diallo ‘not happy’ with situation at Man Utd – Milan have ‘spoken with agents’ - LiveScore",
+      "items": [
+        {
+          "title": "Romano: Diallo ‘not happy’ with situation at Man Utd – Milan have ‘spoken with agents’ - LiveScore",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0JIRFNrcGo5c3BpS2Q5ZHo0QUV6RTdfN2NmY3R1anp2N0pqNUFXVXAzOTljVjl6dzNQZ0RFR0lieTE0QmZYdzdfSjItQUlJX3RYbU1BRmN6bWg1UjZSeTRQVHhCTEQ1bUJjM3czamFhNTRmSnktWFlfam1MTDhaTU5aZVBVWTVCMm85TnQ5bTJLSFU3aHJOdUlxRW9xVi10SzV2cEJzUEtsU2U0dDR5VXNoUEx3VXkzTENkZk1PQUJJSmJKSU5URTRfdldNaHZ5TUM1VldiNnNYTkU?oc=5\" target=\"_blank\">Romano: Diallo ‘not happy’ with situation at Man Utd – Milan have ‘spoken with agents’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LiveScore</font>",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0JIRFNrcGo5c3BpS2Q5ZHo0QUV6RTdfN2NmY3R1anp2N0pqNUFXVXAzOTljVjl6dzNQZ0RFR0lieTE0QmZYdzdfSjItQUlJX3RYbU1BRmN6bWg1UjZSeTRQVHhCTEQ1bUJjM3czamFhNTRmSnktWFlfam1MTDhaTU5aZVBVWTVCMm85TnQ5bTJLSFU3aHJOdUlxRW9xVi10SzV2cEJzUEtsU2U0dDR5VXNoUEx3VXkzTENkZk1PQUJJSmJKSU5URTRfdldNaHZ5TUM1VldiNnNYTkU?oc=5",
+          "source": "Google News: Fabrizio Romano",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 10:11:13 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: Fabrizio Romano"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "David Ornstein: Paul Pogba, 33, issues big Man Utd warning - Dave.Sport",
+      "items": [
+        {
+          "title": "David Ornstein: Paul Pogba, 33, issues big Man Utd warning - Dave.Sport",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE15ajdyWVlNcFV1eVd6aFI2V3JGd1M3Um9FMUNuaE5seFVuenlLNkRjbXVlNnQ0VGFGdVFwcE5mUmRvZVQ0NVg4Z1lmeVdnY1RYRkJJZ241WlVRLWpzTS1JU3ZwZURVeHZjTXpGaDFZaUZER3A2?oc=5\" target=\"_blank\">David Ornstein: Paul Pogba, 33, issues big Man Utd warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dave.Sport</font>",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ajdyWVlNcFV1eVd6aFI2V3JGd1M3Um9FMUNuaE5seFVuenlLNkRjbXVlNnQ0VGFGdVFwcE5mUmRvZVQ0NVg4Z1lmeVdnY1RYRkJJZ241WlVRLWpzTS1JU3ZwZURVeHZjTXpGaDFZaUZER3A2?oc=5",
+          "source": "Google News: David Ornstein",
+          "tier": 2,
+          "published_at": "Thu, 31 Dec 2026 13:22:03 GMT"
+        }
+      ],
+      "sources": [
+        "Google News: David Ornstein"
+      ],
+      "min_tier": 2,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
+      "items": [
+        {
+          "title": "35 G/A star makes decision on Manchester United or Tottenham transfer",
+          "summary": "<p>Manchester United and Tottenham reportedly look set to miss out on Benfica striker Vangelis Pavlidis as he&#8217;s not keen on moving this month. The Greece international has been in superb form for some time now, scoring 30 goals in each of his last two seasons with Benfica, whilst already hitting that same figure in just [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/\">35 G/A star makes decision on Manchester United or Tottenham transfer</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2027/01/01/man-united-tottenham-vangelis-pavlidis-transfer-blow/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 01 Jan 2027 06:50:31 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    },
+    {
+      "representative_title": "Latest update on Chelsea star making surprise potential transfer to Manchester United",
+      "items": [
+        {
+          "title": "Latest update on Chelsea star making surprise potential transfer to Manchester United",
+          "summary": "<p>Chelsea reportedly have no plans to let Danny Welbeck leave the club in the January transfer window despite links with Manchester United. The veteran English striker only joined Chelsea from Brighton in the summer, and was primarily brought in for his off-the-pitch qualities, even if it&#8217;s perhaps a bit of a concern that he hasn&#8217;t [&#8230;]</p>\n<p>The post <a href=\"https://www.caughtoffside.com/2027/01/01/chelsea-expect-danny-welbeck-to-stay-despite-man-utd-links/\">Latest update on Chelsea star making surprise potential transfer to Manchester United</a> appeared first on <a href=\"https://www.caughtoffside.com\">CaughtOffside</a>.</p>",
+          "url": "https://www.caughtoffside.com/2027/01/01/chelsea-expect-danny-welbeck-to-stay-despite-man-utd-links/",
+          "source": "Caught Offside",
+          "tier": 3,
+          "published_at": "Fri, 01 Jan 2027 06:27:50 +0000"
+        }
+      ],
+      "sources": [
+        "Caught Offside"
+      ],
+      "min_tier": 3,
+      "corroboration_count": 1,
+      "category": "transfer"
+    }
+  ],
+  "meta": {
+    "raw_item_count": 43,
+    "story_count": 41
+  }
+}
